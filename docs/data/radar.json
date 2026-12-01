@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-01 14:01",
+ "actualizado_utc": "2026-12-01 15:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 11546,
-  "activos_ahora": 2752,
-  "nunca_operados_24h_pct": 26.5,
-  "creadores_en_serie_7d": 628,
+  "lanzamientos_24h": 11893,
+  "activos_ahora": 2991,
+  "nunca_operados_24h_pct": 27.4,
+  "creadores_en_serie_7d": 637,
   "pct_lanzamientos_de_creadores_en_serie_7d": 65.0,
-  "lanzamientos_7d": 43632,
+  "lanzamientos_7d": 44422,
   "ultimo_dia": {
    "dia": "2026-11-29",
    "lanzamientos": 9220,
@@ -147,7 +147,7 @@
    "lanzamientos": 217,
    "nunca_operados_pct": 85.3,
    "activos_24h_pct": 0.5,
-   "vida_mediana_min": 4
+   "vida_mediana_min": 5
   },
   {
    "contrato": "0x63f6a8a8d0257c0363251a50cde8a8b1046e4d19",
@@ -163,53 +163,22 @@
    "lanzamientos": 1094,
    "nunca_operados_pct": 39.4,
    "activos_24h_pct": 8.5,
-   "vida_mediana_min": 52
+   "vida_mediana_min": 51
   }
  ],
  "tokens": [
-  {
-   "token": "0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215",
-   "simbolo": "CORPUS",
-   "nombre": "Corpus",
-   "launchpad": "Montra",
-   "edad_h": 23.1,
-   "transferencias": 29318,
-   "transferencias_6h": 11713,
-   "tenedores": 2083,
-   "top10_pct": 21.1,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": []
-  },
-  {
-   "token": "0xb6a5b92b1f77f1cf45028a54c88a7954ef0a5da4",
-   "simbolo": "HYPEPE",
-   "nombre": "Hypepe",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 23.8,
-   "transferencias": 15007,
-   "transferencias_6h": 10044,
-   "tenedores": 672,
-   "top10_pct": 57.5,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 9.9,
-   "senales": [
-    "liquidity_removed",
-    "inactive"
-   ]
-  },
   {
    "token": "0x18a6c37e0365aca78f8effa1aeabf7abe77f20db",
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 9.1,
+   "edad_h": 10.1,
    "transferencias": 4965,
    "transferencias_6h": 4957,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 122,
-   "sin_movimiento_h": 8.4,
+   "sin_movimiento_h": 9.4,
    "senales": [
     "serial_creator",
     "inactive"
@@ -220,13 +189,13 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 7.8,
+   "edad_h": 8.8,
    "transferencias": 4915,
    "transferencias_6h": 4905,
    "tenedores": 202,
    "top10_pct": 94.8,
    "lanzamientos_creador_7d": 122,
-   "sin_movimiento_h": 7.1,
+   "sin_movimiento_h": 8.1,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -238,13 +207,13 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 6.7,
+   "edad_h": 7.7,
    "transferencias": 4673,
    "transferencias_6h": 4664,
    "tenedores": 202,
    "top10_pct": 69.7,
    "lanzamientos_creador_7d": 122,
-   "sin_movimiento_h": 6.0,
+   "sin_movimiento_h": 7.1,
    "senales": [
     "serial_creator",
     "inactive"
@@ -255,13 +224,13 @@
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 8.7,
+   "edad_h": 9.7,
    "transferencias": 4480,
    "transferencias_6h": 4464,
    "tenedores": 202,
    "top10_pct": 98.8,
    "lanzamientos_creador_7d": 122,
-   "sin_movimiento_h": 5.7,
+   "sin_movimiento_h": 6.7,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -269,32 +238,15 @@
    ]
   },
   {
-   "token": "0x92fc0cfc4f262b50faa138e01457ee3977bcf50a",
-   "simbolo": "ƸӜƷ",
-   "nombre": "ƸӜƷ",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 7.7,
-   "transferencias": 10140,
-   "transferencias_6h": 4237,
-   "tenedores": 611,
-   "top10_pct": 40.7,
-   "lanzamientos_creador_7d": 16,
-   "sin_movimiento_h": 0.0,
-   "senales": [
-    "serial_creator",
-    "liquidity_removed"
-   ]
-  },
-  {
    "token": "0x50406a751c7daf490b38e4ca118243c2e3b6fafc",
    "simbolo": "IMG",
    "nombre": "Infinite Montra Glitch",
    "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 17.9,
-   "transferencias": 37860,
-   "transferencias_6h": 4155,
-   "tenedores": 1462,
-   "top10_pct": 35.9,
+   "edad_h": 18.9,
+   "transferencias": 39562,
+   "transferencias_6h": 4431,
+   "tenedores": 1457,
+   "top10_pct": 36.5,
    "lanzamientos_creador_7d": 45,
    "sin_movimiento_h": 0.0,
    "senales": [
@@ -303,17 +255,34 @@
    ]
   },
   {
+   "token": "0x69a9dd2b82e7dd0ef90038c0fb478cf4260c08c6",
+   "simbolo": "KAI",
+   "nombre": "KAI",
+   "launchpad": "Eleos",
+   "edad_h": 0.6,
+   "transferencias": 4094,
+   "transferencias_6h": 4075,
+   "tenedores": 104,
+   "top10_pct": 99.1,
+   "lanzamientos_creador_7d": 47,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
    "token": "0x5223b5f2330f7d13af6ebe2b1b08dd89a0d1552c",
    "simbolo": "GI",
    "nombre": "Golden Inu",
    "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 22.6,
+   "edad_h": 23.6,
    "transferencias": 5772,
    "transferencias_6h": 4053,
    "tenedores": 792,
    "top10_pct": 25.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 10.9,
+   "sin_movimiento_h": 11.9,
    "senales": [
     "liquidity_removed",
     "inactive"
@@ -324,16 +293,33 @@
    "simbolo": "KIRBY",
    "nombre": "Kirby",
    "launchpad": "Eleos",
-   "edad_h": 9.9,
+   "edad_h": 10.9,
    "transferencias": 3983,
    "transferencias_6h": 3969,
    "tenedores": 201,
    "top10_pct": 46.7,
    "lanzamientos_creador_7d": 122,
-   "sin_movimiento_h": 5.7,
+   "sin_movimiento_h": 6.7,
    "senales": [
     "serial_creator",
     "inactive"
+   ]
+  },
+  {
+   "token": "0xfbcb332a2b825e637455a9db3dcbfbe3bc89e179",
+   "simbolo": "BOZO",
+   "nombre": "Bozo",
+   "launchpad": "Eleos",
+   "edad_h": 0.8,
+   "transferencias": 3894,
+   "transferencias_6h": 3884,
+   "tenedores": 100,
+   "top10_pct": 96.8,
+   "lanzamientos_creador_7d": 234,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator",
+    "concentrated"
    ]
   },
   {
@@ -341,13 +327,13 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 5.3,
+   "edad_h": 6.3,
    "transferencias": 6423,
    "transferencias_6h": 3523,
    "tenedores": 201,
    "top10_pct": 95.8,
    "lanzamientos_creador_7d": 122,
-   "sin_movimiento_h": 4.6,
+   "sin_movimiento_h": 5.6,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -359,16 +345,17 @@
    "simbolo": "ROCKET",
    "nombre": "Robinhood Scavenger",
    "launchpad": "Eleos",
-   "edad_h": 0.7,
+   "edad_h": 1.7,
    "transferencias": 3179,
    "transferencias_6h": 3152,
    "tenedores": 102,
    "top10_pct": 99.9,
-   "lanzamientos_creador_7d": 230,
-   "sin_movimiento_h": 0.4,
+   "lanzamientos_creador_7d": 234,
+   "sin_movimiento_h": 1.4,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -376,11 +363,11 @@
    "simbolo": "PAPER",
    "nombre": "Paperliquid",
    "launchpad": "Montra",
-   "edad_h": 20.9,
-   "transferencias": 8128,
-   "transferencias_6h": 3148,
-   "tenedores": 137,
-   "top10_pct": 83.2,
+   "edad_h": 21.9,
+   "transferencias": 8136,
+   "transferencias_6h": 3146,
+   "tenedores": 133,
+   "top10_pct": 85.5,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.0,
    "senales": [
@@ -392,13 +379,13 @@
    "simbolo": "M9",
    "nombre": "Mezzanine",
    "launchpad": "Eleos",
-   "edad_h": 8.4,
+   "edad_h": 9.5,
    "transferencias": 3132,
    "transferencias_6h": 3120,
    "tenedores": 101,
    "top10_pct": 24.4,
-   "lanzamientos_creador_7d": 230,
-   "sin_movimiento_h": 5.7,
+   "lanzamientos_creador_7d": 234,
+   "sin_movimiento_h": 6.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -409,13 +396,30 @@
    "simbolo": "VERD",
    "nombre": "Verderer",
    "launchpad": "Eleos",
-   "edad_h": 6.3,
+   "edad_h": 7.3,
    "transferencias": 3098,
    "transferencias_6h": 3093,
    "tenedores": 95,
    "top10_pct": 22.1,
-   "lanzamientos_creador_7d": 230,
-   "sin_movimiento_h": 5.8,
+   "lanzamientos_creador_7d": 234,
+   "sin_movimiento_h": 6.8,
+   "senales": [
+    "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x47f30cf6b894e0d7cededc7a97bdbd5b4c01080d",
+   "simbolo": "pork",
+   "nombre": "pork",
+   "launchpad": "Eleos",
+   "edad_h": 9.8,
+   "transferencias": 3090,
+   "transferencias_6h": 3088,
+   "tenedores": 100,
+   "top10_pct": 49.1,
+   "lanzamientos_creador_7d": 47,
+   "sin_movimiento_h": 9.3,
    "senales": [
     "serial_creator",
     "inactive"
