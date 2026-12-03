@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-03 08:01",
+ "actualizado_utc": "2026-12-03 09:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 16536,
-  "activos_ahora": 1336,
-  "nunca_operados_24h_pct": 50.6,
-  "creadores_en_serie_7d": 972,
+  "lanzamientos_24h": 16453,
+  "activos_ahora": 1353,
+  "nunca_operados_24h_pct": 50.3,
+  "creadores_en_serie_7d": 977,
   "pct_lanzamientos_de_creadores_en_serie_7d": 66.6,
-  "lanzamientos_7d": 70765,
+  "lanzamientos_7d": 71080,
   "ultimo_dia": {
    "dia": "2026-12-01",
    "lanzamientos": 14907,
@@ -188,13 +188,29 @@
    "simbolo": "SAFE",
    "nombre": "Ur btc is safe",
    "launchpad": "Eleos",
-   "edad_h": 0.9,
-   "transferencias": 11104,
-   "transferencias_6h": 8344,
-   "tenedores": 602,
-   "top10_pct": 13.4,
+   "edad_h": 1.9,
+   "transferencias": 13887,
+   "transferencias_6h": 10041,
+   "tenedores": 10,
+   "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
+   "sin_movimiento_h": 0.7,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x3db887d2ed40a89cc6c29b340e7c795859a61888",
+   "simbolo": "SAFE",
+   "nombre": "Ur btc is safe",
+   "launchpad": "Eleos",
+   "edad_h": 0.7,
+   "transferencias": 7729,
+   "transferencias_6h": 5552,
+   "tenedores": 5,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.1,
    "senales": []
   },
   {
@@ -202,15 +218,32 @@
    "simbolo": "Quanttrump",
    "nombre": "Quanttrump",
    "launchpad": "Eleos",
-   "edad_h": 1.8,
+   "edad_h": 2.8,
    "transferencias": 5693,
    "transferencias_6h": 3993,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.4,
+   "sin_movimiento_h": 2.4,
    "senales": [
     "inactive"
+   ]
+  },
+  {
+   "token": "0xe363d991f5f6d9acde10833a07534afe2a945eaf",
+   "simbolo": "SCLAUDIA",
+   "nombre": "S-CLAUDIA",
+   "launchpad": "Eleos",
+   "edad_h": 1.0,
+   "transferencias": 3561,
+   "transferencias_6h": 3556,
+   "tenedores": 156,
+   "top10_pct": 97.1,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 0.8,
+   "senales": [
+    "serial_creator",
+    "concentrated"
    ]
   },
   {
@@ -218,13 +251,13 @@
    "simbolo": "PAI",
    "nombre": "Post-Artificial Inu",
    "launchpad": "Eleos",
-   "edad_h": 1.8,
+   "edad_h": 2.8,
    "transferencias": 4534,
    "transferencias_6h": 3145,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.5,
+   "sin_movimiento_h": 2.4,
    "senales": [
     "inactive"
    ]
@@ -234,11 +267,11 @@
    "simbolo": "QUBIT",
    "nombre": "Qubit",
    "launchpad": "0x0a4a…81c0",
-   "edad_h": 0.9,
-   "transferencias": 6310,
-   "transferencias_6h": 2589,
-   "tenedores": 312,
-   "top10_pct": 30.2,
+   "edad_h": 1.9,
+   "transferencias": 7266,
+   "transferencias_6h": 3050,
+   "tenedores": 258,
+   "top10_pct": 34.7,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.0,
    "senales": []
@@ -248,13 +281,13 @@
    "simbolo": "CLAUDIA",
    "nombre": "Claudia",
    "launchpad": "Eleos",
-   "edad_h": 1.7,
+   "edad_h": 2.7,
    "transferencias": 2415,
    "transferencias_6h": 2413,
    "tenedores": 101,
    "top10_pct": 70.7,
-   "lanzamientos_creador_7d": 36,
-   "sin_movimiento_h": 1.5,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 2.5,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -266,13 +299,13 @@
    "simbolo": "FOMOEGG",
    "nombre": "fomoegg",
    "launchpad": "Eleos",
-   "edad_h": 2.9,
+   "edad_h": 3.9,
    "transferencias": 2368,
    "transferencias_6h": 2366,
    "tenedores": 196,
    "top10_pct": 80.2,
    "lanzamientos_creador_7d": 97,
-   "sin_movimiento_h": 2.7,
+   "sin_movimiento_h": 3.7,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -280,17 +313,34 @@
    ]
   },
   {
+   "token": "0xbd33b684aa66ac50955f150da6bec721e71e1286",
+   "simbolo": "SCLAUDIA",
+   "nombre": "S-CLAUDIA",
+   "launchpad": "Eleos",
+   "edad_h": 0.7,
+   "transferencias": 2264,
+   "transferencias_6h": 2260,
+   "tenedores": 98,
+   "top10_pct": 99.8,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 0.5,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
    "token": "0x4905ef55aabb0bddd2d76334cc58b95b8652e8d5",
    "simbolo": "Jellykit",
    "nombre": "Jellykit",
    "launchpad": "Eleos",
-   "edad_h": 2.7,
+   "edad_h": 3.7,
    "transferencias": 2252,
    "transferencias_6h": 2250,
    "tenedores": 90,
    "top10_pct": 90.6,
-   "lanzamientos_creador_7d": 36,
-   "sin_movimiento_h": 2.6,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 3.5,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -302,13 +352,48 @@
    "simbolo": "SCLAUDIA",
    "nombre": "S-CLAUDIA",
    "launchpad": "Eleos",
-   "edad_h": 0.6,
+   "edad_h": 1.6,
    "transferencias": 2250,
    "transferencias_6h": 2248,
    "tenedores": 94,
    "top10_pct": 71.9,
-   "lanzamientos_creador_7d": 36,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 1.4,
+   "senales": [
+    "serial_creator",
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x7fc3a41623377adf9741a89758c478cbfa96789a",
+   "simbolo": "Gloob",
+   "nombre": "The Rangers",
+   "launchpad": "Eleos",
+   "edad_h": 0.6,
+   "transferencias": 2114,
+   "transferencias_6h": 2112,
+   "tenedores": 200,
+   "top10_pct": 77.1,
+   "lanzamientos_creador_7d": 7,
    "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0xa551239f442b2291ab5e57e8a8fe11c430282e67",
+   "simbolo": "Gloob",
+   "nombre": "The Rangers",
+   "launchpad": "Eleos",
+   "edad_h": 0.3,
+   "transferencias": 2091,
+   "transferencias_6h": 2082,
+   "tenedores": 200,
+   "top10_pct": 81.9,
+   "lanzamientos_creador_7d": 7,
+   "sin_movimiento_h": 0.1,
    "senales": [
     "serial_creator",
     "concentrated"
@@ -319,13 +404,13 @@
    "simbolo": "CLAUDIA",
    "nombre": "Claudia",
    "launchpad": "Eleos",
-   "edad_h": 1.4,
+   "edad_h": 2.4,
    "transferencias": 2037,
    "transferencias_6h": 2029,
    "tenedores": 88,
    "top10_pct": 76.6,
-   "lanzamientos_creador_7d": 36,
-   "sin_movimiento_h": 1.3,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 2.3,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -337,101 +422,13 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 2.0,
+   "edad_h": 3.0,
    "transferencias": 2042,
    "transferencias_6h": 2027,
    "tenedores": 193,
    "top10_pct": 84.3,
    "lanzamientos_creador_7d": 97,
-   "sin_movimiento_h": 1.8,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x9af4fba62dafaa4cc192c1c17e0db5bcfce51eb9",
-   "simbolo": "FOMOEGG",
-   "nombre": "fomoegg",
-   "launchpad": "Eleos",
-   "edad_h": 2.5,
-   "transferencias": 2008,
-   "transferencias_6h": 2006,
-   "tenedores": 189,
-   "top10_pct": 70.4,
-   "lanzamientos_creador_7d": 97,
-   "sin_movimiento_h": 2.3,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x541a47a1cb8a1a1d16b2e61415b130f0362269d2",
-   "simbolo": "TAILINU",
-   "nombre": "Tailinu",
-   "launchpad": "Eleos",
-   "edad_h": 2.8,
-   "transferencias": 1984,
-   "transferencias_6h": 1976,
-   "tenedores": 101,
-   "top10_pct": 16.8,
-   "lanzamientos_creador_7d": 343,
-   "sin_movimiento_h": 2.6,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x49912078c4813fa49027dbe140a9767cdbf257a3",
-   "simbolo": "ATLAS",
-   "nombre": "Atlas",
-   "launchpad": "Eleos",
-   "edad_h": 2.2,
-   "transferencias": 1975,
-   "transferencias_6h": 1970,
-   "tenedores": 81,
-   "top10_pct": 80.3,
-   "lanzamientos_creador_7d": 36,
-   "sin_movimiento_h": 2.0,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x4931f6beab6ebcd751df8ea3ad3c6d19f2ebbed2",
-   "simbolo": "Warren",
-   "nombre": "Warren Currency",
-   "launchpad": "Eleos",
-   "edad_h": 1.1,
-   "transferencias": 1975,
-   "transferencias_6h": 1967,
-   "tenedores": 101,
-   "top10_pct": 14.4,
-   "lanzamientos_creador_7d": 343,
-   "sin_movimiento_h": 1.0,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xfe5b9f96f3d4e4b470edbd9ba7146bd4221c8be8",
-   "simbolo": "BULL",
-   "nombre": "The Bull",
-   "launchpad": "Eleos",
-   "edad_h": 1.5,
-   "transferencias": 1935,
-   "transferencias_6h": 1933,
-   "tenedores": 185,
-   "top10_pct": 95.1,
-   "lanzamientos_creador_7d": 97,
-   "sin_movimiento_h": 1.4,
+   "sin_movimiento_h": 2.8,
    "senales": [
     "serial_creator",
     "concentrated",
