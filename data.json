@@ -323,11 +323,11 @@
    "whype_supply": 72762.13979429219
   },
   "2026-12-04": {
-   "block": 17249108,
+   "block": 17257884,
    "closed": false,
-   "fees_cum_hype": 18.372188631510024,
+   "fees_cum_hype": 19.715231520036827,
    "usdc_supply": 6649308.116527,
-   "whype_supply": 71334.68468820202
+   "whype_supply": 71884.5580465626
   }
  },
  "snapshots": [
@@ -26097,10 +26097,66 @@
      "vol_24h": 1562805
     }
    ]
+  },
+  {
+   "ts": 1796411813,
+   "block": 17257884,
+   "fee_account": "0x9b36ec4b5cff5f036f29bba2a493dd9204cc3570",
+   "gas_gwei": 0.50045,
+   "block_time_s": 0.1074,
+   "bridge_hype": 427937.251856818,
+   "rollup": {
+    "validators": 1,
+    "whitelist_enabled": true,
+    "confirm_period_blocks": 86400,
+    "paused": false,
+    "batches": 3201,
+    "upgrade_multisig": true,
+    "upgrade_threshold": 4,
+    "upgrade_owners": 11
+   },
+   "hype_usd": 63.134904375,
+   "kntq_usd": 0.2102299983743294,
+   "tvl_usd": 12394499.304231083,
+   "dex_24h_usd": 68792044.60999998,
+   "dex_by_protocol": [
+    {
+     "name": "Uniswap V4",
+     "vol_24h": 23439946
+    },
+    {
+     "name": "Metric V1",
+     "vol_24h": 11956312
+    },
+    {
+     "name": "Ramses CL V2",
+     "vol_24h": 6425831
+    },
+    {
+     "name": "Aero Slipstream",
+     "vol_24h": 4643923
+    },
+    {
+     "name": "Uniswap V3",
+     "vol_24h": 4225923
+    },
+    {
+     "name": "nest AVR",
+     "vol_24h": 2879978
+    },
+    {
+     "name": "GMGN",
+     "vol_24h": 1840139
+    },
+    {
+     "name": "Ascend Launchpad",
+     "vol_24h": 1562805
+    }
+   ]
   }
  ],
  "withdrawals": {
-  "last_block": 17249108,
+  "last_block": 17257884,
   "by_day": {
    "2026-10-21": {
     "count": 3,
@@ -26419,7 +26475,7 @@
   }
  },
  "meta": {
-  "updated_ts": 1796410875,
+  "updated_ts": 1796411813,
   "genesis_day": "2026-10-19",
   "public_mainnet_day": "2026-11-09",
   "kntq_unlock": {
