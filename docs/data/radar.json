@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-05 19:24",
+ "actualizado_utc": "2026-12-05 20:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 7523,
-  "activos_ahora": 116,
+  "lanzamientos_24h": 7443,
+  "activos_ahora": 123,
   "nunca_operados_24h_pct": 55.1,
-  "creadores_en_serie_7d": 1064,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 68.6,
-  "lanzamientos_7d": 79039,
+  "creadores_en_serie_7d": 1066,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 68.7,
+  "lanzamientos_7d": 78930,
   "ultimo_dia": {
    "dia": "2026-12-03",
    "lanzamientos": 11664,
@@ -196,13 +196,13 @@
    "simbolo": "NEREO",
    "nombre": "Nereo",
    "launchpad": "Eleos",
-   "edad_h": 7.2,
+   "edad_h": 7.9,
    "transferencias": 4133,
    "transferencias_6h": 4120,
    "tenedores": 102,
    "top10_pct": 99.9,
-   "lanzamientos_creador_7d": 276,
-   "sin_movimiento_h": 6.9,
+   "lanzamientos_creador_7d": 284,
+   "sin_movimiento_h": 7.6,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -214,16 +214,17 @@
    "simbolo": "Jesus",
    "nombre": "So Did Jesus",
    "launchpad": "Eleos",
-   "edad_h": 8.8,
+   "edad_h": 9.4,
    "transferencias": 3597,
    "transferencias_6h": 3582,
    "tenedores": 144,
    "top10_pct": 98.9,
-   "lanzamientos_creador_7d": 105,
-   "sin_movimiento_h": 0.5,
+   "lanzamientos_creador_7d": 113,
+   "sin_movimiento_h": 1.0,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -231,16 +232,17 @@
    "simbolo": "Satoshi",
    "nombre": "Satoshi Coin",
    "launchpad": "Eleos",
-   "edad_h": 6.9,
+   "edad_h": 7.5,
    "transferencias": 3364,
    "transferencias_6h": 3355,
    "tenedores": 169,
    "top10_pct": 98.6,
-   "lanzamientos_creador_7d": 105,
-   "sin_movimiento_h": 0.5,
+   "lanzamientos_creador_7d": 113,
+   "sin_movimiento_h": 1.0,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -248,13 +250,13 @@
    "simbolo": "P=NP",
    "nombre": "P=NP",
    "launchpad": "Eleos",
-   "edad_h": 8.9,
+   "edad_h": 9.5,
    "transferencias": 4776,
    "transferencias_6h": 3264,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 8.2,
+   "sin_movimiento_h": 9.0,
    "senales": [
     "inactive"
    ]
@@ -264,13 +266,13 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 5.9,
+   "edad_h": 6.5,
    "transferencias": 2876,
    "transferencias_6h": 2865,
    "tenedores": 182,
    "top10_pct": 97.7,
    "lanzamientos_creador_7d": 115,
-   "sin_movimiento_h": 5.7,
+   "sin_movimiento_h": 6.4,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -282,13 +284,13 @@
    "simbolo": "HOLDERS",
    "nombre": "World Record Most Holders",
    "launchpad": "Eleos",
-   "edad_h": 3.7,
+   "edad_h": 4.4,
    "transferencias": 2737,
    "transferencias_6h": 2735,
    "tenedores": 179,
    "top10_pct": 81.5,
-   "lanzamientos_creador_7d": 276,
-   "sin_movimiento_h": 3.6,
+   "lanzamientos_creador_7d": 284,
+   "sin_movimiento_h": 4.2,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -300,13 +302,13 @@
    "simbolo": "FOMOEGG",
    "nombre": "fomoegg",
    "launchpad": "Eleos",
-   "edad_h": 8.1,
+   "edad_h": 8.7,
    "transferencias": 2739,
    "transferencias_6h": 2735,
    "tenedores": 188,
    "top10_pct": 98.8,
    "lanzamientos_creador_7d": 115,
-   "sin_movimiento_h": 7.8,
+   "sin_movimiento_h": 8.6,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -318,16 +320,17 @@
    "simbolo": "OPCAT",
    "nombre": "OP_CAT",
    "launchpad": "Eleos",
-   "edad_h": 7.8,
+   "edad_h": 8.5,
    "transferencias": 2680,
    "transferencias_6h": 2672,
    "tenedores": 112,
    "top10_pct": 93.2,
-   "lanzamientos_creador_7d": 105,
-   "sin_movimiento_h": 0.5,
+   "lanzamientos_creador_7d": 113,
+   "sin_movimiento_h": 1.0,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -335,16 +338,17 @@
    "simbolo": "Satoshi",
    "nombre": "Satoshi Coin",
    "launchpad": "Eleos",
-   "edad_h": 7.2,
+   "edad_h": 7.8,
    "transferencias": 2645,
    "transferencias_6h": 2631,
    "tenedores": 104,
    "top10_pct": 99.2,
-   "lanzamientos_creador_7d": 105,
-   "sin_movimiento_h": 0.5,
+   "lanzamientos_creador_7d": 113,
+   "sin_movimiento_h": 1.0,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -352,16 +356,17 @@
    "simbolo": "Satoshi",
    "nombre": "Satoshi Coin",
    "launchpad": "Eleos",
-   "edad_h": 6.2,
+   "edad_h": 6.8,
    "transferencias": 2490,
    "transferencias_6h": 2480,
    "tenedores": 124,
    "top10_pct": 84.4,
-   "lanzamientos_creador_7d": 105,
-   "sin_movimiento_h": 0.5,
+   "lanzamientos_creador_7d": 113,
+   "sin_movimiento_h": 1.0,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -369,13 +374,13 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 7.4,
+   "edad_h": 8.0,
    "transferencias": 2415,
    "transferencias_6h": 2410,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 115,
-   "sin_movimiento_h": 7.2,
+   "sin_movimiento_h": 8.0,
    "senales": [
     "serial_creator",
     "inactive"
@@ -386,13 +391,13 @@
    "simbolo": "TAILINU",
    "nombre": "Tailinu",
    "launchpad": "Eleos",
-   "edad_h": 6.2,
+   "edad_h": 6.8,
    "transferencias": 2395,
    "transferencias_6h": 2393,
    "tenedores": 100,
    "top10_pct": 22.3,
-   "lanzamientos_creador_7d": 131,
-   "sin_movimiento_h": 6.0,
+   "lanzamientos_creador_7d": 140,
+   "sin_movimiento_h": 6.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -403,13 +408,13 @@
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 8.7,
+   "edad_h": 9.3,
    "transferencias": 2377,
    "transferencias_6h": 2375,
    "tenedores": 189,
    "top10_pct": 96.2,
    "lanzamientos_creador_7d": 115,
-   "sin_movimiento_h": 8.3,
+   "sin_movimiento_h": 9.1,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -421,13 +426,13 @@
    "simbolo": "WinkCat",
    "nombre": "WinkCat",
    "launchpad": "Eleos",
-   "edad_h": 8.3,
+   "edad_h": 8.9,
    "transferencias": 2356,
    "transferencias_6h": 2354,
    "tenedores": 100,
    "top10_pct": 22.1,
-   "lanzamientos_creador_7d": 131,
-   "sin_movimiento_h": 8.0,
+   "lanzamientos_creador_7d": 140,
+   "sin_movimiento_h": 8.8,
    "senales": [
     "serial_creator",
     "inactive"
@@ -438,16 +443,17 @@
    "simbolo": "DEEPFI",
    "nombre": "DeepFi",
    "launchpad": "Eleos",
-   "edad_h": 5.8,
+   "edad_h": 6.4,
    "transferencias": 2336,
    "transferencias_6h": 2328,
    "tenedores": 174,
    "top10_pct": 97.4,
-   "lanzamientos_creador_7d": 276,
-   "sin_movimiento_h": 0.5,
+   "lanzamientos_creador_7d": 284,
+   "sin_movimiento_h": 1.0,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   }
  ]
