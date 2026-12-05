@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-05 07:01",
+ "actualizado_utc": "2026-12-05 08:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 9657,
-  "activos_ahora": 71,
-  "nunca_operados_24h_pct": 53.3,
-  "creadores_en_serie_7d": 1059,
+  "lanzamientos_24h": 9574,
+  "activos_ahora": 49,
+  "nunca_operados_24h_pct": 53.4,
+  "creadores_en_serie_7d": 1061,
   "pct_lanzamientos_de_creadores_en_serie_7d": 68.2,
-  "lanzamientos_7d": 80178,
+  "lanzamientos_7d": 80238,
   "ultimo_dia": {
    "dia": "2026-12-03",
    "lanzamientos": 11664,
@@ -196,31 +196,30 @@
    "simbolo": "QEDGE",
    "nombre": "Qedge",
    "launchpad": "Eleos",
-   "edad_h": 0.7,
-   "transferencias": 7024,
-   "transferencias_6h": 5116,
-   "tenedores": 422,
-   "top10_pct": 84.2,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": [
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0x7a267c65fe85998472b5802b25216d30cd7b3f21",
-   "simbolo": "QLM",
-   "nombre": "Quantum Language Model",
-   "launchpad": "Eleos",
-   "edad_h": 1.8,
-   "transferencias": 4249,
-   "transferencias_6h": 2880,
+   "edad_h": 1.7,
+   "transferencias": 9766,
+   "transferencias_6h": 3757,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.4,
+   "sin_movimiento_h": 0.8,
+   "senales": []
+  },
+  {
+   "token": "0x11555001cf87798a59f4d042c0c226219ddd6002",
+   "simbolo": "Jesus",
+   "nombre": "So Did Jesus",
+   "launchpad": "Eleos",
+   "edad_h": 1.0,
+   "transferencias": 3049,
+   "transferencias_6h": 3047,
+   "tenedores": 114,
+   "top10_pct": 99.5,
+   "lanzamientos_creador_7d": 55,
+   "sin_movimiento_h": 0.7,
    "senales": [
-    "inactive"
+    "serial_creator",
+    "concentrated"
    ]
   },
   {
@@ -228,50 +227,31 @@
    "simbolo": "STONK",
    "nombre": "StonkBrokers",
    "launchpad": "Eleos",
-   "edad_h": 0.2,
-   "transferencias": 2511,
-   "transferencias_6h": 2507,
-   "tenedores": 257,
-   "top10_pct": 86.2,
-   "lanzamientos_creador_7d": 69,
-   "sin_movimiento_h": 0.0,
+   "edad_h": 1.2,
+   "transferencias": 2955,
+   "transferencias_6h": 2944,
+   "tenedores": 101,
+   "top10_pct": 51.0,
+   "lanzamientos_creador_7d": 78,
+   "sin_movimiento_h": 0.8,
    "senales": [
-    "serial_creator",
-    "concentrated"
+    "serial_creator"
    ]
   },
   {
-   "token": "0x3e922c22048fc8322a03b3d1411d9c2f40afeec2",
+   "token": "0x75c86f5fddfd4b77b1f8f1399562aa60565808b4",
    "simbolo": "CAT",
    "nombre": "Crypto AI Tech ($CAT)",
    "launchpad": "Eleos",
-   "edad_h": 1.6,
-   "transferencias": 2476,
-   "transferencias_6h": 2474,
+   "edad_h": 0.7,
+   "transferencias": 2831,
+   "transferencias_6h": 2829,
    "tenedores": 100,
-   "top10_pct": 22.9,
-   "lanzamientos_creador_7d": 69,
-   "sin_movimiento_h": 1.3,
+   "top10_pct": 25.5,
+   "lanzamientos_creador_7d": 78,
+   "sin_movimiento_h": 0.4,
    "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xebef471d6004f38839fcbb1b274981e71d75cd7b",
-   "simbolo": "WINKCAT",
-   "nombre": "WinkCat",
-   "launchpad": "Eleos",
-   "edad_h": 0.5,
-   "transferencias": 2336,
-   "transferencias_6h": 2323,
-   "tenedores": 178,
-   "top10_pct": 96.6,
-   "lanzamientos_creador_7d": 194,
-   "sin_movimiento_h": 0.3,
-   "senales": [
-    "serial_creator",
-    "concentrated"
+    "serial_creator"
    ]
   },
   {
@@ -279,81 +259,13 @@
    "simbolo": "bro",
    "nombre": "brohowtheFUCKDOBITCOINSWORK",
    "launchpad": "Eleos",
-   "edad_h": 0.2,
+   "edad_h": 1.2,
    "transferencias": 2303,
    "transferencias_6h": 2290,
    "tenedores": 92,
    "top10_pct": 98.3,
-   "lanzamientos_creador_7d": 49,
-   "sin_movimiento_h": 0.0,
-   "senales": [
-    "serial_creator",
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0x02a51d57e23c0560147dc449e22aa650e2d6bf20",
-   "simbolo": "TURBO",
-   "nombre": "Turbo on Robinhood",
-   "launchpad": "Eleos",
-   "edad_h": 1.0,
-   "transferencias": 2229,
-   "transferencias_6h": 2224,
-   "tenedores": 175,
-   "top10_pct": 94.8,
-   "lanzamientos_creador_7d": 81,
-   "sin_movimiento_h": 0.8,
-   "senales": [
-    "serial_creator",
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0x8f84272caa4d410169cb49f0aa0fb5e897dd69bc",
-   "simbolo": "BLOB",
-   "nombre": "BlobElysium",
-   "launchpad": "Eleos",
-   "edad_h": 1.2,
-   "transferencias": 2120,
-   "transferencias_6h": 2113,
-   "tenedores": 95,
-   "top10_pct": 18.8,
-   "lanzamientos_creador_7d": 69,
+   "lanzamientos_creador_7d": 55,
    "sin_movimiento_h": 1.0,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x3621fe608af0a92ba43fc21a06360fc49d15a4d0",
-   "simbolo": "TURBO",
-   "nombre": "Turbo on Robinhood",
-   "launchpad": "Eleos",
-   "edad_h": 0.2,
-   "transferencias": 2110,
-   "transferencias_6h": 2108,
-   "tenedores": 177,
-   "top10_pct": 72.3,
-   "lanzamientos_creador_7d": 81,
-   "sin_movimiento_h": 0.1,
-   "senales": [
-    "serial_creator",
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0x0a57666d2eb3183a94ba3f077806227686cc9254",
-   "simbolo": "PEPECOIN",
-   "nombre": "Make Memes Great Again",
-   "launchpad": "Eleos",
-   "edad_h": 1.5,
-   "transferencias": 2082,
-   "transferencias_6h": 2077,
-   "tenedores": 180,
-   "top10_pct": 88.1,
-   "lanzamientos_creador_7d": 81,
-   "sin_movimiento_h": 1.3,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -361,85 +273,169 @@
    ]
   },
   {
-   "token": "0xfc16b9e25842ef5614e08bd139c976eaa545e3e6",
-   "simbolo": "PolyPup",
-   "nombre": "PolyPup",
+   "token": "0x7735a9a245c579b1fc6640578ad44fca52e559b8",
+   "simbolo": "HASHWARD",
+   "nombre": "Hashward",
    "launchpad": "Eleos",
    "edad_h": 0.8,
-   "transferencias": 2002,
-   "transferencias_6h": 1998,
-   "tenedores": 88,
-   "top10_pct": 99.1,
-   "lanzamientos_creador_7d": 175,
-   "sin_movimiento_h": 0.6,
+   "transferencias": 2252,
+   "transferencias_6h": 2246,
+   "tenedores": 76,
+   "top10_pct": 99.9,
+   "lanzamientos_creador_7d": 198,
+   "sin_movimiento_h": 0.5,
    "senales": [
     "serial_creator",
     "concentrated"
    ]
   },
   {
-   "token": "0xed3e771ab4ba9febf9f1a118eed58bf8f09d38f7",
-   "simbolo": "SARMY",
-   "nombre": "The Salvation Army",
+   "token": "0xe7795510e599f0f3e15b1a070e636466b24234fd",
+   "simbolo": "HASHWARD",
+   "nombre": "Hashward",
    "launchpad": "Eleos",
-   "edad_h": 1.8,
-   "transferencias": 1875,
-   "transferencias_6h": 1870,
-   "tenedores": 79,
-   "top10_pct": 58.5,
-   "lanzamientos_creador_7d": 102,
-   "sin_movimiento_h": 1.5,
+   "edad_h": 0.5,
+   "transferencias": 2122,
+   "transferencias_6h": 2117,
+   "tenedores": 171,
+   "top10_pct": 64.8,
+   "lanzamientos_creador_7d": 198,
+   "sin_movimiento_h": 0.3,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x3621fe608af0a92ba43fc21a06360fc49d15a4d0",
+   "simbolo": "TURBO",
+   "nombre": "Turbo on Robinhood",
+   "launchpad": "Eleos",
+   "edad_h": 1.2,
+   "transferencias": 2110,
+   "transferencias_6h": 2108,
+   "tenedores": 177,
+   "top10_pct": 72.3,
+   "lanzamientos_creador_7d": 89,
+   "sin_movimiento_h": 1.0,
    "senales": [
     "serial_creator",
+    "concentrated",
     "inactive"
    ]
   },
   {
-   "token": "0x4e1909fde6b66e94ba165843a8ad2c057dc53281",
-   "simbolo": "PEPECOIN",
-   "nombre": "Make Memes Great Again",
+   "token": "0x9a71bab1819189f99c17836e25a67b6f517b1313",
+   "simbolo": "gringo",
+   "nombre": "gringo",
    "launchpad": "Eleos",
-   "edad_h": 1.9,
-   "transferencias": 1685,
-   "transferencias_6h": 1670,
-   "tenedores": 152,
-   "top10_pct": 90.4,
-   "lanzamientos_creador_7d": 81,
+   "edad_h": 0.5,
+   "transferencias": 1950,
+   "transferencias_6h": 1945,
+   "tenedores": 79,
+   "top10_pct": 36.6,
+   "lanzamientos_creador_7d": 16,
    "sin_movimiento_h": 0.3,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x3b348fb053213bd732b393c908d63f887d651883",
+   "simbolo": "TURBO",
+   "nombre": "Turbo on Robinhood",
+   "launchpad": "Eleos",
+   "edad_h": 0.3,
+   "transferencias": 1927,
+   "transferencias_6h": 1920,
+   "tenedores": 167,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 89,
+   "sin_movimiento_h": 0.0,
    "senales": [
     "serial_creator",
     "concentrated"
    ]
   },
   {
-   "token": "0xa6de25a803edfe56b88f988e2df5621639adf0ed",
-   "simbolo": "PEPECOIN",
-   "nombre": "Make Memes Great Again",
-   "launchpad": "Eleos",
-   "edad_h": 1.2,
-   "transferencias": 1638,
-   "transferencias_6h": 1628,
-   "tenedores": 131,
-   "top10_pct": 98.5,
-   "lanzamientos_creador_7d": 81,
-   "sin_movimiento_h": 0.3,
-   "senales": [
-    "serial_creator",
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0x5be38cfe69d01ab77d03b5e45136b46257843720",
+   "token": "0xb3e7f2bbd1a6cca4a3f20b33cad5238d34a3bdfe",
    "simbolo": "FULL",
    "nombre": "Full Token",
    "launchpad": "Eleos",
-   "edad_h": 0.4,
-   "transferencias": 1605,
-   "transferencias_6h": 1596,
-   "tenedores": 59,
-   "top10_pct": 99.9,
-   "lanzamientos_creador_7d": 102,
+   "edad_h": 1.1,
+   "transferencias": 1756,
+   "transferencias_6h": 1745,
+   "tenedores": 55,
+   "top10_pct": 99.6,
+   "lanzamientos_creador_7d": 113,
+   "sin_movimiento_h": 0.9,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0xcb482818e60552fd3e29b9d336d7b77ab6adf973",
+   "simbolo": "Jesus",
+   "nombre": "So Did Jesus",
+   "launchpad": "Eleos",
+   "edad_h": 0.3,
+   "transferencias": 1731,
+   "transferencias_6h": 1729,
+   "tenedores": 74,
+   "top10_pct": 83.0,
+   "lanzamientos_creador_7d": 55,
    "sin_movimiento_h": 0.2,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0xe929200e464257e70b3aeef10b2cf534ace81870",
+   "simbolo": "BUGCAT",
+   "nombre": "BUGCAT",
+   "launchpad": "Eleos",
+   "edad_h": 0.3,
+   "transferencias": 1727,
+   "transferencias_6h": 1718,
+   "tenedores": 83,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 78,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x8a568a12e9ba4ab0e23af462aba4dbff0b9b45b7",
+   "simbolo": "EARLY",
+   "nombre": "EARLY AI",
+   "launchpad": "Eleos",
+   "edad_h": 0.7,
+   "transferencias": 1499,
+   "transferencias_6h": 1493,
+   "tenedores": 49,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 113,
+   "sin_movimiento_h": 0.2,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x5a395be01a47d7502948607e97a0ca48fe9ef1c2",
+   "simbolo": "HASHWARD",
+   "nombre": "Hashward",
+   "launchpad": "Eleos",
+   "edad_h": 0.1,
+   "transferencias": 1444,
+   "transferencias_6h": 1439,
+   "tenedores": 43,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 198,
+   "sin_movimiento_h": 0.0,
    "senales": [
     "serial_creator",
     "concentrated"
