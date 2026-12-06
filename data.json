@@ -337,11 +337,11 @@
    "whype_supply": 73539.09424650078
   },
   "2026-12-06": {
-   "block": 18290830,
+   "block": 18323316,
    "closed": false,
-   "fees_cum_hype": 10.135825435473238,
-   "usdc_supply": 6023832.126769,
-   "whype_supply": 72305.59237251939
+   "fees_cum_hype": 11.021764925863943,
+   "usdc_supply": 6024547.126769,
+   "whype_supply": 72394.97735212173
   }
  },
  "snapshots": [
@@ -28351,10 +28351,66 @@
      "vol_24h": 1043976
     }
    ]
+  },
+  {
+   "ts": 1796540469,
+   "block": 18323316,
+   "fee_account": "0x9b36ec4b5cff5f036f29bba2a493dd9204cc3570",
+   "gas_gwei": 0.50025,
+   "block_time_s": 0.1106,
+   "bridge_hype": 414332.445391059,
+   "rollup": {
+    "validators": 1,
+    "whitelist_enabled": true,
+    "confirm_period_blocks": 86400,
+    "paused": false,
+    "batches": 3330,
+    "upgrade_multisig": true,
+    "upgrade_threshold": 4,
+    "upgrade_owners": 11
+   },
+   "hype_usd": 58.868544963999994,
+   "kntq_usd": 0.19882612269428,
+   "tvl_usd": 11213244.761581792,
+   "dex_24h_usd": 42885565.07,
+   "dex_by_protocol": [
+    {
+     "name": "Uniswap V4",
+     "vol_24h": 14704052
+    },
+    {
+     "name": "Ramses CL V2",
+     "vol_24h": 5937053
+    },
+    {
+     "name": "Metric V1",
+     "vol_24h": 5711326
+    },
+    {
+     "name": "Montra",
+     "vol_24h": 5544070
+    },
+    {
+     "name": "Aero Slipstream",
+     "vol_24h": 4890295
+    },
+    {
+     "name": "nest AVR",
+     "vol_24h": 2214134
+    },
+    {
+     "name": "Ascend Launchpad",
+     "vol_24h": 1487880
+    },
+    {
+     "name": "GMGN",
+     "vol_24h": 1043976
+    }
+   ]
   }
  ],
  "withdrawals": {
-  "last_block": 18290830,
+  "last_block": 18323316,
   "by_day": {
    "2026-10-21": {
     "count": 3,
@@ -28636,8 +28692,8 @@
    "2026-12-02": 15442529,
    "2026-12-03": 11077252,
    "2026-12-04": 11880753,
-   "2026-12-05": 10866017,
-   "2026-12-06": 11195811
+   "2026-12-05": 10866100,
+   "2026-12-06": 11173161
   },
   "llama_app_fees_by_day": {
    "2026-10-24": 760,
@@ -28683,11 +28739,11 @@
    "2026-12-03": 608529.12,
    "2026-12-04": 408278.3399999999,
    "2026-12-05": 239054.26,
-   "2026-12-06": 243498.46000000002
+   "2026-12-06": 239946.77000000002
   }
  },
  "meta": {
-  "updated_ts": 1796536866,
+  "updated_ts": 1796540469,
   "genesis_day": "2026-10-19",
   "public_mainnet_day": "2026-11-09",
   "kntq_unlock": {
