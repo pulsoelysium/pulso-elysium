@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-05 23:01",
+ "actualizado_utc": "2026-12-06 00:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 7196,
-  "activos_ahora": 52,
-  "nunca_operados_24h_pct": 55.4,
-  "creadores_en_serie_7d": 1042,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 68.4,
-  "lanzamientos_7d": 76702,
+  "lanzamientos_24h": 7114,
+  "activos_ahora": 47,
+  "nunca_operados_24h_pct": 56.5,
+  "creadores_en_serie_7d": 1016,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 68.1,
+  "lanzamientos_7d": 73922,
   "ultimo_dia": {
    "dia": "2026-12-03",
    "lanzamientos": 11664,
@@ -196,11 +196,11 @@
    "simbolo": "AEGIS",
    "nombre": "Aegis",
    "launchpad": "0xb2ac…cb30",
-   "edad_h": 0.4,
-   "transferencias": 5513,
-   "transferencias_6h": 3112,
-   "tenedores": 451,
-   "top10_pct": 20.5,
+   "edad_h": 1.4,
+   "transferencias": 13563,
+   "transferencias_6h": 3727,
+   "tenedores": 606,
+   "top10_pct": 21.3,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.0,
    "senales": []
@@ -210,11 +210,11 @@
    "simbolo": "AI",
    "nombre": "Artificial Inu",
    "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 2.3,
-   "transferencias": 26871,
-   "transferencias_6h": 1537,
-   "tenedores": 667,
-   "top10_pct": 32.4,
+   "edad_h": 3.3,
+   "transferencias": 28368,
+   "transferencias_6h": 663,
+   "tenedores": 637,
+   "top10_pct": 30.3,
    "lanzamientos_creador_7d": 2,
    "sin_movimiento_h": 0.0,
    "senales": [
@@ -222,46 +222,29 @@
    ]
   },
   {
-   "token": "0x87efe382f9997a3be8344094078cad4f72f129a9",
-   "simbolo": "PMD",
-   "nombre": "Perp Money Dividend",
-   "launchpad": "0x12ee…5ef1",
-   "edad_h": 0.8,
-   "transferencias": 310,
-   "transferencias_6h": 237,
-   "tenedores": 5,
+   "token": "0xa475946e972e9a926a85bee4dcd59b4ffb7d1b4e",
+   "simbolo": "AI",
+   "nombre": "Artificial Inu",
+   "launchpad": "Montra",
+   "edad_h": 0.9,
+   "transferencias": 476,
+   "transferencias_6h": 261,
+   "tenedores": 8,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.6,
+   "sin_movimiento_h": 0.5,
    "senales": []
   },
   {
-   "token": "0xf5b22d71632a5f15cbb74de5312adb390882b777",
-   "simbolo": "WARTIME",
-   "nombre": "Wartime pfp",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.5,
-   "transferencias": 365,
-   "transferencias_6h": 141,
-   "tenedores": 181,
-   "top10_pct": 76.3,
-   "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 0.4,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0x0e31d9380083aa275779880afcdf6f1773b67777",
+   "token": "0x40a1851a085d29cb63312973e14debf6d15e7777",
    "simbolo": "AEGIS",
    "nombre": "Aegis",
    "launchpad": "Uniswap v4 (direct)",
    "edad_h": 0.3,
-   "transferencias": 437,
-   "transferencias_6h": 140,
-   "tenedores": 232,
-   "top10_pct": 82.0,
+   "transferencias": 447,
+   "transferencias_6h": 146,
+   "tenedores": 233,
+   "top10_pct": 79.4,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.1,
    "senales": [
@@ -270,151 +253,15 @@
    ]
   },
   {
-   "token": "0xe06895401cbeb074e543b451177bd9bb6dd22777",
-   "simbolo": "FAG6900",
-   "nombre": "Fear and Greed Index 6900",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.8,
-   "transferencias": 361,
-   "transferencias_6h": 138,
-   "tenedores": 178,
-   "top10_pct": 77.5,
-   "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 0.5,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0xa7e14934731aebc5def3acba930d8f831ede9777",
-   "simbolo": "EET",
-   "nombre": "EducationEmploymentTraining",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.2,
-   "transferencias": 358,
-   "transferencias_6h": 137,
-   "tenedores": 185,
-   "top10_pct": 76.3,
-   "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 0.1,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0x9a8e232e9d170e604a587e240011cd19608c7777",
+   "token": "0x9029ad5fd07803e8d6f850f6151f3f8352397777",
    "simbolo": "AEGIS",
    "nombre": "Aegis",
    "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.1,
-   "transferencias": 431,
-   "transferencias_6h": 137,
-   "tenedores": 234,
-   "top10_pct": 84.2,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0x649b9c2226c442f3ea7611ec7d52199b06c97777",
-   "simbolo": "AI",
-   "nombre": "Artificial Inu",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.6,
-   "transferencias": 431,
-   "transferencias_6h": 136,
-   "tenedores": 234,
-   "top10_pct": 83.7,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0xf7768d73e35ddbd8d541a930f36c625942e85777",
-   "simbolo": "EET",
-   "nombre": "EducationEmploymentTraining",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.4,
-   "transferencias": 357,
-   "transferencias_6h": 136,
-   "tenedores": 187,
-   "top10_pct": 73.8,
-   "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 0.2,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0xbaaec5deccf979a3c230cae1eb8493284a997777",
-   "simbolo": "AI",
-   "nombre": "Artificial Inu",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.8,
-   "transferencias": 430,
-   "transferencias_6h": 135,
-   "tenedores": 232,
-   "top10_pct": 80.1,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.6,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0x60b4a7c42f364bc5c3cd51bc68ae334487b27777",
-   "simbolo": "AI",
-   "nombre": "Artificial Inu",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 1.0,
-   "transferencias": 428,
-   "transferencias_6h": 135,
-   "tenedores": 234,
-   "top10_pct": 80.7,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.6,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0x4c542362e4e75c12d0603c2a2363267cb8daa777",
-   "simbolo": "OPSEC",
-   "nombre": "OPSEC Squirrel",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.9,
-   "transferencias": 354,
-   "transferencias_6h": 134,
-   "tenedores": 184,
-   "top10_pct": 75.6,
-   "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 0.7,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0xb64de7f81d335a9248c76dd3df830d90be387777",
-   "simbolo": "WARTIME",
-   "nombre": "Wartime pfp",
-   "launchpad": "Uniswap v4 (direct)",
    "edad_h": 0.5,
-   "transferencias": 423,
-   "transferencias_6h": 132,
-   "tenedores": 231,
-   "top10_pct": 82.9,
+   "transferencias": 444,
+   "transferencias_6h": 144,
+   "tenedores": 232,
+   "top10_pct": 82.2,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.3,
    "senales": [
@@ -423,17 +270,170 @@
    ]
   },
   {
-   "token": "0xeca5a1fc2b01414c0508e35c2abb9a7da4666777",
+   "token": "0x25f8c8c91329042d2ae8f1dba278bc2672f67777",
+   "simbolo": "AEGIS",
+   "nombre": "Aegis",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.9,
+   "transferencias": 439,
+   "transferencias_6h": 141,
+   "tenedores": 233,
+   "top10_pct": 80.3,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.6,
+   "senales": [
+    "concentrated",
+    "liquidity_removed"
+   ]
+  },
+  {
+   "token": "0xd6cdef926650553afba446f737006ebb192b4777",
    "simbolo": "EET",
    "nombre": "EducationEmploymentTraining",
    "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.6,
-   "transferencias": 349,
-   "transferencias_6h": 131,
-   "tenedores": 178,
-   "top10_pct": 73.2,
+   "edad_h": 0.4,
+   "transferencias": 365,
+   "transferencias_6h": 141,
+   "tenedores": 177,
+   "top10_pct": 79.7,
+   "lanzamientos_creador_7d": 2,
+   "sin_movimiento_h": 0.3,
+   "senales": [
+    "concentrated",
+    "liquidity_removed"
+   ]
+  },
+  {
+   "token": "0x74f745c08b95c1d43fca0522780410b6514a7777",
+   "simbolo": "AEGIS",
+   "nombre": "Aegis",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.8,
+   "transferencias": 434,
+   "transferencias_6h": 138,
+   "tenedores": 231,
+   "top10_pct": 81.7,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.5,
+   "senales": [
+    "concentrated",
+    "liquidity_removed"
+   ]
+  },
+  {
+   "token": "0x0616c0ae19ba65758a5a95b4ccadbfa45fc74777",
+   "simbolo": "EET",
+   "nombre": "EducationEmploymentTraining",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.3,
+   "transferencias": 360,
+   "transferencias_6h": 138,
+   "tenedores": 181,
+   "top10_pct": 76.0,
+   "lanzamientos_creador_7d": 2,
+   "sin_movimiento_h": 0.2,
+   "senales": [
+    "concentrated",
+    "liquidity_removed"
+   ]
+  },
+  {
+   "token": "0xe63106e3b6343a25d1513c48048c199387d47777",
+   "simbolo": "EET",
+   "nombre": "EducationEmploymentTraining",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.8,
+   "transferencias": 359,
+   "transferencias_6h": 137,
+   "tenedores": 183,
+   "top10_pct": 75.0,
    "lanzamientos_creador_7d": 2,
    "sin_movimiento_h": 0.5,
+   "senales": [
+    "concentrated",
+    "liquidity_removed"
+   ]
+  },
+  {
+   "token": "0xab72bbbbccf5478c10a706261f49ca9747997777",
+   "simbolo": "EET",
+   "nombre": "EducationEmploymentTraining",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.9,
+   "transferencias": 356,
+   "transferencias_6h": 136,
+   "tenedores": 183,
+   "top10_pct": 75.7,
+   "lanzamientos_creador_7d": 2,
+   "sin_movimiento_h": 0.6,
+   "senales": [
+    "concentrated",
+    "liquidity_removed"
+   ]
+  },
+  {
+   "token": "0x2a2c6be3e5c8133d6aabb8e88832a699104d7777",
+   "simbolo": "AEGIS",
+   "nombre": "Aegis",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.7,
+   "transferencias": 426,
+   "transferencias_6h": 134,
+   "tenedores": 232,
+   "top10_pct": 80.4,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "concentrated",
+    "liquidity_removed"
+   ]
+  },
+  {
+   "token": "0x8f64ff5c6c2b88f01eef02ee16f0b2b1dcc65777",
+   "simbolo": "IGU",
+   "nombre": "I Give Up",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.2,
+   "transferencias": 352,
+   "transferencias_6h": 133,
+   "tenedores": 179,
+   "top10_pct": 78.3,
+   "lanzamientos_creador_7d": 2,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "concentrated",
+    "liquidity_removed"
+   ]
+  },
+  {
+   "token": "0x5c73f7c82350df0374c0011b2e6fd68493817777",
+   "simbolo": "AI",
+   "nombre": "Artificial Inu",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.2,
+   "transferencias": 425,
+   "transferencias_6h": 133,
+   "tenedores": 234,
+   "top10_pct": 86.7,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "concentrated",
+    "liquidity_removed"
+   ]
+  },
+  {
+   "token": "0xb4ad66bde92820092494083717d05a226f6cc777",
+   "simbolo": "EET",
+   "nombre": "EducationEmploymentTraining",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.5,
+   "transferencias": 345,
+   "transferencias_6h": 129,
+   "tenedores": 177,
+   "top10_pct": 78.5,
+   "lanzamientos_creador_7d": 2,
+   "sin_movimiento_h": 0.3,
    "senales": [
     "concentrated",
     "liquidity_removed"
