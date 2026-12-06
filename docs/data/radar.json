@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-06 01:01",
+ "actualizado_utc": "2026-12-06 01:47",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 7032,
-  "activos_ahora": 46,
+  "lanzamientos_24h": 6937,
+  "activos_ahora": 54,
   "nunca_operados_24h_pct": 56.8,
-  "creadores_en_serie_7d": 966,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 68.4,
-  "lanzamientos_7d": 71536,
+  "creadores_en_serie_7d": 959,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 68.7,
+  "lanzamientos_7d": 70811,
   "ultimo_dia": {
    "dia": "2026-12-04",
    "lanzamientos": 10112,
@@ -163,7 +163,7 @@
    "lanzamientos": 248,
    "nunca_operados_pct": 99.6,
    "activos_24h_pct": 0.0,
-   "vida_mediana_min": 4
+   "vida_mediana_min": 0
   },
   {
    "contrato": "0xb3ff8ab07f055530aebbae8d73e03d12e6e49d94",
@@ -196,11 +196,11 @@
    "simbolo": "AI",
    "nombre": "Artificial Inu",
    "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 4.3,
-   "transferencias": 36620,
-   "transferencias_6h": 3094,
-   "tenedores": 940,
-   "top10_pct": 29.8,
+   "edad_h": 5.1,
+   "transferencias": 37737,
+   "transferencias_6h": 3545,
+   "tenedores": 877,
+   "top10_pct": 30.9,
    "lanzamientos_creador_7d": 2,
    "sin_movimiento_h": 0.0,
    "senales": [
@@ -212,11 +212,25 @@
    "simbolo": "AEGIS",
    "nombre": "Aegis",
    "launchpad": "0xb2ac…cb30",
-   "edad_h": 2.4,
-   "transferencias": 16074,
-   "transferencias_6h": 1166,
-   "tenedores": 516,
-   "top10_pct": 22.0,
+   "edad_h": 3.1,
+   "transferencias": 16626,
+   "transferencias_6h": 1473,
+   "tenedores": 517,
+   "top10_pct": 21.9,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": []
+  },
+  {
+   "token": "0x01f162740d112b09869a0d2abb744c35e5181fb4",
+   "simbolo": "TFG",
+   "nombre": "TradFiGo",
+   "launchpad": "Montra",
+   "edad_h": 0.8,
+   "transferencias": 1033,
+   "transferencias_6h": 680,
+   "tenedores": 110,
+   "top10_pct": 35.7,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.0,
    "senales": []
@@ -226,31 +240,50 @@
    "simbolo": "FAG",
    "nombre": "FAG6900",
    "launchpad": "Eleos",
-   "edad_h": 1.0,
+   "edad_h": 1.8,
    "transferencias": 612,
    "transferencias_6h": 512,
    "tenedores": 3,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 3,
-   "sin_movimiento_h": 0.7,
+   "lanzamientos_creador_7d": 5,
+   "sin_movimiento_h": 1.5,
    "senales": [
+    "serial_creator",
+    "liquidity_removed",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xbb1e3bfa6446d51ca7b5131449773bafa4c4c0c6",
+   "simbolo": "R=EKT",
+   "nombre": "R=EKT",
+   "launchpad": "Eleos",
+   "edad_h": 0.6,
+   "transferencias": 471,
+   "transferencias_6h": 464,
+   "tenedores": 2,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 5,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator",
     "liquidity_removed"
    ]
   },
   {
-   "token": "0x71d1fb26a664454ab1699ff77fc692eec01d716b",
-   "simbolo": "AI",
-   "nombre": "Animal Influencers",
+   "token": "0x58ab07d10d0a90e89c9148dd0e82a1e173a609bd",
+   "simbolo": "CHUCHU",
+   "nombre": "catwifhat",
    "launchpad": "Eleos",
    "edad_h": 0.1,
-   "transferencias": 410,
-   "transferencias_6h": 400,
-   "tenedores": 8,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 3,
+   "transferencias": 456,
+   "transferencias_6h": 448,
+   "tenedores": 47,
+   "top10_pct": 54.1,
+   "lanzamientos_creador_7d": 5,
    "sin_movimiento_h": 0.0,
    "senales": [
-    "liquidity_removed"
+    "serial_creator"
    ]
   },
   {
@@ -258,28 +291,66 @@
    "simbolo": "LEAF",
    "nombre": "Quantum Leaf",
    "launchpad": "Montra",
-   "edad_h": 1.1,
-   "transferencias": 814,
-   "transferencias_6h": 374,
-   "tenedores": 63,
-   "top10_pct": 66.9,
+   "edad_h": 1.9,
+   "transferencias": 923,
+   "transferencias_6h": 428,
+   "tenedores": 42,
+   "top10_pct": 77.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": []
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x71d1fb26a664454ab1699ff77fc692eec01d716b",
+   "simbolo": "AI",
+   "nombre": "Animal Influencers",
+   "launchpad": "Eleos",
+   "edad_h": 0.9,
+   "transferencias": 410,
+   "transferencias_6h": 400,
+   "tenedores": 8,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 5,
+   "sin_movimiento_h": 0.8,
+   "senales": [
+    "serial_creator",
+    "liquidity_removed"
+   ]
   },
   {
    "token": "0xed5d94844a514a11e99248ca1f07d284174d3dfb",
    "simbolo": ":)",
    "nombre": ":)",
    "launchpad": "Eleos",
-   "edad_h": 0.8,
+   "edad_h": 1.6,
    "transferencias": 327,
    "transferencias_6h": 321,
    "tenedores": 3,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 3,
-   "sin_movimiento_h": 0.7,
+   "lanzamientos_creador_7d": 5,
+   "sin_movimiento_h": 1.4,
    "senales": [
+    "serial_creator",
+    "liquidity_removed",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xe3eb27d21b925af00a2c86ae60116c9f3b310777",
+   "simbolo": "CALLING",
+   "nombre": "JUST START CALLING",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.5,
+   "transferencias": 370,
+   "transferencias_6h": 144,
+   "tenedores": 180,
+   "top10_pct": 81.7,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "concentrated",
     "liquidity_removed"
    ]
   },
@@ -288,13 +359,31 @@
    "simbolo": "AI",
    "nombre": "Artificial Inu",
    "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.7,
+   "edad_h": 1.5,
    "transferencias": 440,
    "transferencias_6h": 142,
    "tenedores": 233,
    "top10_pct": 80.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.5,
+   "sin_movimiento_h": 1.2,
+   "senales": [
+    "concentrated",
+    "liquidity_removed",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xdf2d682ea60aad18c685a9d96027df4433037777",
+   "simbolo": "AI",
+   "nombre": "Artificial Inu",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.7,
+   "transferencias": 439,
+   "transferencias_6h": 141,
+   "tenedores": 233,
+   "top10_pct": 81.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.6,
    "senales": [
     "concentrated",
     "liquidity_removed"
@@ -305,13 +394,30 @@
    "simbolo": "CALLING",
    "nombre": "JUST START CALLING",
    "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.3,
+   "edad_h": 1.1,
    "transferencias": 363,
    "transferencias_6h": 140,
    "tenedores": 183,
    "top10_pct": 72.9,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
+   "sin_movimiento_h": 0.9,
+   "senales": [
+    "concentrated",
+    "liquidity_removed"
+   ]
+  },
+  {
+   "token": "0x08dc1fd5a915610f6c9019445c9771ff11d97777",
+   "simbolo": "TFG",
+   "nombre": "TradFiGo",
+   "launchpad": "Uniswap v4 (direct)",
+   "edad_h": 0.4,
+   "transferencias": 435,
+   "transferencias_6h": 139,
+   "tenedores": 234,
+   "top10_pct": 78.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
    "senales": [
     "concentrated",
     "liquidity_removed"
@@ -322,115 +428,13 @@
    "simbolo": "AI",
    "nombre": "Artificial Inu",
    "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.3,
+   "edad_h": 1.1,
    "transferencias": 434,
    "transferencias_6h": 138,
    "tenedores": 233,
    "top10_pct": 80.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0x4dc91eb01da21cf02f218d537736c9abccfe7777",
-   "simbolo": "AI",
-   "nombre": "Artificial Inu",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.6,
-   "transferencias": 433,
-   "transferencias_6h": 138,
-   "tenedores": 231,
-   "top10_pct": 83.4,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0x90c90a07cd9b434b585bf701034cd77068e27777",
-   "simbolo": "AI",
-   "nombre": "Artificial Inu",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.4,
-   "transferencias": 432,
-   "transferencias_6h": 137,
-   "tenedores": 232,
-   "top10_pct": 79.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0x8c014f1239ae1153045ea2257722818ece049777",
-   "simbolo": "CALLING",
-   "nombre": "JUST START CALLING",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.7,
-   "transferencias": 358,
-   "transferencias_6h": 137,
-   "tenedores": 185,
-   "top10_pct": 74.9,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.5,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0x11615d7093c4c399169482d58701f869a0a38777",
-   "simbolo": "qwerty",
-   "nombre": "Cat Password",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.6,
-   "transferencias": 358,
-   "transferencias_6h": 137,
-   "tenedores": 183,
-   "top10_pct": 75.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0xaced14d852912df9a6926990322cb709437fd777",
-   "simbolo": "CALLING",
-   "nombre": "JUST START CALLING",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.4,
-   "transferencias": 357,
-   "transferencias_6h": 136,
-   "tenedores": 184,
-   "top10_pct": 76.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
-   "senales": [
-    "concentrated",
-    "liquidity_removed"
-   ]
-  },
-  {
-   "token": "0xcbb84fda9cfd76418748e2ba94d0fff8f22b7777",
-   "simbolo": "FAG",
-   "nombre": "FAG6900",
-   "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 0.9,
-   "transferencias": 429,
-   "transferencias_6h": 135,
-   "tenedores": 232,
-   "top10_pct": 84.2,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.7,
+   "sin_movimiento_h": 0.9,
    "senales": [
     "concentrated",
     "liquidity_removed"
