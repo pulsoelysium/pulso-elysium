@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-07 21:01",
+ "actualizado_utc": "2026-12-07 22:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 9200,
-  "activos_ahora": 318,
-  "nunca_operados_24h_pct": 56.1,
+  "lanzamientos_24h": 9310,
+  "activos_ahora": 323,
+  "nunca_operados_24h_pct": 55.5,
   "creadores_en_serie_7d": 905,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 73.4,
-  "lanzamientos_7d": 76997,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 73.7,
+  "lanzamientos_7d": 76829,
   "ultimo_dia": {
    "dia": "2026-12-05",
    "lanzamientos": 7111,
@@ -200,17 +200,31 @@
  ],
  "tokens": [
   {
+   "token": "0x649607c1d577d9c963e978cbcc7734c16b2320e7",
+   "simbolo": "SOLVE",
+   "nombre": "Resolve",
+   "launchpad": "0xe6e7…8075",
+   "edad_h": 6.2,
+   "transferencias": 7842,
+   "transferencias_6h": 3750,
+   "tenedores": 441,
+   "top10_pct": 17.2,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": []
+  },
+  {
    "token": "0xeb0065826addcd2911a6c41f0df0144abb293afc",
    "simbolo": "PAPR",
    "nombre": "PAPR",
    "launchpad": "Montra",
-   "edad_h": 7.8,
-   "transferencias": 7311,
-   "transferencias_6h": 3644,
-   "tenedores": 252,
-   "top10_pct": 33.0,
+   "edad_h": 8.8,
+   "transferencias": 7447,
+   "transferencias_6h": 3730,
+   "tenedores": 244,
+   "top10_pct": 33.9,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
+   "sin_movimiento_h": 0.1,
    "senales": []
   },
   {
@@ -218,13 +232,13 @@
    "simbolo": "Cockroach",
    "nombre": "Multi Cycle Cockroach",
    "launchpad": "Eleos",
-   "edad_h": 5.3,
+   "edad_h": 6.3,
    "transferencias": 3612,
    "transferencias_6h": 3606,
    "tenedores": 194,
    "top10_pct": 83.3,
-   "lanzamientos_creador_7d": 89,
-   "sin_movimiento_h": 5.0,
+   "lanzamientos_creador_7d": 97,
+   "sin_movimiento_h": 6.0,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -232,34 +246,21 @@
    ]
   },
   {
-   "token": "0x649607c1d577d9c963e978cbcc7734c16b2320e7",
-   "simbolo": "SOLVE",
-   "nombre": "Resolve",
-   "launchpad": "0xe6e7…8075",
-   "edad_h": 5.2,
-   "transferencias": 7608,
-   "transferencias_6h": 3596,
-   "tenedores": 459,
-   "top10_pct": 15.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": []
-  },
-  {
    "token": "0x13f7b9f4cfde7f006d908784e8e4889d671f3248",
    "simbolo": "Marcello",
    "nombre": "The Artist",
    "launchpad": "Eleos",
-   "edad_h": 6.8,
+   "edad_h": 7.8,
    "transferencias": 3604,
    "transferencias_6h": 3592,
    "tenedores": 163,
    "top10_pct": 96.8,
-   "lanzamientos_creador_7d": 89,
-   "sin_movimiento_h": 0.6,
+   "lanzamientos_creador_7d": 97,
+   "sin_movimiento_h": 1.6,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -267,13 +268,13 @@
    "simbolo": "FUNNY",
    "nombre": "Funny Money",
    "launchpad": "Eleos",
-   "edad_h": 4.4,
+   "edad_h": 5.4,
    "transferencias": 3523,
    "transferencias_6h": 3521,
    "tenedores": 184,
    "top10_pct": 90.6,
-   "lanzamientos_creador_7d": 89,
-   "sin_movimiento_h": 4.2,
+   "lanzamientos_creador_7d": 97,
+   "sin_movimiento_h": 5.2,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -285,16 +286,17 @@
    "simbolo": "DECAY",
    "nombre": "decay",
    "launchpad": "Eleos",
-   "edad_h": 5.7,
+   "edad_h": 6.7,
    "transferencias": 3379,
    "transferencias_6h": 3368,
    "tenedores": 177,
    "top10_pct": 98.8,
-   "lanzamientos_creador_7d": 89,
-   "sin_movimiento_h": 0.6,
+   "lanzamientos_creador_7d": 97,
+   "sin_movimiento_h": 1.6,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -302,15 +304,16 @@
    "simbolo": "DECAY",
    "nombre": "decay",
    "launchpad": "Eleos",
-   "edad_h": 6.1,
+   "edad_h": 7.1,
    "transferencias": 3392,
    "transferencias_6h": 3368,
    "tenedores": 187,
    "top10_pct": 29.1,
-   "lanzamientos_creador_7d": 89,
-   "sin_movimiento_h": 0.6,
+   "lanzamientos_creador_7d": 97,
+   "sin_movimiento_h": 1.6,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
    ]
   },
   {
@@ -318,13 +321,13 @@
    "simbolo": "BULL",
    "nombre": "The Bull",
    "launchpad": "Eleos",
-   "edad_h": 8.9,
+   "edad_h": 9.9,
    "transferencias": 3265,
    "transferencias_6h": 3252,
    "tenedores": 2,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 80,
-   "sin_movimiento_h": 8.5,
+   "sin_movimiento_h": 9.5,
    "senales": [
     "serial_creator",
     "inactive"
@@ -335,13 +338,13 @@
    "simbolo": "FOMOEGG",
    "nombre": "fomoegg",
    "launchpad": "Eleos",
-   "edad_h": 10.5,
+   "edad_h": 11.5,
    "transferencias": 3221,
    "transferencias_6h": 3216,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 80,
-   "sin_movimiento_h": 10.1,
+   "sin_movimiento_h": 11.1,
    "senales": [
     "serial_creator",
     "inactive"
@@ -352,30 +355,33 @@
    "simbolo": "HDD",
    "nombre": "Hard Disk Dog",
    "launchpad": "Eleos",
-   "edad_h": 4.6,
+   "edad_h": 5.6,
    "transferencias": 4280,
    "transferencias_6h": 2931,
    "tenedores": 2,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.6,
-   "senales": []
+   "sin_movimiento_h": 1.6,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0xe916284d8532ede097eea46991581ab1f5d8f03d",
    "simbolo": "Pois",
    "nombre": "Pois",
    "launchpad": "Eleos",
-   "edad_h": 4.9,
+   "edad_h": 5.9,
    "transferencias": 2909,
    "transferencias_6h": 2902,
    "tenedores": 157,
    "top10_pct": 92.5,
-   "lanzamientos_creador_7d": 89,
-   "sin_movimiento_h": 0.6,
+   "lanzamientos_creador_7d": 97,
+   "sin_movimiento_h": 1.6,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -383,13 +389,13 @@
    "simbolo": "BITCOINER",
    "nombre": "Bitcoiner",
    "launchpad": "Eleos",
-   "edad_h": 10.2,
+   "edad_h": 11.2,
    "transferencias": 2861,
    "transferencias_6h": 2856,
    "tenedores": 152,
    "top10_pct": 59.9,
-   "lanzamientos_creador_7d": 89,
-   "sin_movimiento_h": 9.9,
+   "lanzamientos_creador_7d": 97,
+   "sin_movimiento_h": 10.9,
    "senales": [
     "serial_creator",
     "inactive"
@@ -400,16 +406,17 @@
    "simbolo": "DECAY",
    "nombre": "decay",
    "launchpad": "Eleos",
-   "edad_h": 6.3,
+   "edad_h": 7.3,
    "transferencias": 2846,
    "transferencias_6h": 2831,
    "tenedores": 148,
    "top10_pct": 86.3,
-   "lanzamientos_creador_7d": 89,
-   "sin_movimiento_h": 0.6,
+   "lanzamientos_creador_7d": 97,
+   "sin_movimiento_h": 1.6,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -417,13 +424,13 @@
    "simbolo": "BULL",
    "nombre": "The Bull",
    "launchpad": "Eleos",
-   "edad_h": 10.2,
+   "edad_h": 11.2,
    "transferencias": 2821,
    "transferencias_6h": 2810,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 80,
-   "sin_movimiento_h": 9.8,
+   "sin_movimiento_h": 10.8,
    "senales": [
     "serial_creator",
     "inactive"
@@ -434,13 +441,13 @@
    "simbolo": "Cat",
    "nombre": "Schrödinger's Cat",
    "launchpad": "Eleos",
-   "edad_h": 10.2,
+   "edad_h": 11.2,
    "transferencias": 2797,
    "transferencias_6h": 2788,
    "tenedores": 101,
    "top10_pct": 22.9,
    "lanzamientos_creador_7d": 464,
-   "sin_movimiento_h": 9.9,
+   "sin_movimiento_h": 10.9,
    "senales": [
     "serial_creator",
     "inactive"
