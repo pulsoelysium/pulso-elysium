@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-07 01:56",
+ "actualizado_utc": "2026-12-07 02:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 7384,
-  "activos_ahora": 220,
-  "nunca_operados_24h_pct": 61.2,
+  "lanzamientos_24h": 7392,
+  "activos_ahora": 222,
+  "nunca_operados_24h_pct": 61.3,
   "creadores_en_serie_7d": 972,
   "pct_lanzamientos_de_creadores_en_serie_7d": 70.7,
-  "lanzamientos_7d": 76409,
+  "lanzamientos_7d": 76416,
   "ultimo_dia": {
    "dia": "2026-12-05",
    "lanzamientos": 7111,
@@ -200,6 +200,20 @@
  ],
  "tokens": [
   {
+   "token": "0x1de6dc5e51967671bbc85244a5ce29aef141b7d9",
+   "simbolo": "HERMES",
+   "nombre": "Hermes",
+   "launchpad": "Montra",
+   "edad_h": 6.6,
+   "transferencias": 27522,
+   "transferencias_6h": 5344,
+   "tenedores": 647,
+   "top10_pct": 24.4,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": []
+  },
+  {
    "token": "0xcdecbb359f4d374d33b08d657f4a39e6e2b92847",
    "simbolo": "KPURR",
    "nombre": "kPurr",
@@ -209,7 +223,7 @@
    "transferencias_6h": 3261,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 17,
+   "lanzamientos_creador_7d": 18,
    "sin_movimiento_h": 1.1,
    "senales": [
     "serial_creator",
@@ -221,7 +235,7 @@
    "simbolo": "BLOB",
    "nombre": "BlobElysium",
    "launchpad": "Eleos",
-   "edad_h": 13.6,
+   "edad_h": 13.7,
    "transferencias": 3251,
    "transferencias_6h": 3249,
    "tenedores": 100,
@@ -244,7 +258,7 @@
    "tenedores": 173,
    "top10_pct": 57.5,
    "lanzamientos_creador_7d": 177,
-   "sin_movimiento_h": 7.2,
+   "sin_movimiento_h": 7.3,
    "senales": [
     "serial_creator",
     "inactive"
@@ -261,7 +275,7 @@
    "tenedores": 169,
    "top10_pct": 92.8,
    "lanzamientos_creador_7d": 177,
-   "sin_movimiento_h": 7.2,
+   "sin_movimiento_h": 7.3,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -291,13 +305,13 @@
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 13.7,
+   "edad_h": 13.8,
    "transferencias": 2798,
    "transferencias_6h": 2781,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 49,
-   "sin_movimiento_h": 7.2,
+   "sin_movimiento_h": 7.3,
    "senales": [
     "serial_creator",
     "inactive"
@@ -313,8 +327,8 @@
    "transferencias_6h": 2474,
    "tenedores": 122,
    "top10_pct": 90.8,
-   "lanzamientos_creador_7d": 42,
-   "sin_movimiento_h": 1.2,
+   "lanzamientos_creador_7d": 43,
+   "sin_movimiento_h": 1.3,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -326,7 +340,7 @@
    "simbolo": "FUNNY",
    "nombre": "Funny",
    "launchpad": "Eleos",
-   "edad_h": 14.3,
+   "edad_h": 14.4,
    "transferencias": 2333,
    "transferencias_6h": 2331,
    "tenedores": 100,
@@ -343,7 +357,7 @@
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 14.0,
+   "edad_h": 14.1,
    "transferencias": 2166,
    "transferencias_6h": 2162,
    "tenedores": 0,
@@ -360,13 +374,13 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 14.4,
+   "edad_h": 14.5,
    "transferencias": 2080,
    "transferencias_6h": 2078,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 49,
-   "sin_movimiento_h": 14.3,
+   "sin_movimiento_h": 14.4,
    "senales": [
     "serial_creator",
     "inactive"
@@ -377,13 +391,13 @@
    "simbolo": "UNSEEN",
    "nombre": "unseen",
    "launchpad": "Eleos",
-   "edad_h": 1.1,
+   "edad_h": 1.2,
    "transferencias": 2048,
    "transferencias_6h": 2046,
    "tenedores": 101,
    "top10_pct": 55.1,
-   "lanzamientos_creador_7d": 42,
-   "sin_movimiento_h": 0.8,
+   "lanzamientos_creador_7d": 43,
+   "sin_movimiento_h": 0.9,
    "senales": [
     "serial_creator"
    ]
@@ -399,9 +413,10 @@
    "tenedores": 100,
    "top10_pct": 41.6,
    "lanzamientos_creador_7d": 313,
-   "sin_movimiento_h": 0.9,
+   "sin_movimiento_h": 1.0,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
    ]
   },
   {
@@ -415,7 +430,7 @@
    "tenedores": 101,
    "top10_pct": 31.6,
    "lanzamientos_creador_7d": 313,
-   "sin_movimiento_h": 7.2,
+   "sin_movimiento_h": 7.3,
    "senales": [
     "serial_creator",
     "inactive"
@@ -426,30 +441,13 @@
    "simbolo": "KPURR",
    "nombre": "kPurr",
    "launchpad": "Eleos",
-   "edad_h": 1.7,
+   "edad_h": 1.8,
    "transferencias": 1964,
    "transferencias_6h": 1962,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 17,
-   "sin_movimiento_h": 1.5,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xdf64a5ec55d1aa1c54ffa4320c6a3b6b05877b95",
-   "simbolo": "STONK",
-   "nombre": "StonkBrokers",
-   "launchpad": "Eleos",
-   "edad_h": 15.1,
-   "transferencias": 1966,
-   "transferencias_6h": 1958,
-   "tenedores": 100,
-   "top10_pct": 38.4,
-   "lanzamientos_creador_7d": 313,
-   "sin_movimiento_h": 15.0,
+   "lanzamientos_creador_7d": 18,
+   "sin_movimiento_h": 1.6,
    "senales": [
     "serial_creator",
     "inactive"
