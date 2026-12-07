@@ -1,18 +1,18 @@
 {
- "actualizado_utc": "2026-12-07 01:01",
+ "actualizado_utc": "2026-12-07 01:56",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 7276,
-  "activos_ahora": 185,
+  "lanzamientos_24h": 7384,
+  "activos_ahora": 220,
   "nunca_operados_24h_pct": 61.2,
-  "creadores_en_serie_7d": 977,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 70.5,
-  "lanzamientos_7d": 76462,
+  "creadores_en_serie_7d": 972,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 70.7,
+  "lanzamientos_7d": 76409,
   "ultimo_dia": {
    "dia": "2026-12-05",
-   "lanzamientos": 6798,
-   "nunca_operados_pct": 56.4,
-   "murieron_2h_pct": 37.3,
+   "lanzamientos": 7111,
+   "nunca_operados_pct": 57.2,
+   "murieron_2h_pct": 36.5,
    "activos_24h_pct": 0.2
   }
  },
@@ -110,9 +110,9 @@
   },
   {
    "dia": "2026-12-05",
-   "lanzamientos": 6798,
-   "nunca_operados_pct": 56.4,
-   "murieron_2h_pct": 37.3,
+   "lanzamientos": 7111,
+   "nunca_operados_pct": 57.2,
+   "murieron_2h_pct": 36.5,
    "activos_24h_pct": 0.2
   }
  ],
@@ -120,8 +120,8 @@
   {
    "contrato": "0x38d3ef3a06d18fa3286fb5deafe611be725fcd15",
    "nombre": "Montra",
-   "lanzamientos": 61159,
-   "nunca_operados_pct": 54.2,
+   "lanzamientos": 61444,
+   "nunca_operados_pct": 54.3,
    "activos_24h_pct": 0.4,
    "vida_mediana_min": 1
   },
@@ -136,16 +136,16 @@
   {
    "contrato": "0x1d1c51b9d07fd27d36412a2b66cc23d19eb3e518",
    "nombre": "Uniswap v4 (direct)",
-   "lanzamientos": 4335,
-   "nunca_operados_pct": 28.7,
+   "lanzamientos": 4355,
+   "nunca_operados_pct": 28.5,
    "activos_24h_pct": 1.9,
    "vida_mediana_min": 7
   },
   {
    "contrato": "0x63f6a8a8d0257c0363251a50cde8a8b1046e4d19",
    "nombre": "Ascend",
-   "lanzamientos": 559,
-   "nunca_operados_pct": 15.6,
+   "lanzamientos": 560,
+   "nunca_operados_pct": 15.7,
    "activos_24h_pct": 1.4,
    "vida_mediana_min": 2
   },
@@ -192,7 +192,7 @@
   {
    "contrato": "",
    "nombre": "otros",
-   "lanzamientos": 2650,
+   "lanzamientos": 2657,
    "nunca_operados_pct": 20.9,
    "activos_24h_pct": 5.8,
    "vida_mediana_min": 11
@@ -200,33 +200,20 @@
  ],
  "tokens": [
   {
-   "token": "0x1de6dc5e51967671bbc85244a5ce29aef141b7d9",
-   "simbolo": "HERMES",
-   "nombre": "Hermes",
-   "launchpad": "Montra",
-   "edad_h": 5.6,
-   "transferencias": 26873,
-   "transferencias_6h": 4988,
-   "tenedores": 675,
-   "top10_pct": 24.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": []
-  },
-  {
    "token": "0xcdecbb359f4d374d33b08d657f4a39e6e2b92847",
    "simbolo": "KPURR",
    "nombre": "kPurr",
    "launchpad": "Eleos",
-   "edad_h": 0.4,
+   "edad_h": 1.4,
    "transferencias": 3269,
    "transferencias_6h": 3261,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 13,
-   "sin_movimiento_h": 0.1,
+   "lanzamientos_creador_7d": 17,
+   "sin_movimiento_h": 1.1,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
    ]
   },
   {
@@ -234,13 +221,13 @@
    "simbolo": "BLOB",
    "nombre": "BlobElysium",
    "launchpad": "Eleos",
-   "edad_h": 12.7,
+   "edad_h": 13.6,
    "transferencias": 3251,
    "transferencias_6h": 3249,
    "tenedores": 100,
    "top10_pct": 24.3,
-   "lanzamientos_creador_7d": 308,
-   "sin_movimiento_h": 12.5,
+   "lanzamientos_creador_7d": 313,
+   "sin_movimiento_h": 13.4,
    "senales": [
     "serial_creator",
     "inactive"
@@ -251,13 +238,13 @@
    "simbolo": "RAXOL",
    "nombre": "RAXOL",
    "launchpad": "Eleos",
-   "edad_h": 12.9,
+   "edad_h": 13.9,
    "transferencias": 3245,
    "transferencias_6h": 3236,
    "tenedores": 173,
    "top10_pct": 57.5,
    "lanzamientos_creador_7d": 177,
-   "sin_movimiento_h": 6.3,
+   "sin_movimiento_h": 7.2,
    "senales": [
     "serial_creator",
     "inactive"
@@ -268,13 +255,13 @@
    "simbolo": "SANTA",
    "nombre": "Santa Ai",
    "launchpad": "Eleos",
-   "edad_h": 12.6,
+   "edad_h": 13.6,
    "transferencias": 3206,
    "transferencias_6h": 3191,
    "tenedores": 169,
    "top10_pct": 92.8,
    "lanzamientos_creador_7d": 177,
-   "sin_movimiento_h": 6.3,
+   "sin_movimiento_h": 7.2,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -286,13 +273,13 @@
    "simbolo": "NEREO",
    "nombre": "Nereo",
    "launchpad": "Eleos",
-   "edad_h": 12.9,
+   "edad_h": 13.9,
    "transferencias": 2897,
    "transferencias_6h": 2895,
    "tenedores": 200,
    "top10_pct": 82.6,
    "lanzamientos_creador_7d": 406,
-   "sin_movimiento_h": 12.8,
+   "sin_movimiento_h": 13.7,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -304,13 +291,13 @@
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 12.8,
+   "edad_h": 13.7,
    "transferencias": 2798,
    "transferencias_6h": 2781,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 49,
-   "sin_movimiento_h": 6.3,
+   "sin_movimiento_h": 7.2,
    "senales": [
     "serial_creator",
     "inactive"
@@ -321,16 +308,17 @@
    "simbolo": "HAVEN",
    "nombre": "HAVEN",
    "launchpad": "Eleos",
-   "edad_h": 0.5,
+   "edad_h": 1.5,
    "transferencias": 2483,
    "transferencias_6h": 2474,
    "tenedores": 122,
    "top10_pct": 90.8,
-   "lanzamientos_creador_7d": 36,
-   "sin_movimiento_h": 0.3,
+   "lanzamientos_creador_7d": 42,
+   "sin_movimiento_h": 1.2,
    "senales": [
     "serial_creator",
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -338,13 +326,13 @@
    "simbolo": "FUNNY",
    "nombre": "Funny",
    "launchpad": "Eleos",
-   "edad_h": 13.4,
+   "edad_h": 14.3,
    "transferencias": 2333,
    "transferencias_6h": 2331,
    "tenedores": 100,
    "top10_pct": 24.0,
-   "lanzamientos_creador_7d": 308,
-   "sin_movimiento_h": 13.3,
+   "lanzamientos_creador_7d": 313,
+   "sin_movimiento_h": 14.2,
    "senales": [
     "serial_creator",
     "inactive"
@@ -355,13 +343,13 @@
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 13.1,
+   "edad_h": 14.0,
    "transferencias": 2166,
    "transferencias_6h": 2162,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 49,
-   "sin_movimiento_h": 13.0,
+   "sin_movimiento_h": 14.0,
    "senales": [
     "serial_creator",
     "inactive"
@@ -372,16 +360,32 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 13.5,
+   "edad_h": 14.4,
    "transferencias": 2080,
    "transferencias_6h": 2078,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 49,
-   "sin_movimiento_h": 13.4,
+   "sin_movimiento_h": 14.3,
    "senales": [
     "serial_creator",
     "inactive"
+   ]
+  },
+  {
+   "token": "0x7e33e76ea62a715eb91b0bdb333b090ae23557c9",
+   "simbolo": "UNSEEN",
+   "nombre": "unseen",
+   "launchpad": "Eleos",
+   "edad_h": 1.1,
+   "transferencias": 2048,
+   "transferencias_6h": 2046,
+   "tenedores": 101,
+   "top10_pct": 55.1,
+   "lanzamientos_creador_7d": 42,
+   "sin_movimiento_h": 0.8,
+   "senales": [
+    "serial_creator"
    ]
   },
   {
@@ -389,13 +393,13 @@
    "simbolo": "STONK",
    "nombre": "StonkBrokers",
    "launchpad": "Eleos",
-   "edad_h": 0.2,
+   "edad_h": 1.2,
    "transferencias": 2022,
    "transferencias_6h": 2020,
    "tenedores": 100,
    "top10_pct": 41.6,
-   "lanzamientos_creador_7d": 308,
-   "sin_movimiento_h": 0.0,
+   "lanzamientos_creador_7d": 313,
+   "sin_movimiento_h": 0.9,
    "senales": [
     "serial_creator"
    ]
@@ -405,13 +409,13 @@
    "simbolo": "STONK",
    "nombre": "StonkBrokers",
    "launchpad": "Eleos",
-   "edad_h": 13.8,
+   "edad_h": 14.8,
    "transferencias": 2022,
    "transferencias_6h": 1998,
    "tenedores": 101,
    "top10_pct": 31.6,
-   "lanzamientos_creador_7d": 308,
-   "sin_movimiento_h": 6.3,
+   "lanzamientos_creador_7d": 313,
+   "sin_movimiento_h": 7.2,
    "senales": [
     "serial_creator",
     "inactive"
@@ -422,15 +426,16 @@
    "simbolo": "KPURR",
    "nombre": "kPurr",
    "launchpad": "Eleos",
-   "edad_h": 0.8,
+   "edad_h": 1.7,
    "transferencias": 1964,
    "transferencias_6h": 1962,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 13,
-   "sin_movimiento_h": 0.6,
+   "lanzamientos_creador_7d": 17,
+   "sin_movimiento_h": 1.5,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
    ]
   },
   {
@@ -438,13 +443,13 @@
    "simbolo": "STONK",
    "nombre": "StonkBrokers",
    "launchpad": "Eleos",
-   "edad_h": 14.2,
+   "edad_h": 15.1,
    "transferencias": 1966,
    "transferencias_6h": 1958,
    "tenedores": 100,
    "top10_pct": 38.4,
-   "lanzamientos_creador_7d": 308,
-   "sin_movimiento_h": 14.0,
+   "lanzamientos_creador_7d": 313,
+   "sin_movimiento_h": 15.0,
    "senales": [
     "serial_creator",
     "inactive"
