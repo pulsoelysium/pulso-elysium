@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-08 08:01",
+ "actualizado_utc": "2026-12-08 09:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 9746,
-  "activos_ahora": 300,
-  "nunca_operados_24h_pct": 52.9,
-  "creadores_en_serie_7d": 872,
+  "lanzamientos_24h": 9722,
+  "activos_ahora": 306,
+  "nunca_operados_24h_pct": 53.1,
+  "creadores_en_serie_7d": 871,
   "pct_lanzamientos_de_creadores_en_serie_7d": 75.1,
-  "lanzamientos_7d": 76945,
+  "lanzamientos_7d": 76774,
   "ultimo_dia": {
    "dia": "2026-12-06",
    "lanzamientos": 7209,
@@ -200,33 +200,17 @@
  ],
  "tokens": [
   {
-   "token": "0x88aba052f14e38d5a9ee7f5e24f29a389e8ed90e",
-   "simbolo": "HI",
-   "nombre": "Hyper Inu",
-   "launchpad": "Eleos",
-   "edad_h": 1.2,
-   "transferencias": 5002,
-   "transferencias_6h": 4989,
-   "tenedores": 4,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 48,
-   "sin_movimiento_h": 0.6,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
    "token": "0x37a6ed72f13b15170c56539852710182223d8c92",
    "simbolo": "GLITCH",
    "nombre": "GLITCH",
    "launchpad": "Eleos",
-   "edad_h": 4.5,
+   "edad_h": 5.5,
    "transferencias": 4207,
    "transferencias_6h": 4182,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 48,
-   "sin_movimiento_h": 3.6,
+   "lanzamientos_creador_7d": 53,
+   "sin_movimiento_h": 4.6,
    "senales": [
     "serial_creator",
     "inactive"
@@ -237,13 +221,30 @@
    "simbolo": "GLITCH",
    "nombre": "GLITCH",
    "launchpad": "Eleos",
-   "edad_h": 5.2,
+   "edad_h": 6.2,
    "transferencias": 3718,
    "transferencias_6h": 3694,
    "tenedores": 4,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 48,
-   "sin_movimiento_h": 4.8,
+   "lanzamientos_creador_7d": 53,
+   "sin_movimiento_h": 5.8,
+   "senales": [
+    "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x8da33d6ef3d6d38b283d838817dd821c2bc137cb",
+   "simbolo": "GLITCH",
+   "nombre": "GLITCH",
+   "launchpad": "Eleos",
+   "edad_h": 4.8,
+   "transferencias": 3426,
+   "transferencias_6h": 3415,
+   "tenedores": 1,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 53,
+   "sin_movimiento_h": 4.5,
    "senales": [
     "serial_creator",
     "inactive"
@@ -254,32 +255,32 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 0.6,
+   "edad_h": 1.6,
    "transferencias": 3630,
-   "transferencias_6h": 3626,
+   "transferencias_6h": 3396,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 48,
-   "sin_movimiento_h": 0.3,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
-   "token": "0x8da33d6ef3d6d38b283d838817dd821c2bc137cb",
-   "simbolo": "GLITCH",
-   "nombre": "GLITCH",
-   "launchpad": "Eleos",
-   "edad_h": 3.8,
-   "transferencias": 3426,
-   "transferencias_6h": 3415,
-   "tenedores": 1,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 48,
-   "sin_movimiento_h": 3.5,
+   "lanzamientos_creador_7d": 53,
+   "sin_movimiento_h": 1.3,
    "senales": [
     "serial_creator",
     "inactive"
+   ]
+  },
+  {
+   "token": "0x6dade73035ca1cd1fde1a246c428ca512105635a",
+   "simbolo": "HERMES",
+   "nombre": "Hermes",
+   "launchpad": "Eleos",
+   "edad_h": 0.3,
+   "transferencias": 3354,
+   "transferencias_6h": 3346,
+   "tenedores": 2,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 53,
+   "sin_movimiento_h": 0.0,
+   "senales": [
+    "serial_creator"
    ]
   },
   {
@@ -287,13 +288,13 @@
    "simbolo": "BULL",
    "nombre": "The Bull",
    "launchpad": "Eleos",
-   "edad_h": 19.9,
+   "edad_h": 20.9,
    "transferencias": 3265,
    "transferencias_6h": 3252,
    "tenedores": 2,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 80,
-   "sin_movimiento_h": 19.5,
+   "sin_movimiento_h": 20.6,
    "senales": [
     "serial_creator",
     "inactive"
@@ -304,13 +305,13 @@
    "simbolo": "FOMOEGG",
    "nombre": "fomoegg",
    "launchpad": "Eleos",
-   "edad_h": 21.5,
+   "edad_h": 22.5,
    "transferencias": 3221,
    "transferencias_6h": 3216,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 80,
-   "sin_movimiento_h": 21.1,
+   "sin_movimiento_h": 22.3,
    "senales": [
     "serial_creator",
     "inactive"
@@ -321,13 +322,13 @@
    "simbolo": "BITCOINER",
    "nombre": "Bitcoiner",
    "launchpad": "Eleos",
-   "edad_h": 21.2,
+   "edad_h": 22.2,
    "transferencias": 2861,
    "transferencias_6h": 2856,
    "tenedores": 152,
    "top10_pct": 59.9,
    "lanzamientos_creador_7d": 130,
-   "sin_movimiento_h": 21.0,
+   "sin_movimiento_h": 22.1,
    "senales": [
     "serial_creator",
     "inactive"
@@ -338,30 +339,13 @@
    "simbolo": "BULL",
    "nombre": "The Bull",
    "launchpad": "Eleos",
-   "edad_h": 21.2,
+   "edad_h": 22.2,
    "transferencias": 2821,
    "transferencias_6h": 2810,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 80,
-   "sin_movimiento_h": 20.9,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x6e6a24a6c6a6a33effdd180297ee20d84014c186",
-   "simbolo": "GLITCH",
-   "nombre": "GLITCH",
-   "launchpad": "Eleos",
-   "edad_h": 1.8,
-   "transferencias": 2806,
-   "transferencias_6h": 2793,
-   "tenedores": 4,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 48,
-   "sin_movimiento_h": 1.5,
+   "sin_movimiento_h": 22.0,
    "senales": [
     "serial_creator",
     "inactive"
@@ -372,13 +356,13 @@
    "simbolo": "Cat",
    "nombre": "Schrödinger's Cat",
    "launchpad": "Eleos",
-   "edad_h": 21.2,
+   "edad_h": 22.2,
    "transferencias": 2797,
    "transferencias_6h": 2788,
    "tenedores": 101,
    "top10_pct": 22.9,
    "lanzamientos_creador_7d": 475,
-   "sin_movimiento_h": 21.0,
+   "sin_movimiento_h": 22.1,
    "senales": [
     "serial_creator",
     "inactive"
@@ -389,13 +373,13 @@
    "simbolo": "Pistacio",
    "nombre": "Pistacio",
    "launchpad": "Eleos",
-   "edad_h": 19.8,
+   "edad_h": 20.8,
    "transferencias": 2651,
    "transferencias_6h": 2649,
    "tenedores": 33,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 130,
-   "sin_movimiento_h": 19.5,
+   "sin_movimiento_h": 20.6,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -403,17 +387,33 @@
    ]
   },
   {
+   "token": "0x650fea6f3942f5702c77bc4c7560501253c5490b",
+   "simbolo": "HI",
+   "nombre": "Hyper Inu",
+   "launchpad": "Eleos",
+   "edad_h": 0.7,
+   "transferencias": 2665,
+   "transferencias_6h": 2613,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 53,
+   "sin_movimiento_h": 0.5,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
    "token": "0x1148a590816eb633d12136379d447e69982c8c2a",
    "simbolo": "BITCOINER",
    "nombre": "Bitcoiner",
    "launchpad": "Eleos",
-   "edad_h": 21.8,
+   "edad_h": 22.8,
    "transferencias": 2562,
    "transferencias_6h": 2543,
    "tenedores": 133,
    "top10_pct": 98.4,
    "lanzamientos_creador_7d": 130,
-   "sin_movimiento_h": 11.5,
+   "sin_movimiento_h": 12.5,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -425,30 +425,30 @@
    "simbolo": "BULL",
    "nombre": "The Bull",
    "launchpad": "Eleos",
-   "edad_h": 20.2,
+   "edad_h": 21.2,
    "transferencias": 2552,
    "transferencias_6h": 2530,
    "tenedores": 2,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 80,
-   "sin_movimiento_h": 11.5,
+   "sin_movimiento_h": 12.5,
    "senales": [
     "serial_creator",
     "inactive"
    ]
   },
   {
-   "token": "0xe7b9af000204267d1c6548a5159f042f11e234bb",
-   "simbolo": "HI",
-   "nombre": "Hyper Inu",
+   "token": "0xc07b755d1d1ef0dff5b32f40f6398a2bbdd612d2",
+   "simbolo": "TURBO",
+   "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 1.5,
-   "transferencias": 2492,
-   "transferencias_6h": 2462,
-   "tenedores": 2,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 48,
-   "sin_movimiento_h": 1.3,
+   "edad_h": 20.3,
+   "transferencias": 2456,
+   "transferencias_6h": 2454,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 80,
+   "sin_movimiento_h": 20.1,
    "senales": [
     "serial_creator",
     "inactive"
