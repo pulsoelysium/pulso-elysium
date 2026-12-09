@@ -358,11 +358,11 @@
    "whype_supply": 78496.55646389171
   },
   "2026-12-09": {
-   "block": 20474199,
+   "block": 20480084,
    "closed": false,
-   "fees_cum_hype": 13.922846340079525,
+   "fees_cum_hype": 14.661870004934274,
    "usdc_supply": 6590237.608986,
-   "whype_supply": 79015.20756672134
+   "whype_supply": 79074.83364017152
   }
  },
  "snapshots": [
@@ -32460,10 +32460,66 @@
      "vol_24h": 1008311
     }
    ]
+  },
+  {
+   "ts": 1796778069,
+   "block": 20480084,
+   "fee_account": "0x9b36ec4b5cff5f036f29bba2a493dd9204cc3570",
+   "gas_gwei": 0.5004,
+   "block_time_s": 0.1072,
+   "bridge_hype": 414388.4490992603,
+   "rollup": {
+    "validators": 1,
+    "whitelist_enabled": true,
+    "confirm_period_blocks": 86400,
+    "paused": false,
+    "batches": 3630,
+    "upgrade_multisig": true,
+    "upgrade_threshold": 4,
+    "upgrade_owners": 11
+   },
+   "hype_usd": 59.49267596999999,
+   "kntq_usd": 0.18822779564233746,
+   "tvl_usd": 12513886.312033962,
+   "dex_24h_usd": 31038706.55,
+   "dex_by_protocol": [
+    {
+     "name": "Uniswap V4",
+     "vol_24h": 10197089
+    },
+    {
+     "name": "Montra",
+     "vol_24h": 7234882
+    },
+    {
+     "name": "Aero Slipstream",
+     "vol_24h": 5069133
+    },
+    {
+     "name": "Metric V1",
+     "vol_24h": 3429873
+    },
+    {
+     "name": "Ramses CL V2",
+     "vol_24h": 2842144
+    },
+    {
+     "name": "GMGN",
+     "vol_24h": 1253202
+    },
+    {
+     "name": "Ascend Launchpad",
+     "vol_24h": 1176700
+    },
+    {
+     "name": "Uniswap V3",
+     "vol_24h": 1008311
+    }
+   ]
   }
  ],
  "withdrawals": {
-  "last_block": 20474199,
+  "last_block": 20480084,
   "by_day": {
    "2026-10-21": {
     "count": 3,
@@ -32719,8 +32775,7 @@
    "2026-12-05": 61.467908855309176,
    "2026-12-06": 58.82999839237351,
    "2026-12-07": 62.44548813447962,
-   "2026-12-08": 57.7844738331962,
-   "2026-12-09": 59.29814299292225
+   "2026-12-08": 59.26776420384192
   },
   "tvl_by_day": {
    "2026-10-29": 71333,
@@ -32815,7 +32870,7 @@
   }
  },
  "meta": {
-  "updated_ts": 1796777439,
+  "updated_ts": 1796778069,
   "genesis_day": "2026-10-19",
   "public_mainnet_day": "2026-11-09",
   "kntq_unlock": {
