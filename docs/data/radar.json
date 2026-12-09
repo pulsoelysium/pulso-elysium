@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-09 20:01",
+ "actualizado_utc": "2026-12-09 21:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 9715,
-  "activos_ahora": 396,
-  "nunca_operados_24h_pct": 47.4,
-  "creadores_en_serie_7d": 679,
+  "lanzamientos_24h": 9546,
+  "activos_ahora": 408,
+  "nunca_operados_24h_pct": 47.5,
+  "creadores_en_serie_7d": 647,
   "pct_lanzamientos_de_creadores_en_serie_7d": 79.0,
-  "lanzamientos_7d": 66367,
+  "lanzamientos_7d": 65973,
   "ultimo_dia": {
    "dia": "2026-12-07",
    "lanzamientos": 9458,
@@ -196,16 +196,31 @@
    "simbolo": "BEANCAT",
    "nombre": "BEAN CAT",
    "launchpad": "Eleos",
-   "edad_h": 1.6,
-   "transferencias": 4335,
-   "transferencias_6h": 4295,
-   "tenedores": 3,
+   "edad_h": 2.6,
+   "transferencias": 4336,
+   "transferencias_6h": 4296,
+   "tenedores": 2,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 92,
-   "sin_movimiento_h": 1.2,
+   "lanzamientos_creador_7d": 104,
+   "sin_movimiento_h": 0.4,
    "senales": [
-    "serial_creator",
-    "inactive"
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x52fb5c00be368447157a225a6b275c8844f2eeea",
+   "simbolo": "pumpmas",
+   "nombre": "pumpmas",
+   "launchpad": "Eleos",
+   "edad_h": 0.5,
+   "transferencias": 4059,
+   "transferencias_6h": 4016,
+   "tenedores": 4,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 104,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "serial_creator"
    ]
   },
   {
@@ -213,13 +228,13 @@
    "simbolo": "JOE",
    "nombre": "JoeToken",
    "launchpad": "Eleos",
-   "edad_h": 7.0,
+   "edad_h": 8.0,
    "transferencias": 3555,
    "transferencias_6h": 3551,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 92,
-   "sin_movimiento_h": 6.7,
+   "lanzamientos_creador_7d": 104,
+   "sin_movimiento_h": 7.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -230,16 +245,32 @@
    "simbolo": "BLUNTZ",
    "nombre": "Bluntz",
    "launchpad": "Eleos",
-   "edad_h": 7.2,
+   "edad_h": 8.2,
    "transferencias": 2665,
    "transferencias_6h": 2663,
    "tenedores": 161,
    "top10_pct": 67.6,
-   "lanzamientos_creador_7d": 67,
-   "sin_movimiento_h": 6.9,
+   "lanzamientos_creador_7d": 70,
+   "sin_movimiento_h": 7.9,
    "senales": [
     "serial_creator",
     "inactive"
+   ]
+  },
+  {
+   "token": "0x5bf2c478373881f5747c49c67bd2fbb51ff3eb23",
+   "simbolo": "STARSHIP",
+   "nombre": "Starship",
+   "launchpad": "Eleos",
+   "edad_h": 0.3,
+   "transferencias": 2424,
+   "transferencias_6h": 2405,
+   "tenedores": 176,
+   "top10_pct": 24.3,
+   "lanzamientos_creador_7d": 70,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "serial_creator"
    ]
   },
   {
@@ -247,13 +278,13 @@
    "simbolo": "MerryChri",
    "nombre": "Merry Christmas Elon",
    "launchpad": "Eleos",
-   "edad_h": 7.3,
+   "edad_h": 8.3,
    "transferencias": 2349,
    "transferencias_6h": 2347,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 92,
-   "sin_movimiento_h": 7.0,
+   "lanzamientos_creador_7d": 104,
+   "sin_movimiento_h": 8.0,
    "senales": [
     "serial_creator",
     "inactive"
@@ -264,13 +295,13 @@
    "simbolo": "TANGENT",
    "nombre": "Tangent",
    "launchpad": "Eleos",
-   "edad_h": 7.1,
+   "edad_h": 8.1,
    "transferencias": 2350,
    "transferencias_6h": 2341,
    "tenedores": 75,
    "top10_pct": 33.7,
    "lanzamientos_creador_7d": 12,
-   "sin_movimiento_h": 3.5,
+   "sin_movimiento_h": 4.5,
    "senales": [
     "serial_creator",
     "inactive"
@@ -281,13 +312,13 @@
    "simbolo": "Flokimas",
    "nombre": "Floki Santa",
    "launchpad": "Eleos",
-   "edad_h": 6.4,
+   "edad_h": 7.4,
    "transferencias": 2185,
    "transferencias_6h": 2168,
    "tenedores": 167,
    "top10_pct": 97.4,
-   "lanzamientos_creador_7d": 67,
-   "sin_movimiento_h": 3.5,
+   "lanzamientos_creador_7d": 70,
+   "sin_movimiento_h": 4.5,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -299,16 +330,15 @@
    "simbolo": "0xZAPS",
    "nombre": "OpenZaps",
    "launchpad": "Eleos",
-   "edad_h": 3.0,
-   "transferencias": 1975,
-   "transferencias_6h": 1963,
-   "tenedores": 156,
-   "top10_pct": 39.5,
-   "lanzamientos_creador_7d": 67,
-   "sin_movimiento_h": 1.1,
+   "edad_h": 4.0,
+   "transferencias": 1976,
+   "transferencias_6h": 1964,
+   "tenedores": 155,
+   "top10_pct": 24.0,
+   "lanzamientos_creador_7d": 70,
+   "sin_movimiento_h": 0.4,
    "senales": [
-    "serial_creator",
-    "inactive"
+    "serial_creator"
    ]
   },
   {
@@ -316,13 +346,13 @@
    "simbolo": "PEG",
    "nombre": "Pegisium (3,3)",
    "launchpad": "Eleos",
-   "edad_h": 6.8,
+   "edad_h": 7.8,
    "transferencias": 1919,
    "transferencias_6h": 1916,
    "tenedores": 40,
    "top10_pct": 99.9,
    "lanzamientos_creador_7d": 12,
-   "sin_movimiento_h": 6.6,
+   "sin_movimiento_h": 7.6,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -334,13 +364,13 @@
    "simbolo": "CLOWNFLARE",
    "nombre": "clownflare",
    "launchpad": "Eleos",
-   "edad_h": 7.9,
+   "edad_h": 8.9,
    "transferencias": 1785,
    "transferencias_6h": 1783,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 92,
-   "sin_movimiento_h": 7.6,
+   "lanzamientos_creador_7d": 104,
+   "sin_movimiento_h": 8.6,
    "senales": [
     "serial_creator",
     "inactive"
@@ -351,13 +381,13 @@
    "simbolo": "KLASH",
    "nombre": "Klash",
    "launchpad": "Eleos",
-   "edad_h": 7.9,
+   "edad_h": 8.9,
    "transferencias": 1564,
    "transferencias_6h": 1554,
    "tenedores": 30,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 12,
-   "sin_movimiento_h": 7.5,
+   "sin_movimiento_h": 8.5,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -369,13 +399,13 @@
    "simbolo": "ALM",
    "nombre": "Asian Lives Matter",
    "launchpad": "Eleos",
-   "edad_h": 6.9,
+   "edad_h": 7.9,
    "transferencias": 1521,
    "transferencias_6h": 1519,
    "tenedores": 142,
    "top10_pct": 62.3,
-   "lanzamientos_creador_7d": 67,
-   "sin_movimiento_h": 6.7,
+   "lanzamientos_creador_7d": 70,
+   "sin_movimiento_h": 7.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -386,13 +416,13 @@
    "simbolo": "DOOM",
    "nombre": "Doctor Doom",
    "launchpad": "Eleos",
-   "edad_h": 5.2,
+   "edad_h": 6.2,
    "transferencias": 3551,
    "transferencias_6h": 1491,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 92,
-   "sin_movimiento_h": 2.2,
+   "lanzamientos_creador_7d": 104,
+   "sin_movimiento_h": 3.2,
    "senales": [
     "serial_creator",
     "inactive"
@@ -403,51 +433,15 @@
    "simbolo": "Subnet404",
    "nombre": "Subnet404",
    "launchpad": "Eleos",
-   "edad_h": 7.3,
+   "edad_h": 8.3,
    "transferencias": 1260,
    "transferencias_6h": 1256,
    "tenedores": 5,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 12,
-   "sin_movimiento_h": 7.1,
+   "sin_movimiento_h": 8.1,
    "senales": [
     "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xc3efe59520b789cf00ec7f9d4a0cd818f803aa91",
-   "simbolo": "HEPH",
-   "nombre": "HEPH AI",
-   "launchpad": "Eleos",
-   "edad_h": 2.5,
-   "transferencias": 1235,
-   "transferencias_6h": 1233,
-   "tenedores": 142,
-   "top10_pct": 73.3,
-   "lanzamientos_creador_7d": 67,
-   "sin_movimiento_h": 2.3,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x74fc6f65730356f58f4e881bf0738d78c2489a2d",
-   "simbolo": "Beluga",
-   "nombre": "Beluga",
-   "launchpad": "Eleos",
-   "edad_h": 7.7,
-   "transferencias": 1248,
-   "transferencias_6h": 1225,
-   "tenedores": 74,
-   "top10_pct": 99.8,
-   "lanzamientos_creador_7d": 46,
-   "sin_movimiento_h": 7.5,
-   "senales": [
-    "serial_creator",
-    "concentrated",
     "inactive"
    ]
   }
