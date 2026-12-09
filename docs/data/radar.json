@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-09 04:01",
+ "actualizado_utc": "2026-12-09 05:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 10292,
-  "activos_ahora": 577,
-  "nunca_operados_24h_pct": 51.4,
-  "creadores_en_serie_7d": 770,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 77.6,
-  "lanzamientos_7d": 71949,
+  "lanzamientos_24h": 10314,
+  "activos_ahora": 532,
+  "nunca_operados_24h_pct": 50.6,
+  "creadores_en_serie_7d": 769,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 77.7,
+  "lanzamientos_7d": 71965,
   "ultimo_dia": {
    "dia": "2026-12-07",
    "lanzamientos": 9458,
@@ -192,156 +192,20 @@
  ],
  "tokens": [
   {
-   "token": "0x1eb3de27967b1d4fe59e882358f00665e010aa7f",
-   "simbolo": "OBELISK",
-   "nombre": "Obelisk",
-   "launchpad": "Eleos",
-   "edad_h": 1.7,
-   "transferencias": 3969,
-   "transferencias_6h": 3964,
-   "tenedores": 3,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 48,
-   "sin_movimiento_h": 1.3,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x758699f5ea213ea97eee92d2c722ebf072c46f06",
-   "simbolo": "SOTTO",
-   "nombre": "Sotto",
-   "launchpad": "Eleos",
-   "edad_h": 0.9,
-   "transferencias": 3009,
-   "transferencias_6h": 3007,
-   "tenedores": 0,
-   "top10_pct": 0,
-   "lanzamientos_creador_7d": 48,
-   "sin_movimiento_h": 0.6,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
    "token": "0x645ef1d2d78aedc4e83646169903ae17657a437f",
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 15.8,
+   "edad_h": 16.8,
    "transferencias": 2548,
    "transferencias_6h": 2534,
    "tenedores": 2,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 71,
-   "sin_movimiento_h": 15.7,
+   "sin_movimiento_h": 16.9,
    "senales": [
     "serial_creator",
     "inactive"
-   ]
-  },
-  {
-   "token": "0x652a675d750818605abfdbf2fa5f874f3b8a2149",
-   "simbolo": "tech",
-   "nombre": "tech",
-   "launchpad": "Eleos",
-   "edad_h": 17.4,
-   "transferencias": 2449,
-   "transferencias_6h": 2443,
-   "tenedores": 101,
-   "top10_pct": 34.5,
-   "lanzamientos_creador_7d": 57,
-   "sin_movimiento_h": 15.7,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x88546569765b9d2a7e4db66625704b5525393adf",
-   "simbolo": "KRYOS",
-   "nombre": "Kryos",
-   "launchpad": "Eleos",
-   "edad_h": 1.3,
-   "transferencias": 2375,
-   "transferencias_6h": 2368,
-   "tenedores": 129,
-   "top10_pct": 30.9,
-   "lanzamientos_creador_7d": 68,
-   "sin_movimiento_h": 1.1,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xdec2fe41d1a94482e80b8699819ea9d5d02814ea",
-   "simbolo": "BUFFETT",
-   "nombre": "BUFFETT",
-   "launchpad": "Eleos",
-   "edad_h": 1.8,
-   "transferencias": 2346,
-   "transferencias_6h": 2329,
-   "tenedores": 104,
-   "top10_pct": 95.8,
-   "lanzamientos_creador_7d": 93,
-   "sin_movimiento_h": 1.2,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x921b0c8aad48e0b3b17cb19963655362d4061a67",
-   "simbolo": "STONK",
-   "nombre": "StonkBrokers",
-   "launchpad": "Eleos",
-   "edad_h": 16.8,
-   "transferencias": 2278,
-   "transferencias_6h": 2273,
-   "tenedores": 101,
-   "top10_pct": 12.0,
-   "lanzamientos_creador_7d": 93,
-   "sin_movimiento_h": 15.5,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xb762ac7d671da401431f4cb493791c1360ca32d3",
-   "simbolo": "ELYSIO",
-   "nombre": "Elysio",
-   "launchpad": "Eleos",
-   "edad_h": 1.7,
-   "transferencias": 2271,
-   "transferencias_6h": 2266,
-   "tenedores": 120,
-   "top10_pct": 99.8,
-   "lanzamientos_creador_7d": 68,
-   "sin_movimiento_h": 1.4,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xeddfd860b32b96eb4936cc05f4e615b38c85f26d",
-   "simbolo": "AVALON",
-   "nombre": "Avalon",
-   "launchpad": "Eleos",
-   "edad_h": 0.8,
-   "transferencias": 2135,
-   "transferencias_6h": 2130,
-   "tenedores": 102,
-   "top10_pct": 22.4,
-   "lanzamientos_creador_7d": 68,
-   "sin_movimiento_h": 0.6,
-   "senales": [
-    "serial_creator"
    ]
   },
   {
@@ -349,13 +213,47 @@
    "simbolo": "STARSHIP",
    "nombre": "Starship",
    "launchpad": "Eleos",
-   "edad_h": 15.6,
+   "edad_h": 16.6,
    "transferencias": 2146,
-   "transferencias_6h": 2119,
+   "transferencias_6h": 2048,
    "tenedores": 139,
    "top10_pct": 24.5,
    "lanzamientos_creador_7d": 152,
-   "sin_movimiento_h": 11.1,
+   "sin_movimiento_h": 12.3,
+   "senales": [
+    "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xd8ca56201c876f071758937c7f75650535d018cf",
+   "simbolo": "microduck",
+   "nombre": "microduck",
+   "launchpad": "Eleos",
+   "edad_h": 17.0,
+   "transferencias": 1854,
+   "transferencias_6h": 1852,
+   "tenedores": 84,
+   "top10_pct": 54.9,
+   "lanzamientos_creador_7d": 117,
+   "sin_movimiento_h": 17.1,
+   "senales": [
+    "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xcc91369f38cf70556c2e4f87dd9110e3d5fd554f",
+   "simbolo": "ANTFUN",
+   "nombre": "AntFun BlockChain",
+   "launchpad": "Eleos",
+   "edad_h": 16.8,
+   "transferencias": 1843,
+   "transferencias_6h": 1835,
+   "tenedores": 92,
+   "top10_pct": 25.2,
+   "lanzamientos_creador_7d": 55,
+   "sin_movimiento_h": 16.9,
    "senales": [
     "serial_creator",
     "inactive"
@@ -366,83 +264,186 @@
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 16.0,
+   "edad_h": 17.0,
    "transferencias": 2078,
-   "transferencias_6h": 2076,
+   "transferencias_6h": 1790,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 71,
-   "sin_movimiento_h": 15.9,
+   "sin_movimiento_h": 17.1,
    "senales": [
     "serial_creator",
     "inactive"
    ]
   },
   {
-   "token": "0x105779848cc619613bf709fdb2bf7cc2ac01305e",
-   "simbolo": "TURBO",
-   "nombre": "Turbo on Robinhood",
+   "token": "0x659c01da120eddffa9d1c29f02b84bdffdd2ab7e",
+   "simbolo": "WORM",
+   "nombre": "Agent Wormhole",
    "launchpad": "Eleos",
-   "edad_h": 14.1,
-   "transferencias": 2048,
-   "transferencias_6h": 2038,
-   "tenedores": 2,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 71,
-   "sin_movimiento_h": 14.1,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xa1f13373eac736369e8c40423926908138a01745",
-   "simbolo": "STARSHIP",
-   "nombre": "Starship",
-   "launchpad": "Eleos",
-   "edad_h": 14.3,
-   "transferencias": 1960,
-   "transferencias_6h": 1939,
-   "tenedores": 144,
-   "top10_pct": 49.0,
+   "edad_h": 16.9,
+   "transferencias": 1669,
+   "transferencias_6h": 1652,
+   "tenedores": 154,
+   "top10_pct": 68.2,
    "lanzamientos_creador_7d": 152,
-   "sin_movimiento_h": 11.2,
+   "sin_movimiento_h": 16.9,
    "senales": [
     "serial_creator",
     "inactive"
    ]
   },
   {
-   "token": "0x1f16f3a1090aa1dd2ac9c440f5de7f01c12f0523",
-   "simbolo": "jellyjelly",
-   "nombre": "jelly-my-jelly",
+   "token": "0x20bf7a978826322fc9f23296fa69f8059271487d",
+   "simbolo": "ASSETS",
+   "nombre": "Digital Assets",
+   "launchpad": "Eleos",
+   "edad_h": 16.8,
+   "transferencias": 1629,
+   "transferencias_6h": 1627,
+   "tenedores": 72,
+   "top10_pct": 85.0,
+   "lanzamientos_creador_7d": 117,
+   "sin_movimiento_h": 17.0,
+   "senales": [
+    "serial_creator",
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xb200ee112408a04716bbbf6b67540218031d8c12",
+   "simbolo": "MNTD",
+   "nombre": "MNTD",
+   "launchpad": "Eleos",
+   "edad_h": 16.8,
+   "transferencias": 1180,
+   "transferencias_6h": 1175,
+   "tenedores": 139,
+   "top10_pct": 76.2,
+   "lanzamientos_creador_7d": 152,
+   "sin_movimiento_h": 16.9,
+   "senales": [
+    "serial_creator",
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x4a975bccb7c23c580ff8af23564d772cf1c5cd2b",
+   "simbolo": "Lucky",
+   "nombre": "Lucky",
    "launchpad": "Eleos",
    "edad_h": 17.0,
-   "transferencias": 1935,
-   "transferencias_6h": 1914,
-   "tenedores": 80,
-   "top10_pct": 69.4,
-   "lanzamientos_creador_7d": 29,
-   "sin_movimiento_h": 15.7,
+   "transferencias": 999,
+   "transferencias_6h": 985,
+   "tenedores": 50,
+   "top10_pct": 42.6,
+   "lanzamientos_creador_7d": 57,
+   "sin_movimiento_h": 16.9,
    "senales": [
     "serial_creator",
     "inactive"
    ]
   },
   {
-   "token": "0xf29ab0ac2918afeb42f7d0239fd5dc88998d3b3f",
-   "simbolo": "TURBO",
-   "nombre": "Turbo on Robinhood",
+   "token": "0x4973517eaea3dd39c430f21247850cb2688ddde0",
+   "simbolo": "Phi",
+   "nombre": "Phi",
    "launchpad": "Eleos",
-   "edad_h": 13.6,
-   "transferencias": 1913,
-   "transferencias_6h": 1911,
-   "tenedores": 0,
-   "top10_pct": 0,
-   "lanzamientos_creador_7d": 71,
-   "sin_movimiento_h": 13.6,
+   "edad_h": 16.8,
+   "transferencias": 970,
+   "transferencias_6h": 968,
+   "tenedores": 43,
+   "top10_pct": 43.8,
+   "lanzamientos_creador_7d": 57,
+   "sin_movimiento_h": 17.0,
    "senales": [
     "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x351236d6063d3bc8f6295ce8a46e0ec4801a36dc",
+   "simbolo": "ANTFUN",
+   "nombre": "AntFun BlockChain",
+   "launchpad": "Eleos",
+   "edad_h": 16.9,
+   "transferencias": 642,
+   "transferencias_6h": 636,
+   "tenedores": 36,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 55,
+   "sin_movimiento_h": 16.9,
+   "senales": [
+    "serial_creator",
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x87e8c8582fca0e3820f4f1a30b080201a57625c9",
+   "simbolo": "MERLON",
+   "nombre": "Merlon",
+   "launchpad": "Eleos",
+   "edad_h": 16.5,
+   "transferencias": 1010,
+   "transferencias_6h": 635,
+   "tenedores": 2,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 16.6,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x128a2769abe92abbfe6f0e9185f0f18b46e4bcc1",
+   "simbolo": "SOLCAT",
+   "nombre": "SOLCAT",
+   "launchpad": "Eleos",
+   "edad_h": 16.9,
+   "transferencias": 614,
+   "transferencias_6h": 606,
+   "tenedores": 1,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 93,
+   "sin_movimiento_h": 17.1,
+   "senales": [
+    "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xb8a4c4d544c3bc5920b59f3acd84d171b3b5149f",
+   "simbolo": "OWLDACITY",
+   "nombre": "The Owldacity",
+   "launchpad": "Eleos",
+   "edad_h": 16.5,
+   "transferencias": 599,
+   "transferencias_6h": 586,
+   "tenedores": 21,
+   "top10_pct": 69.2,
+   "lanzamientos_creador_7d": 55,
+   "sin_movimiento_h": 12.3,
+   "senales": [
+    "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x6461d6c8f7f05409138b3c039333a3aa6328ed75",
+   "simbolo": "VAULTICE",
+   "nombre": "Vaultice Agents",
+   "launchpad": "Eleos",
+   "edad_h": 16.3,
+   "transferencias": 908,
+   "transferencias_6h": 564,
+   "tenedores": 2,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 12.3,
+   "senales": [
     "inactive"
    ]
   }
