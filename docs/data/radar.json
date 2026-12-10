@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-10 09:01",
+ "actualizado_utc": "2026-12-10 10:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 9316,
-  "activos_ahora": 251,
-  "nunca_operados_24h_pct": 48.7,
-  "creadores_en_serie_7d": 593,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 80.4,
-  "lanzamientos_7d": 64216,
+  "lanzamientos_24h": 9194,
+  "activos_ahora": 246,
+  "nunca_operados_24h_pct": 48.5,
+  "creadores_en_serie_7d": 591,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 80.5,
+  "lanzamientos_7d": 64183,
   "ultimo_dia": {
    "dia": "2026-12-08",
    "lanzamientos": 10187,
@@ -188,78 +188,30 @@
    "simbolo": "OBELISK",
    "nombre": "Obelisk",
    "launchpad": "Eleos",
-   "edad_h": 1.8,
+   "edad_h": 2.8,
    "transferencias": 4746,
    "transferencias_6h": 4741,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 41,
-   "sin_movimiento_h": 1.4,
+   "lanzamientos_creador_7d": 50,
+   "sin_movimiento_h": 2.4,
    "senales": [
     "serial_creator",
     "inactive"
    ]
   },
   {
-   "token": "0x37636068babd07bad2b9503263b5d1673baacd3b",
-   "simbolo": "HOLDERS",
-   "nombre": "World Record Most Holders",
+   "token": "0xcd7b912fc852cc2762192142e3e4b23160c64c95",
+   "simbolo": "FROTH",
+   "nombre": "Froth",
    "launchpad": "Eleos",
-   "edad_h": 0.5,
-   "transferencias": 3903,
-   "transferencias_6h": 3897,
-   "tenedores": 202,
-   "top10_pct": 37.1,
-   "lanzamientos_creador_7d": 8,
-   "sin_movimiento_h": 0.1,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
-   "token": "0x207d640484b0a71387045e37a5193f3fa70ca42b",
-   "simbolo": "CHUMP",
-   "nombre": "Chump Coin",
-   "launchpad": "Eleos",
-   "edad_h": 0.9,
-   "transferencias": 2999,
-   "transferencias_6h": 2988,
-   "tenedores": 187,
-   "top10_pct": 63.0,
-   "lanzamientos_creador_7d": 8,
-   "sin_movimiento_h": 0.6,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
-   "token": "0x108254da91eea1dee60d687dafa4cd4d22da94f9",
-   "simbolo": "OBELISK",
-   "nombre": "Obelisk",
-   "launchpad": "Eleos",
-   "edad_h": 4.2,
-   "transferencias": 4780,
-   "transferencias_6h": 2930,
-   "tenedores": 2,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 41,
-   "sin_movimiento_h": 0.5,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
-   "token": "0xc89a90f1d30d29094181dc1a60d756424cdba3c9",
-   "simbolo": "TESTICLES",
-   "nombre": "TESTICLES",
-   "launchpad": "Eleos",
-   "edad_h": 3.8,
-   "transferencias": 2644,
-   "transferencias_6h": 2632,
-   "tenedores": 115,
-   "top10_pct": 99.6,
-   "lanzamientos_creador_7d": 58,
-   "sin_movimiento_h": 0.5,
+   "edad_h": 1.0,
+   "transferencias": 4543,
+   "transferencias_6h": 4519,
+   "tenedores": 204,
+   "top10_pct": 98.3,
+   "lanzamientos_creador_7d": 9,
+   "sin_movimiento_h": 0.4,
    "senales": [
     "serial_creator",
     "concentrated"
@@ -270,13 +222,13 @@
    "simbolo": "BELG",
    "nombre": "Belgian Malinois",
    "launchpad": "Eleos",
-   "edad_h": 1.7,
+   "edad_h": 2.7,
    "transferencias": 2426,
    "transferencias_6h": 2421,
    "tenedores": 2,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 67,
-   "sin_movimiento_h": 1.4,
+   "lanzamientos_creador_7d": 82,
+   "sin_movimiento_h": 2.4,
    "senales": [
     "serial_creator",
     "inactive"
@@ -287,13 +239,13 @@
    "simbolo": "OBELISK",
    "nombre": "Obelisk",
    "launchpad": "Eleos",
-   "edad_h": 1.2,
+   "edad_h": 2.2,
    "transferencias": 2277,
    "transferencias_6h": 2269,
    "tenedores": 2,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 41,
-   "sin_movimiento_h": 1.1,
+   "lanzamientos_creador_7d": 50,
+   "sin_movimiento_h": 2.0,
    "senales": [
     "serial_creator",
     "inactive"
@@ -304,46 +256,63 @@
    "simbolo": "ELYSCAN",
    "nombre": "elyscan",
    "launchpad": "Eleos",
-   "edad_h": 1.8,
+   "edad_h": 2.8,
    "transferencias": 2186,
    "transferencias_6h": 2184,
    "tenedores": 87,
    "top10_pct": 59.7,
-   "lanzamientos_creador_7d": 23,
-   "sin_movimiento_h": 1.6,
+   "lanzamientos_creador_7d": 27,
+   "sin_movimiento_h": 2.6,
    "senales": [
     "serial_creator",
     "inactive"
    ]
   },
   {
-   "token": "0xed89eb3f9f13430048c2375844773c2e305a2ac1",
-   "simbolo": "WORM",
-   "nombre": "Agent Wormhole",
-   "launchpad": "0xedee…0cfe",
-   "edad_h": 3.9,
-   "transferencias": 3128,
-   "transferencias_6h": 2077,
-   "tenedores": 35,
-   "top10_pct": 92.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
+   "token": "0x0987b013da5e626ed3068fbcc664b599bd642057",
+   "simbolo": "giANT",
+   "nombre": "giANT",
+   "launchpad": "Eleos",
+   "edad_h": 0.5,
+   "transferencias": 2178,
+   "transferencias_6h": 2173,
+   "tenedores": 102,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 15,
+   "sin_movimiento_h": 0.3,
    "senales": [
+    "serial_creator",
     "concentrated"
    ]
   },
   {
-   "token": "0xbae20963418d412a851fa17661c81781ab0d1e04",
+   "token": "0x8cd4b41855abda7d067e6a6187be38ed6987cadf",
    "simbolo": "OBELISK",
    "nombre": "Obelisk",
    "launchpad": "Eleos",
-   "edad_h": 1.0,
-   "transferencias": 1978,
-   "transferencias_6h": 1971,
-   "tenedores": 1,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 41,
-   "sin_movimiento_h": 0.5,
+   "edad_h": 0.3,
+   "transferencias": 2133,
+   "transferencias_6h": 2131,
+   "tenedores": 100,
+   "top10_pct": 20.6,
+   "lanzamientos_creador_7d": 50,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x99bb76a5701eb11bdec6555606bbf03dc1941f6d",
+   "simbolo": "Cupsey",
+   "nombre": "The Cupsey Files",
+   "launchpad": "Eleos",
+   "edad_h": 0.9,
+   "transferencias": 2070,
+   "transferencias_6h": 2068,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 82,
+   "sin_movimiento_h": 0.6,
    "senales": [
     "serial_creator"
    ]
@@ -353,13 +322,13 @@
    "simbolo": "AGI",
    "nombre": "Agorian",
    "launchpad": "Eleos",
-   "edad_h": 2.2,
+   "edad_h": 3.2,
    "transferencias": 1948,
    "transferencias_6h": 1946,
    "tenedores": 77,
    "top10_pct": 98.7,
-   "lanzamientos_creador_7d": 23,
-   "sin_movimiento_h": 2.0,
+   "lanzamientos_creador_7d": 27,
+   "sin_movimiento_h": 3.0,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -367,53 +336,20 @@
    ]
   },
   {
-   "token": "0xa1c80f9c59dcb5cd11a42f5654abe7d17943e641",
-   "simbolo": "epacc",
-   "nombre": "Elysium Pepe Acceleration",
-   "launchpad": "Eleos",
-   "edad_h": 0.7,
-   "transferencias": 1885,
-   "transferencias_6h": 1883,
-   "tenedores": 60,
-   "top10_pct": 71.7,
-   "lanzamientos_creador_7d": 23,
-   "sin_movimiento_h": 0.5,
-   "senales": [
-    "serial_creator",
-    "concentrated"
-   ]
-  },
-  {
    "token": "0xb1f882882cb5ca3caf8276d664ff215082b7cce3",
    "simbolo": "Cupsey",
    "nombre": "The Cupsey Files",
    "launchpad": "Eleos",
-   "edad_h": 2.0,
+   "edad_h": 3.0,
    "transferencias": 1850,
    "transferencias_6h": 1844,
    "tenedores": 2,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 67,
-   "sin_movimiento_h": 1.8,
+   "lanzamientos_creador_7d": 82,
+   "sin_movimiento_h": 2.8,
    "senales": [
     "serial_creator",
     "inactive"
-   ]
-  },
-  {
-   "token": "0xc3a09a45b070cdf3ab255b968ee53c7b192e4538",
-   "simbolo": "Cupsey",
-   "nombre": "The Cupsey Files",
-   "launchpad": "Eleos",
-   "edad_h": 0.8,
-   "transferencias": 1829,
-   "transferencias_6h": 1827,
-   "tenedores": 0,
-   "top10_pct": 0,
-   "lanzamientos_creador_7d": 67,
-   "sin_movimiento_h": 0.6,
-   "senales": [
-    "serial_creator"
    ]
   },
   {
@@ -421,13 +357,80 @@
    "simbolo": "JUGGERNAUT",
    "nombre": "Juggernaut",
    "launchpad": "Eleos",
-   "edad_h": 1.4,
+   "edad_h": 2.4,
    "transferencias": 1823,
    "transferencias_6h": 1818,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 67,
-   "sin_movimiento_h": 1.3,
+   "lanzamientos_creador_7d": 82,
+   "sin_movimiento_h": 2.2,
+   "senales": [
+    "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xbb228cb2bf4522b3ec2c580fdb005061f5d70849",
+   "simbolo": "Ameer",
+   "nombre": "Ameer",
+   "launchpad": "Eleos",
+   "edad_h": 0.2,
+   "transferencias": 1823,
+   "transferencias_6h": 1814,
+   "tenedores": 102,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 15,
+   "sin_movimiento_h": 0.0,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x92edb7be3bb35d00b7d5ff1cd1652fbcfcdf0dbd",
+   "simbolo": "FORGE",
+   "nombre": "Forge",
+   "launchpad": "Eleos",
+   "edad_h": 3.4,
+   "transferencias": 1740,
+   "transferencias_6h": 1722,
+   "tenedores": 60,
+   "top10_pct": 33.2,
+   "lanzamientos_creador_7d": 27,
+   "sin_movimiento_h": 1.5,
+   "senales": [
+    "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x3d268b0076f27735b31855f964ea0175e006f846",
+   "simbolo": "QEPE",
+   "nombre": "Quantum Pepe",
+   "launchpad": "Eleos",
+   "edad_h": 0.2,
+   "transferencias": 1718,
+   "transferencias_6h": 1713,
+   "tenedores": 3,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 82,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x6475b7679c87636fb2e612940303e37b0835b142",
+   "simbolo": "OBELISK",
+   "nombre": "Obelisk",
+   "launchpad": "Eleos",
+   "edad_h": 3.0,
+   "transferencias": 1613,
+   "transferencias_6h": 1601,
+   "tenedores": 2,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 50,
+   "sin_movimiento_h": 1.5,
    "senales": [
     "serial_creator",
     "inactive"
