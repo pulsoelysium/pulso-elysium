@@ -372,11 +372,11 @@
    "whype_supply": 70964.20895119346
   },
   "2026-12-11": {
-   "block": 22087473,
+   "block": 22120948,
    "closed": false,
-   "fees_cum_hype": 5.531719583515135,
-   "usdc_supply": 6953099.330072,
-   "whype_supply": 71047.64010720314
+   "fees_cum_hype": 2.581089846952082,
+   "usdc_supply": 5937866.644198,
+   "whype_supply": 71469.6955531072
   }
  },
  "snapshots": [
@@ -35442,10 +35442,66 @@
      "vol_24h": 438880
     }
    ]
+  },
+  {
+   "ts": 1796958075,
+   "block": 22120948,
+   "fee_account": "0x9b36ec4b5cff5f036f29bba2a493dd9204cc3570",
+   "gas_gwei": 0.50115,
+   "block_time_s": 0.1056,
+   "bridge_hype": 410364.60488658905,
+   "rollup": {
+    "validators": 1,
+    "whitelist_enabled": true,
+    "confirm_period_blocks": 86400,
+    "paused": false,
+    "batches": 3883,
+    "upgrade_multisig": true,
+    "upgrade_threshold": 4,
+    "upgrade_owners": 11
+   },
+   "hype_usd": 59.308841645,
+   "kntq_usd": 0.17737240084945885,
+   "tvl_usd": 13151402.699699927,
+   "dex_24h_usd": 30275682.470000003,
+   "dex_by_protocol": [
+    {
+     "name": "Aero Slipstream",
+     "vol_24h": 4641187
+    },
+    {
+     "name": "Uniswap V4",
+     "vol_24h": 4262327
+    },
+    {
+     "name": "Metric V1",
+     "vol_24h": 3439949
+    },
+    {
+     "name": "Montra",
+     "vol_24h": 3336082
+    },
+    {
+     "name": "Ramses CL V2",
+     "vol_24h": 3294763
+    },
+    {
+     "name": "nest AVR",
+     "vol_24h": 924795
+    },
+    {
+     "name": "GMGN",
+     "vol_24h": 738717
+    },
+    {
+     "name": "Ascend Launchpad",
+     "vol_24h": 438880
+    }
+   ]
   }
  ],
  "withdrawals": {
-  "last_block": 22087473,
+  "last_block": 22120948,
   "by_day": {
    "2026-10-21": {
     "count": 3,
@@ -35652,8 +35708,8 @@
     "hype": 6961.34812781242
    },
    "2026-12-11": {
-    "count": 13,
-    "hype": 0.0
+    "count": 28,
+    "hype": 33.40258740568078
    }
   }
  },
@@ -35811,7 +35867,7 @@
   }
  },
  "meta": {
-  "updated_ts": 1796954470,
+  "updated_ts": 1796958075,
   "genesis_day": "2026-10-19",
   "public_mainnet_day": "2026-11-09",
   "kntq_unlock": {
