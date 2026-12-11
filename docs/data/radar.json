@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-11 18:01",
+ "actualizado_utc": "2026-12-11 19:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 7467,
-  "activos_ahora": 39,
-  "nunca_operados_24h_pct": 51.8,
-  "creadores_en_serie_7d": 493,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 82.9,
-  "lanzamientos_7d": 59935,
+  "lanzamientos_24h": 7186,
+  "activos_ahora": 42,
+  "nunca_operados_24h_pct": 50.3,
+  "creadores_en_serie_7d": 494,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 83.0,
+  "lanzamientos_7d": 59553,
   "ultimo_dia": {
    "dia": "2026-12-09",
    "lanzamientos": 9359,
@@ -184,17 +184,49 @@
  ],
  "tokens": [
   {
+   "token": "0x8a4a1dae75fbf323ab43cde2c67eb67a04522ec4",
+   "simbolo": "TURBO",
+   "nombre": "Turbo on Robinhood",
+   "launchpad": "Eleos",
+   "edad_h": 1.2,
+   "transferencias": 3557,
+   "transferencias_6h": 3544,
+   "tenedores": 2,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 0.9,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x3a60b7758294fe84f3b212983f161a11cc465b4a",
+   "simbolo": "FOMOEGG",
+   "nombre": "fomoegg",
+   "launchpad": "Eleos",
+   "edad_h": 0.8,
+   "transferencias": 2724,
+   "transferencias_6h": 2722,
+   "tenedores": 1,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 0.7,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
    "token": "0x86137b37819b252db071bc4d083288bdf0ea9759",
    "simbolo": "LONGCAT",
    "nombre": "LONGCAT",
    "launchpad": "Eleos",
-   "edad_h": 3.4,
+   "edad_h": 4.4,
    "transferencias": 2657,
    "transferencias_6h": 2648,
    "tenedores": 2,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 1.7,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 2.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -205,33 +237,16 @@
    "simbolo": "LONGCAT",
    "nombre": "LONGCAT",
    "launchpad": "Eleos",
-   "edad_h": 3.8,
+   "edad_h": 4.8,
    "transferencias": 2289,
    "transferencias_6h": 2287,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 3.6,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 4.6,
    "senales": [
     "serial_creator",
     "inactive"
-   ]
-  },
-  {
-   "token": "0x8a4a1dae75fbf323ab43cde2c67eb67a04522ec4",
-   "simbolo": "TURBO",
-   "nombre": "Turbo on Robinhood",
-   "launchpad": "Eleos",
-   "edad_h": 0.2,
-   "transferencias": 2148,
-   "transferencias_6h": 2135,
-   "tenedores": 127,
-   "top10_pct": 87.4,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 0.0,
-   "senales": [
-    "serial_creator",
-    "concentrated"
    ]
   },
   {
@@ -239,13 +254,13 @@
    "simbolo": "epacc",
    "nombre": "Elysium Pepe Acceleration",
    "launchpad": "Eleos",
-   "edad_h": 2.7,
+   "edad_h": 3.7,
    "transferencias": 2091,
    "transferencias_6h": 2078,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 1.7,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 2.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -256,13 +271,13 @@
    "simbolo": "BitOK",
    "nombre": "BitOK",
    "launchpad": "Eleos",
-   "edad_h": 4.1,
+   "edad_h": 5.1,
    "transferencias": 1977,
    "transferencias_6h": 1970,
    "tenedores": 101,
    "top10_pct": 36.5,
    "lanzamientos_creador_7d": 47,
-   "sin_movimiento_h": 1.7,
+   "sin_movimiento_h": 2.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -273,13 +288,13 @@
    "simbolo": "LONGCAT",
    "nombre": "LONGCAT",
    "launchpad": "Eleos",
-   "edad_h": 3.5,
+   "edad_h": 4.5,
    "transferencias": 1676,
    "transferencias_6h": 1669,
    "tenedores": 2,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 1.7,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 2.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -290,15 +305,16 @@
    "simbolo": "BULL",
    "nombre": "The Bull",
    "launchpad": "Eleos",
-   "edad_h": 1.1,
+   "edad_h": 2.1,
    "transferencias": 2551,
    "transferencias_6h": 1485,
    "tenedores": 2,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 0.9,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 1.9,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
    ]
   },
   {
@@ -306,15 +322,16 @@
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 0.5,
+   "edad_h": 1.5,
    "transferencias": 1481,
    "transferencias_6h": 1477,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 0.4,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 1.4,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
    ]
   },
   {
@@ -322,13 +339,13 @@
    "simbolo": "epacc",
    "nombre": "Elysium Pepe Acceleration",
    "launchpad": "Eleos",
-   "edad_h": 2.5,
+   "edad_h": 3.5,
    "transferencias": 1454,
    "transferencias_6h": 1437,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 1.7,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 2.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -339,13 +356,13 @@
    "simbolo": "giANT",
    "nombre": "giANT",
    "launchpad": "Eleos",
-   "edad_h": 2.9,
+   "edad_h": 4.0,
    "transferencias": 1381,
    "transferencias_6h": 1379,
    "tenedores": 83,
    "top10_pct": 64.7,
    "lanzamientos_creador_7d": 15,
-   "sin_movimiento_h": 2.8,
+   "sin_movimiento_h": 3.8,
    "senales": [
     "serial_creator",
     "inactive"
@@ -356,15 +373,16 @@
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 0.8,
+   "edad_h": 1.8,
    "transferencias": 1357,
    "transferencias_6h": 1343,
    "tenedores": 3,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 0.7,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 1.7,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
    ]
   },
   {
@@ -372,13 +390,13 @@
    "simbolo": "Swyke",
    "nombre": "Swyke",
    "launchpad": "Eleos",
-   "edad_h": 3.8,
+   "edad_h": 4.8,
    "transferencias": 1162,
    "transferencias_6h": 1160,
    "tenedores": 60,
    "top10_pct": 41.5,
    "lanzamientos_creador_7d": 47,
-   "sin_movimiento_h": 3.7,
+   "sin_movimiento_h": 4.6,
    "senales": [
     "serial_creator",
     "inactive"
@@ -389,13 +407,13 @@
    "simbolo": "epacc",
    "nombre": "Elysium Pepe Acceleration",
    "launchpad": "Eleos",
-   "edad_h": 2.4,
+   "edad_h": 3.4,
    "transferencias": 1168,
    "transferencias_6h": 1158,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 1.7,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 2.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -406,31 +424,16 @@
    "simbolo": "epacc",
    "nombre": "Elysium Pepe Acceleration",
    "launchpad": "Eleos",
-   "edad_h": 2.2,
+   "edad_h": 3.2,
    "transferencias": 1063,
    "transferencias_6h": 1051,
    "tenedores": 3,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 0.6,
+   "lanzamientos_creador_7d": 46,
+   "sin_movimiento_h": 1.6,
    "senales": [
-    "serial_creator"
-   ]
-  },
-  {
-   "token": "0x61c6b904c8d2af147b0e342102d44b88c4458f43",
-   "simbolo": "TURBO",
-   "nombre": "Turbo on Robinhood",
-   "launchpad": "Eleos",
-   "edad_h": 0.3,
-   "transferencias": 1021,
-   "transferencias_6h": 1011,
-   "tenedores": 3,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 45,
-   "sin_movimiento_h": 0.2,
-   "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
    ]
   }
  ]
