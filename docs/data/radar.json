@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-12 04:21",
+ "actualizado_utc": "2026-12-12 05:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 5120,
-  "activos_ahora": 46,
-  "nunca_operados_24h_pct": 33.5,
-  "creadores_en_serie_7d": 512,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 83.0,
-  "lanzamientos_7d": 57611,
+  "lanzamientos_24h": 5047,
+  "activos_ahora": 48,
+  "nunca_operados_24h_pct": 32.4,
+  "creadores_en_serie_7d": 515,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 83.1,
+  "lanzamientos_7d": 57498,
   "ultimo_dia": {
    "dia": "2026-12-10",
    "lanzamientos": 9018,
@@ -188,34 +188,63 @@
    "simbolo": "FROSH",
    "nombre": "FROSH",
    "launchpad": "Eleos",
-   "edad_h": 2.3,
+   "edad_h": 3.0,
    "transferencias": 5027,
    "transferencias_6h": 5021,
    "tenedores": 137,
    "top10_pct": 69.2,
    "lanzamientos_creador_7d": 76,
-   "sin_movimiento_h": 1.8,
+   "sin_movimiento_h": 2.5,
    "senales": [
     "serial_creator",
     "inactive"
    ]
   },
   {
+   "token": "0x2a5be036714139b034fab3dc9921d44cde3687cb",
+   "simbolo": "JIRO",
+   "nombre": "Hoodcat",
+   "launchpad": "Eleos",
+   "edad_h": 0.6,
+   "transferencias": 4724,
+   "transferencias_6h": 4716,
+   "tenedores": 1,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 10,
+   "sin_movimiento_h": 0.3,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0xd6177fe1b5e7c7a07ecd624aa334e49cd958a325",
+   "simbolo": "VLT",
+   "nombre": "The Vault",
+   "launchpad": "Eleos",
+   "edad_h": 0.5,
+   "transferencias": 3069,
+   "transferencias_6h": 3057,
+   "tenedores": 3,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.2,
+   "senales": []
+  },
+  {
    "token": "0xd7f9c15a11aa8513315d1fa96257617f0f9d5ab4",
    "simbolo": "CALYPSO",
    "nombre": "Calypso",
    "launchpad": "Eleos",
-   "edad_h": 1.7,
-   "transferencias": 3096,
-   "transferencias_6h": 3036,
-   "tenedores": 188,
-   "top10_pct": 96.1,
+   "edad_h": 2.4,
+   "transferencias": 3097,
+   "transferencias_6h": 3037,
+   "tenedores": 187,
+   "top10_pct": 95.6,
    "lanzamientos_creador_7d": 76,
-   "sin_movimiento_h": 1.5,
+   "sin_movimiento_h": 0.4,
    "senales": [
     "serial_creator",
-    "concentrated",
-    "inactive"
+    "concentrated"
    ]
   },
   {
@@ -223,13 +252,13 @@
    "simbolo": "GRIND",
    "nombre": "Grind - Coming Soon",
    "launchpad": "Eleos",
-   "edad_h": 1.0,
-   "transferencias": 2769,
-   "transferencias_6h": 2763,
-   "tenedores": 170,
-   "top10_pct": 63.1,
+   "edad_h": 1.6,
+   "transferencias": 2770,
+   "transferencias_6h": 2764,
+   "tenedores": 169,
+   "top10_pct": 19.0,
    "lanzamientos_creador_7d": 76,
-   "sin_movimiento_h": 0.8,
+   "sin_movimiento_h": 0.4,
    "senales": [
     "serial_creator"
    ]
@@ -239,13 +268,13 @@
    "simbolo": "ARMY",
    "nombre": "PONS ARMY",
    "launchpad": "Eleos",
-   "edad_h": 3.6,
+   "edad_h": 4.3,
    "transferencias": 2743,
    "transferencias_6h": 2741,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 4,
-   "sin_movimiento_h": 3.3,
+   "sin_movimiento_h": 4.0,
    "senales": [
     "inactive"
    ]
@@ -255,13 +284,13 @@
    "simbolo": "JIRO",
    "nombre": "Hoodcat",
    "launchpad": "Eleos",
-   "edad_h": 0.4,
+   "edad_h": 1.1,
    "transferencias": 2686,
    "transferencias_6h": 2684,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 8,
-   "sin_movimiento_h": 0.2,
+   "lanzamientos_creador_7d": 10,
+   "sin_movimiento_h": 0.9,
    "senales": [
     "serial_creator"
    ]
@@ -271,32 +300,62 @@
    "simbolo": "LONGCAT",
    "nombre": "LONGCAT",
    "launchpad": "Eleos",
-   "edad_h": 13.7,
+   "edad_h": 14.4,
    "transferencias": 2657,
    "transferencias_6h": 2648,
    "tenedores": 2,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 46,
-   "sin_movimiento_h": 11.8,
+   "sin_movimiento_h": 12.4,
    "senales": [
     "serial_creator",
     "inactive"
    ]
   },
   {
+   "token": "0x20e6424ea0cb55e9545eaccd6cdff6fe116ddc2b",
+   "simbolo": "Nos",
+   "nombre": "Nos",
+   "launchpad": "Eleos",
+   "edad_h": 0.7,
+   "transferencias": 2657,
+   "transferencias_6h": 2646,
+   "tenedores": 101,
+   "top10_pct": 30.1,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.5,
+   "senales": []
+  },
+  {
    "token": "0xee06bbfd2f57f7bd023439821e7be261ca979b5c",
    "simbolo": "ZARD",
    "nombre": "CHARIZARD",
    "launchpad": "Eleos",
-   "edad_h": 2.3,
+   "edad_h": 3.0,
    "transferencias": 2611,
    "transferencias_6h": 2604,
    "tenedores": 3,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.1,
+   "sin_movimiento_h": 2.8,
    "senales": [
     "inactive"
+   ]
+  },
+  {
+   "token": "0xb013edb6bcd9955db3778fb4e02d0dc8409355b5",
+   "simbolo": "TSUKI",
+   "nombre": "TSUKI",
+   "launchpad": "Eleos",
+   "edad_h": 0.3,
+   "transferencias": 2418,
+   "transferencias_6h": 2402,
+   "tenedores": 174,
+   "top10_pct": 91.9,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "concentrated"
    ]
   },
   {
@@ -304,13 +363,13 @@
    "simbolo": "Danial",
    "nombre": "Danial",
    "launchpad": "Eleos",
-   "edad_h": 2.7,
+   "edad_h": 3.4,
    "transferencias": 2351,
    "transferencias_6h": 2349,
    "tenedores": 100,
    "top10_pct": 32.1,
    "lanzamientos_creador_7d": 27,
-   "sin_movimiento_h": 2.5,
+   "sin_movimiento_h": 3.1,
    "senales": [
     "serial_creator",
     "inactive"
@@ -321,13 +380,13 @@
    "simbolo": "LONGCAT",
    "nombre": "LONGCAT",
    "launchpad": "Eleos",
-   "edad_h": 14.1,
+   "edad_h": 14.8,
    "transferencias": 2289,
    "transferencias_6h": 2287,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 46,
-   "sin_movimiento_h": 13.8,
+   "sin_movimiento_h": 14.4,
    "senales": [
     "serial_creator",
     "inactive"
@@ -338,13 +397,13 @@
    "simbolo": "Pedo",
    "nombre": "Pedo",
    "launchpad": "Eleos",
-   "edad_h": 0.7,
-   "transferencias": 2295,
-   "transferencias_6h": 2281,
-   "tenedores": 2,
+   "edad_h": 1.4,
+   "transferencias": 2296,
+   "transferencias_6h": 2282,
+   "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.6,
+   "sin_movimiento_h": 0.4,
    "senales": []
   },
   {
@@ -352,80 +411,14 @@
    "simbolo": "HASHWARD",
    "nombre": "Hashward",
    "launchpad": "Eleos",
-   "edad_h": 0.3,
+   "edad_h": 1.0,
    "transferencias": 2252,
    "transferencias_6h": 2250,
    "tenedores": 158,
    "top10_pct": 60.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
+   "sin_movimiento_h": 0.8,
    "senales": []
-  },
-  {
-   "token": "0xe8006bf3a66a3cc1c7e2e56f0c6841d1d5c22305",
-   "simbolo": "XRPL",
-   "nombre": "XRPL",
-   "launchpad": "Eleos",
-   "edad_h": 2.0,
-   "transferencias": 2241,
-   "transferencias_6h": 2226,
-   "tenedores": 103,
-   "top10_pct": 99.1,
-   "lanzamientos_creador_7d": 27,
-   "sin_movimiento_h": 1.8,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xa16160fe2b3eba51d7f761a633d8035fb5a69703",
-   "simbolo": "Legends",
-   "nombre": "Legends",
-   "launchpad": "Eleos",
-   "edad_h": 4.0,
-   "transferencias": 2208,
-   "transferencias_6h": 2195,
-   "tenedores": 104,
-   "top10_pct": 98.7,
-   "lanzamientos_creador_7d": 3,
-   "sin_movimiento_h": 3.7,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x52d87a94fc2e94c66ad371c49c549b34658b9603",
-   "simbolo": "Punch",
-   "nombre": "パンチ",
-   "launchpad": "Eleos",
-   "edad_h": 0.3,
-   "transferencias": 2170,
-   "transferencias_6h": 2164,
-   "tenedores": 2,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": []
-  },
-  {
-   "token": "0xad93cbd132b9ed7a3ca484c7e8078c9456d71e3c",
-   "simbolo": "PRIVASIUM",
-   "nombre": "Privasium",
-   "launchpad": "Eleos",
-   "edad_h": 2.7,
-   "transferencias": 2151,
-   "transferencias_6h": 2140,
-   "tenedores": 2,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 7,
-   "sin_movimiento_h": 2.3,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
   }
  ]
 }
