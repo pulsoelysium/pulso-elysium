@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-13 02:01",
+ "actualizado_utc": "2026-12-13 03:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 3792,
-  "activos_ahora": 18,
-  "nunca_operados_24h_pct": 18.0,
-  "creadores_en_serie_7d": 534,
+  "lanzamientos_24h": 3838,
+  "activos_ahora": 14,
+  "nunca_operados_24h_pct": 18.7,
+  "creadores_en_serie_7d": 539,
   "pct_lanzamientos_de_creadores_en_serie_7d": 83.4,
-  "lanzamientos_7d": 54948,
+  "lanzamientos_7d": 54975,
   "ultimo_dia": {
    "dia": "2026-12-11",
    "lanzamientos": 6011,
@@ -188,130 +188,32 @@
    "simbolo": "LETHE",
    "nombre": "Lethe",
    "launchpad": "Eleos",
-   "edad_h": 0.6,
+   "edad_h": 1.6,
    "transferencias": 4553,
    "transferencias_6h": 4537,
    "tenedores": 202,
    "top10_pct": 87.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
+   "sin_movimiento_h": 1.2,
+   "senales": [
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x3bea0eaab4d40281848b9d085ca17985b8b7d98f",
+   "simbolo": "JEWDOLPH",
+   "nombre": "Jewdolph the Red-Nosed Nigdeer",
+   "launchpad": "Eleos",
+   "edad_h": 0.4,
+   "transferencias": 4227,
+   "transferencias_6h": 4208,
+   "tenedores": 76,
+   "top10_pct": 97.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
    "senales": [
     "concentrated"
-   ]
-  },
-  {
-   "token": "0x558cf1a280b78a53e9049b6ccd37eb8394987141",
-   "simbolo": "WTH",
-   "nombre": "what the hook?",
-   "launchpad": "Eleos",
-   "edad_h": 2.9,
-   "transferencias": 4202,
-   "transferencias_6h": 4184,
-   "tenedores": 196,
-   "top10_pct": 84.9,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.7,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x188ee455b33e53b624bfca41a7e8a4dca79877de",
-   "simbolo": "MOTION",
-   "nombre": "Motion",
-   "launchpad": "Eleos",
-   "edad_h": 3.8,
-   "transferencias": 3836,
-   "transferencias_6h": 3825,
-   "tenedores": 148,
-   "top10_pct": 90.2,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.7,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x31359f769c641db34d1e6c31e269bcb791388cf6",
-   "simbolo": "EELPEG",
-   "nombre": "eelpeg",
-   "launchpad": "Eleos",
-   "edad_h": 2.2,
-   "transferencias": 3394,
-   "transferencias_6h": 3389,
-   "tenedores": 189,
-   "top10_pct": 56.1,
-   "lanzamientos_creador_7d": 3,
-   "sin_movimiento_h": 1.9,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x632f62c5d1a62f6ac40b1b8363bbade9290df89f",
-   "simbolo": "NEREO",
-   "nombre": "Nereo",
-   "launchpad": "Eleos",
-   "edad_h": 1.9,
-   "transferencias": 2877,
-   "transferencias_6h": 2868,
-   "tenedores": 173,
-   "top10_pct": 98.1,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.6,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xeb5a13cc014d73a4ea8a0f02cea09027643f3e87",
-   "simbolo": "MONTY",
-   "nombre": "The Python",
-   "launchpad": "Eleos",
-   "edad_h": 3.4,
-   "transferencias": 2831,
-   "transferencias_6h": 2829,
-   "tenedores": 0,
-   "top10_pct": 0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.2,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xe01c1d5d495de0e158b3059bef5e336bb5f20393",
-   "simbolo": "CALYPSO",
-   "nombre": "Calypso",
-   "launchpad": "Eleos",
-   "edad_h": 1.3,
-   "transferencias": 2674,
-   "transferencias_6h": 2672,
-   "tenedores": 165,
-   "top10_pct": 26.0,
-   "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 1.0,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x260157088e46c7c3942f5711786c769532c6a3a9",
-   "simbolo": "DECINTERN",
-   "nombre": "December Intern",
-   "launchpad": "Eleos",
-   "edad_h": 2.2,
-   "transferencias": 2652,
-   "transferencias_6h": 2644,
-   "tenedores": 1,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.0,
-   "senales": [
-    "inactive"
    ]
   },
   {
@@ -319,93 +221,78 @@
    "simbolo": "CRAFT",
    "nombre": "LaunchCraft",
    "launchpad": "Eleos",
-   "edad_h": 0.4,
+   "edad_h": 1.4,
    "transferencias": 2441,
    "transferencias_6h": 2439,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 26,
-   "sin_movimiento_h": 0.2,
+   "sin_movimiento_h": 1.2,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
    ]
+  },
+  {
+   "token": "0xfbfca38d85c6920749481b32a58a7c8ae984705c",
+   "simbolo": "TRUMPMAS",
+   "nombre": "Trumpmas",
+   "launchpad": "Eleos",
+   "edad_h": 1.1,
+   "transferencias": 2413,
+   "transferencias_6h": 2406,
+   "tenedores": 3,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.9,
+   "senales": []
   },
   {
    "token": "0xcb0e0268bd2ea3254c83836c27d9a4f69827fa77",
    "simbolo": "Adam",
    "nombre": "Adam",
    "launchpad": "Eleos",
-   "edad_h": 0.4,
+   "edad_h": 1.4,
    "transferencias": 2396,
    "transferencias_6h": 2387,
    "tenedores": 102,
    "top10_pct": 65.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
-   "senales": []
-  },
-  {
-   "token": "0x43a336c3851e7860edda40f83f9621ebd6bb8827",
-   "simbolo": "HIGHER",
-   "nombre": "Fuck You Higher",
-   "launchpad": "Eleos",
-   "edad_h": 3.8,
-   "transferencias": 2459,
-   "transferencias_6h": 2308,
-   "tenedores": 2,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.7,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xeb11e3eeb17d90e588042cc8d6147101afda4087",
-   "simbolo": "BEPE",
-   "nombre": "Beat Pepe",
-   "launchpad": "Eleos",
-   "edad_h": 1.0,
-   "transferencias": 2166,
-   "transferencias_6h": 2161,
-   "tenedores": 1,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
-   "senales": []
-  },
-  {
-   "token": "0x355e4c80c52204a2ca3c5451ee82e85787a5e723",
-   "simbolo": "ELYSP",
-   "nombre": "Elys Pump",
-   "launchpad": "Eleos",
-   "edad_h": 1.7,
-   "transferencias": 2138,
-   "transferencias_6h": 2135,
-   "tenedores": 1,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 26,
-   "sin_movimiento_h": 1.5,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xfe38fe6b3089fc5b9c1772f2d36d5ae7056b2f39",
-   "simbolo": "Forkd",
-   "nombre": "Forkd",
-   "launchpad": "Eleos",
-   "edad_h": 1.3,
-   "transferencias": 2100,
-   "transferencias_6h": 2098,
-   "tenedores": 100,
-   "top10_pct": 41.8,
-   "lanzamientos_creador_7d": 15,
    "sin_movimiento_h": 1.1,
    "senales": [
-    "serial_creator",
     "inactive"
+   ]
+  },
+  {
+   "token": "0x5febaa727cb7d55f0a693dc62151ddced251253e",
+   "simbolo": "MNTR",
+   "nombre": "Monitor",
+   "launchpad": "Eleos",
+   "edad_h": 0.8,
+   "transferencias": 2371,
+   "transferencias_6h": 2369,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 5,
+   "sin_movimiento_h": 0.5,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x1f38835c035eb741a6bacb6ad1a35b1466058f32",
+   "simbolo": "ABTC",
+   "nombre": "Anime Bitcoin",
+   "launchpad": "Eleos",
+   "edad_h": 1.0,
+   "transferencias": 2157,
+   "transferencias_6h": 2155,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 102,
+   "sin_movimiento_h": 0.8,
+   "senales": [
+    "serial_creator"
    ]
   },
   {
@@ -413,13 +300,127 @@
    "simbolo": "CLAWDE",
    "nombre": "CLAWDE",
    "launchpad": "Eleos",
-   "edad_h": 0.5,
+   "edad_h": 1.5,
    "transferencias": 2064,
    "transferencias_6h": 2056,
    "tenedores": 3,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 4,
-   "sin_movimiento_h": 0.4,
+   "sin_movimiento_h": 1.3,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x6ccd833100efa60ed977db17fa06e3daf51d0997",
+   "simbolo": "Floppa",
+   "nombre": "Floppa",
+   "launchpad": "Eleos",
+   "edad_h": 0.9,
+   "transferencias": 1908,
+   "transferencias_6h": 1900,
+   "tenedores": 101,
+   "top10_pct": 32.2,
+   "lanzamientos_creador_7d": 2,
+   "sin_movimiento_h": 0.7,
+   "senales": []
+  },
+  {
+   "token": "0x02a0a0515cb18012af36dd897ea2fa008160d14e",
+   "simbolo": "VyNetwork",
+   "nombre": "VyNetwork",
+   "launchpad": "Eleos",
+   "edad_h": 1.8,
+   "transferencias": 1730,
+   "transferencias_6h": 1722,
+   "tenedores": 88,
+   "top10_pct": 99.7,
+   "lanzamientos_creador_7d": 5,
+   "sin_movimiento_h": 1.6,
+   "senales": [
+    "serial_creator",
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x62b902927b0192ad5dfc781c493bb63319b95f87",
+   "simbolo": "myoo",
+   "nombre": "myoo",
+   "launchpad": "Eleos",
+   "edad_h": 0.7,
+   "transferencias": 1603,
+   "transferencias_6h": 1589,
+   "tenedores": 74,
+   "top10_pct": 97.6,
+   "lanzamientos_creador_7d": 2,
+   "sin_movimiento_h": 0.5,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x248afb2bec7a9e0176a0eabb16643dd2d98afec0",
+   "simbolo": "BITPENGU",
+   "nombre": "Bitcoin Penguin",
+   "launchpad": "Eleos",
+   "edad_h": 0.3,
+   "transferencias": 1428,
+   "transferencias_6h": 1414,
+   "tenedores": 2,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 102,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x9ca32b7a6789cd3f3c49e16eb478fd543637ef72",
+   "simbolo": "Frogs",
+   "nombre": "Frogs",
+   "launchpad": "Eleos",
+   "edad_h": 1.5,
+   "transferencias": 1354,
+   "transferencias_6h": 1341,
+   "tenedores": 64,
+   "top10_pct": 99.9,
+   "lanzamientos_creador_7d": 5,
+   "sin_movimiento_h": 1.4,
+   "senales": [
+    "serial_creator",
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x6c5852b97231229de5657331c3b27f343e69da3e",
+   "simbolo": "CTO",
+   "nombre": "Cat Takeover",
+   "launchpad": "Eleos",
+   "edad_h": 1.8,
+   "transferencias": 1343,
+   "transferencias_6h": 1337,
+   "tenedores": 1,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 1.6,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x5c49f8d48b6f53782b9af9c9c0f572d1fe674ebd",
+   "simbolo": "TRUMPMAS",
+   "nombre": "Trumpmas",
+   "launchpad": "Eleos",
+   "edad_h": 1.3,
+   "transferencias": 1328,
+   "transferencias_6h": 1308,
+   "tenedores": 3,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.5,
    "senales": []
   }
  ]
