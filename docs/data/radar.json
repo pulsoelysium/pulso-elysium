@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-14 06:01",
+ "actualizado_utc": "2026-12-14 07:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 4096,
-  "activos_ahora": 17,
-  "nunca_operados_24h_pct": 30.3,
-  "creadores_en_serie_7d": 580,
+  "lanzamientos_24h": 4143,
+  "activos_ahora": 14,
+  "nunca_operados_24h_pct": 29.9,
+  "creadores_en_serie_7d": 590,
   "pct_lanzamientos_de_creadores_en_serie_7d": 84.1,
-  "lanzamientos_7d": 47900,
+  "lanzamientos_7d": 48087,
   "ultimo_dia": {
    "dia": "2026-12-12",
    "lanzamientos": 3774,
@@ -180,108 +180,142 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 1.3,
-   "transferencias": 13721,
-   "transferencias_6h": 13530,
-   "tenedores": 596,
-   "top10_pct": 16.2,
-   "lanzamientos_creador_7d": 3,
-   "sin_movimiento_h": 0.0,
-   "senales": []
-  },
-  {
-   "token": "0xbcac1fef62c092055b0078e4f9bf0d95cfb5afa7",
-   "simbolo": "BULL",
-   "nombre": "The Bull",
-   "launchpad": "Eleos",
-   "edad_h": 2.2,
-   "transferencias": 7322,
-   "transferencias_6h": 6093,
-   "tenedores": 3,
+   "edad_h": 2.3,
+   "transferencias": 16343,
+   "transferencias_6h": 2622,
+   "tenedores": 5,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 3,
-   "sin_movimiento_h": 1.4,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x1d836a38d0f1c1183bbcb5f5acbe99b01a7c253f",
-   "simbolo": "yAudit",
-   "nombre": "yAudit",
-   "launchpad": "Eleos",
-   "edad_h": 1.6,
-   "transferencias": 2604,
-   "transferencias_6h": 2594,
-   "tenedores": 102,
-   "top10_pct": 99.5,
-   "lanzamientos_creador_7d": 6,
-   "sin_movimiento_h": 1.3,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
+   "sin_movimiento_h": 0.7,
+   "senales": []
   },
   {
    "token": "0xd11fe0181a54854e9e7040dab8759305bbf479d7",
    "simbolo": "Promptoor",
    "nombre": "Promptoor",
    "launchpad": "Eleos",
-   "edad_h": 9.5,
+   "edad_h": 10.5,
    "transferencias": 2474,
-   "transferencias_6h": 2456,
+   "transferencias_6h": 2455,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 5.6,
+   "sin_movimiento_h": 6.6,
    "senales": [
     "inactive"
    ]
-  },
-  {
-   "token": "0x022764e6b1ad23aa36984f67b9508ade5e6b0c1c",
-   "simbolo": "BROK",
-   "nombre": "Brok",
-   "launchpad": "Eleos",
-   "edad_h": 8.6,
-   "transferencias": 2061,
-   "transferencias_6h": 2049,
-   "tenedores": 1,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.6,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x01b0414dc87bfd1e7222261edf07100df274105f",
-   "simbolo": "ELF",
-   "nombre": "ELF",
-   "launchpad": "Eleos",
-   "edad_h": 0.4,
-   "transferencias": 2054,
-   "transferencias_6h": 2045,
-   "tenedores": 2,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 3,
-   "sin_movimiento_h": 0.1,
-   "senales": []
   },
   {
    "token": "0xe495cf2ee0db13b3dd4f91587e089d2066713362",
    "simbolo": "AUGHHH",
    "nombre": "AUGHHH",
    "launchpad": "Eleos",
-   "edad_h": 9.7,
+   "edad_h": 10.7,
    "transferencias": 1700,
    "transferencias_6h": 1693,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.6,
+   "sin_movimiento_h": 6.6,
    "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xc97c12db85d5277a5573a173108e491df95de11a",
+   "simbolo": "ELF",
+   "nombre": "ELF",
+   "launchpad": "Eleos",
+   "edad_h": 0.5,
+   "transferencias": 1517,
+   "transferencias_6h": 1515,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 10,
+   "sin_movimiento_h": 0.2,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0xfc0e186add74977fe4a939afed86a16a5e698c9c",
+   "simbolo": "ELF",
+   "nombre": "ELF",
+   "launchpad": "Eleos",
+   "edad_h": 0.8,
+   "transferencias": 1230,
+   "transferencias_6h": 1227,
+   "tenedores": 1,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 10,
+   "sin_movimiento_h": 0.6,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0xe10944ec794fdf272f92193e1a2949b47ebe42a5",
+   "simbolo": "tokens",
+   "nombre": "tokens",
+   "launchpad": "Eleos",
+   "edad_h": 10.1,
+   "transferencias": 1612,
+   "transferencias_6h": 1106,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 10.1,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x8a58893d1dbb42922e807eabb4ade8fb1137b397",
+   "simbolo": "ELF",
+   "nombre": "ELF",
+   "launchpad": "Eleos",
+   "edad_h": 0.6,
+   "transferencias": 1081,
+   "transferencias_6h": 1071,
+   "tenedores": 2,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 10,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0xe9d949689ebba81f46c93a76bc2d55b9a0db2307",
+   "simbolo": "UP",
+   "nombre": "up",
+   "launchpad": "Eleos",
+   "edad_h": 10.4,
+   "transferencias": 1051,
+   "transferencias_6h": 1040,
+   "tenedores": 1,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 64,
+   "sin_movimiento_h": 6.6,
+   "senales": [
+    "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x6f6f4a117a1fb20e7329989a3c9f0543a27caab9",
+   "simbolo": "SCHIFFY",
+   "nombre": "Schiffy",
+   "launchpad": "Eleos",
+   "edad_h": 10.7,
+   "transferencias": 1041,
+   "transferencias_6h": 1027,
+   "tenedores": 2,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 64,
+   "sin_movimiento_h": 6.6,
+   "senales": [
+    "serial_creator",
     "inactive"
    ]
   },
@@ -290,131 +324,100 @@
    "simbolo": "VITALIK",
    "nombre": "VITALIK",
    "launchpad": "Eleos",
-   "edad_h": 9.1,
+   "edad_h": 10.1,
    "transferencias": 1656,
-   "transferencias_6h": 1637,
+   "transferencias_6h": 899,
    "tenedores": 3,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 64,
-   "sin_movimiento_h": 8.9,
+   "sin_movimiento_h": 10.0,
    "senales": [
     "serial_creator",
     "inactive"
    ]
   },
   {
-   "token": "0xe10944ec794fdf272f92193e1a2949b47ebe42a5",
-   "simbolo": "tokens",
-   "nombre": "tokens",
+   "token": "0x11baa62a0724b21cb4c6c8335ad9f4d2d2214df0",
+   "simbolo": "CLAWDE",
+   "nombre": "CLAWDE",
    "launchpad": "Eleos",
-   "edad_h": 9.1,
-   "transferencias": 1612,
-   "transferencias_6h": 1610,
-   "tenedores": 0,
-   "top10_pct": 0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 9.0,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x04572256e8a61f36c50d53b3c5f40a13c5fddfa0",
-   "simbolo": "PAPR",
-   "nombre": "PAPR",
-   "launchpad": "Eleos",
-   "edad_h": 3.5,
-   "transferencias": 1604,
-   "transferencias_6h": 1598,
-   "tenedores": 1,
+   "edad_h": 0.2,
+   "transferencias": 904,
+   "transferencias_6h": 892,
+   "tenedores": 4,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 12,
-   "sin_movimiento_h": 1.6,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xfbc19d142beeb4d9aab5f00bdd0f98841c176c12",
-   "simbolo": "dravee",
-   "nombre": "dravee",
-   "launchpad": "Eleos",
-   "edad_h": 1.2,
-   "transferencias": 1585,
-   "transferencias_6h": 1492,
-   "tenedores": 92,
-   "top10_pct": 52.1,
-   "lanzamientos_creador_7d": 6,
-   "sin_movimiento_h": 0.9,
+   "lanzamientos_creador_7d": 10,
+   "sin_movimiento_h": 0.1,
    "senales": [
     "serial_creator"
    ]
   },
   {
-   "token": "0x55afb36a5c22a077ef819047a31ae03a786cf1f7",
-   "simbolo": "SOLCHY",
-   "nombre": "Solchy",
+   "token": "0xeb8ff468c535c2d91133890e31052d163378a8d0",
+   "simbolo": "SCHIFFY",
+   "nombre": "Schiffy",
    "launchpad": "Eleos",
-   "edad_h": 8.8,
-   "transferencias": 1482,
-   "transferencias_6h": 1480,
-   "tenedores": 0,
-   "top10_pct": 0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 8.6,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xa3cda17c3e71663a1ade4781d31204a77c94cc22",
-   "simbolo": "TITSMAS",
-   "nombre": "TITSMAS",
-   "launchpad": "Eleos",
-   "edad_h": 3.1,
-   "transferencias": 2302,
-   "transferencias_6h": 1323,
-   "tenedores": 1,
+   "edad_h": 10.5,
+   "transferencias": 864,
+   "transferencias_6h": 852,
+   "tenedores": 2,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 19,
-   "sin_movimiento_h": 2.9,
+   "lanzamientos_creador_7d": 64,
+   "sin_movimiento_h": 6.6,
    "senales": [
     "serial_creator",
     "inactive"
    ]
   },
   {
-   "token": "0xc5fe53bf5c1041dbde1b8bf595d27d997c140a02",
-   "simbolo": "snowball",
-   "nombre": "snowball",
+   "token": "0x1f21a294491e418b28312fa6a1b9f6f52b041d68",
+   "simbolo": "ROBLOXPAD",
+   "nombre": "Roblox Pad",
    "launchpad": "Eleos",
-   "edad_h": 8.2,
-   "transferencias": 1426,
-   "transferencias_6h": 1269,
-   "tenedores": 0,
-   "top10_pct": 0,
+   "edad_h": 10.9,
+   "transferencias": 843,
+   "transferencias_6h": 837,
+   "tenedores": 1,
+   "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 8.0,
+   "sin_movimiento_h": 10.8,
    "senales": [
     "inactive"
    ]
   },
   {
-   "token": "0xc0e5273da821775bc37e1c3292a68ca5ed728177",
-   "simbolo": "TITSMAS",
-   "nombre": "TITSMAS",
+   "token": "0xe367b2206e36c512e12449da0d9b031225dfe701",
+   "simbolo": "BEAT",
+   "nombre": "Heartbeat",
    "launchpad": "Eleos",
-   "edad_h": 3.3,
-   "transferencias": 1220,
-   "transferencias_6h": 1208,
-   "tenedores": 1,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 19,
-   "sin_movimiento_h": 1.6,
+   "edad_h": 11.2,
+   "transferencias": 708,
+   "transferencias_6h": 706,
+   "tenedores": 11,
+   "top10_pct": 92.4,
+   "lanzamientos_creador_7d": 1668,
+   "sin_movimiento_h": 11.2,
    "senales": [
     "serial_creator",
+    "concentrated",
     "inactive"
+   ]
+  },
+  {
+   "token": "0x47970a5e60ebd2ddf27a94f7b41ec511ba55ab5e",
+   "simbolo": "CONCENTRIC",
+   "nombre": "Concentric",
+   "launchpad": "Eleos",
+   "edad_h": 0.2,
+   "transferencias": 709,
+   "transferencias_6h": 700,
+   "tenedores": 12,
+   "top10_pct": 99.7,
+   "lanzamientos_creador_7d": 1668,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "serial_creator",
+    "concentrated"
    ]
   }
  ]
