@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-15 16:01",
+ "actualizado_utc": "2026-12-15 17:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 4663,
-  "activos_ahora": 290,
-  "nunca_operados_24h_pct": 19.7,
-  "creadores_en_serie_7d": 667,
+  "lanzamientos_24h": 4654,
+  "activos_ahora": 292,
+  "nunca_operados_24h_pct": 19.3,
+  "creadores_en_serie_7d": 675,
   "pct_lanzamientos_de_creadores_en_serie_7d": 84.8,
-  "lanzamientos_7d": 44299,
+  "lanzamientos_7d": 43854,
   "ultimo_dia": {
    "dia": "2026-12-13",
    "lanzamientos": 4065,
@@ -180,17 +180,15 @@
    "simbolo": "BOXY",
    "nombre": "BoxCat",
    "launchpad": "Eleos",
-   "edad_h": 2.0,
-   "transferencias": 2381,
-   "transferencias_6h": 2369,
-   "tenedores": 176,
-   "top10_pct": 75.5,
+   "edad_h": 3.0,
+   "transferencias": 2382,
+   "transferencias_6h": 2370,
+   "tenedores": 175,
+   "top10_pct": 31.9,
    "lanzamientos_creador_7d": 22,
-   "sin_movimiento_h": 1.9,
+   "sin_movimiento_h": 0.4,
    "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
+    "serial_creator"
    ]
   },
   {
@@ -198,13 +196,13 @@
    "simbolo": "CATBAL",
    "nombre": "Catbal on Elysium",
    "launchpad": "Eleos",
-   "edad_h": 6.0,
+   "edad_h": 7.0,
    "transferencias": 2163,
    "transferencias_6h": 2112,
    "tenedores": 101,
    "top10_pct": 96.9,
    "lanzamientos_creador_7d": 22,
-   "sin_movimiento_h": 5.3,
+   "sin_movimiento_h": 6.3,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -216,13 +214,13 @@
    "simbolo": "POTATCHI",
    "nombre": "Potatchi",
    "launchpad": "Eleos",
-   "edad_h": 2.6,
+   "edad_h": 3.6,
    "transferencias": 1609,
    "transferencias_6h": 1604,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 25,
-   "sin_movimiento_h": 2.4,
+   "sin_movimiento_h": 3.4,
    "senales": [
     "serial_creator",
     "inactive"
@@ -233,13 +231,13 @@
    "simbolo": "TOKOS",
    "nombre": "Tokos Rates",
    "launchpad": "Eleos",
-   "edad_h": 5.8,
+   "edad_h": 6.8,
    "transferencias": 1527,
    "transferencias_6h": 1525,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 108,
-   "sin_movimiento_h": 5.3,
+   "sin_movimiento_h": 6.3,
    "senales": [
     "serial_creator",
     "inactive"
@@ -250,13 +248,13 @@
    "simbolo": "KPURR",
    "nombre": "kPurr",
    "launchpad": "Eleos",
-   "edad_h": 0.4,
-   "transferencias": 1312,
-   "transferencias_6h": 1307,
-   "tenedores": 3,
+   "edad_h": 1.4,
+   "transferencias": 1313,
+   "transferencias_6h": 1308,
+   "tenedores": 2,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 6,
-   "sin_movimiento_h": 0.3,
+   "sin_movimiento_h": 0.4,
    "senales": [
     "serial_creator"
    ]
@@ -266,13 +264,13 @@
    "simbolo": "ZARD",
    "nombre": "CHARIZARD",
    "launchpad": "Eleos",
-   "edad_h": 2.7,
+   "edad_h": 3.7,
    "transferencias": 1242,
    "transferencias_6h": 1237,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 25,
-   "sin_movimiento_h": 2.6,
+   "sin_movimiento_h": 3.6,
    "senales": [
     "serial_creator",
     "inactive"
@@ -283,13 +281,13 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 1.4,
+   "edad_h": 2.4,
    "transferencias": 1223,
    "transferencias_6h": 1221,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 25,
-   "sin_movimiento_h": 1.3,
+   "sin_movimiento_h": 2.3,
    "senales": [
     "serial_creator",
     "inactive"
@@ -300,13 +298,13 @@
    "simbolo": "GLITCH",
    "nombre": "GLITCH",
    "launchpad": "Eleos",
-   "edad_h": 1.7,
+   "edad_h": 2.7,
    "transferencias": 1170,
    "transferencias_6h": 1168,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 25,
-   "sin_movimiento_h": 1.7,
+   "sin_movimiento_h": 2.6,
    "senales": [
     "serial_creator",
     "inactive"
@@ -317,16 +315,15 @@
    "simbolo": "GLITCH",
    "nombre": "GLITCH",
    "launchpad": "Eleos",
-   "edad_h": 2.1,
-   "transferencias": 1163,
-   "transferencias_6h": 1153,
-   "tenedores": 2,
+   "edad_h": 3.1,
+   "transferencias": 1164,
+   "transferencias_6h": 1154,
+   "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 25,
-   "sin_movimiento_h": 2.1,
+   "sin_movimiento_h": 0.4,
    "senales": [
-    "serial_creator",
-    "inactive"
+    "serial_creator"
    ]
   },
   {
@@ -334,28 +331,12 @@
    "simbolo": "KPURR",
    "nombre": "kPurr",
    "launchpad": "Eleos",
-   "edad_h": 0.2,
+   "edad_h": 1.2,
    "transferencias": 1151,
    "transferencias_6h": 1149,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 6,
-   "sin_movimiento_h": 0.1,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
-   "token": "0x720bcf96ad5eae36bed6d38a6c7557b0e5c40fe1",
-   "simbolo": "BLOB",
-   "nombre": "BlobElysium",
-   "launchpad": "Eleos",
-   "edad_h": 1.3,
-   "transferencias": 1145,
-   "transferencias_6h": 1140,
-   "tenedores": 3,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 9,
    "sin_movimiento_h": 1.2,
    "senales": [
     "serial_creator",
@@ -363,17 +344,33 @@
    ]
   },
   {
+   "token": "0x720bcf96ad5eae36bed6d38a6c7557b0e5c40fe1",
+   "simbolo": "BLOB",
+   "nombre": "BlobElysium",
+   "launchpad": "Eleos",
+   "edad_h": 2.3,
+   "transferencias": 1146,
+   "transferencias_6h": 1141,
+   "tenedores": 2,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 9,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
    "token": "0x9617a22ce1198335fafb1092cec9429e83f12283",
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 1.5,
+   "edad_h": 2.5,
    "transferencias": 1031,
    "transferencias_6h": 1029,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 25,
-   "sin_movimiento_h": 1.5,
+   "sin_movimiento_h": 2.5,
    "senales": [
     "serial_creator",
     "inactive"
@@ -384,15 +381,16 @@
    "simbolo": "KPURR",
    "nombre": "kPurr",
    "launchpad": "Eleos",
-   "edad_h": 0.6,
+   "edad_h": 1.6,
    "transferencias": 895,
    "transferencias_6h": 890,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 6,
-   "sin_movimiento_h": 0.5,
+   "sin_movimiento_h": 1.6,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
    ]
   },
   {
@@ -400,15 +398,16 @@
    "simbolo": "HI",
    "nombre": "Hyper Inu",
    "launchpad": "Eleos",
-   "edad_h": 0.9,
+   "edad_h": 1.9,
    "transferencias": 886,
    "transferencias_6h": 884,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 25,
-   "sin_movimiento_h": 0.8,
+   "sin_movimiento_h": 1.8,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
    ]
   },
   {
@@ -416,16 +415,15 @@
    "simbolo": "GLITCH",
    "nombre": "GLITCH",
    "launchpad": "Eleos",
-   "edad_h": 1.8,
-   "transferencias": 869,
-   "transferencias_6h": 863,
-   "tenedores": 2,
+   "edad_h": 2.8,
+   "transferencias": 870,
+   "transferencias_6h": 864,
+   "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 25,
-   "sin_movimiento_h": 1.8,
+   "sin_movimiento_h": 0.4,
    "senales": [
-    "serial_creator",
-    "inactive"
+    "serial_creator"
    ]
   }
  ]
