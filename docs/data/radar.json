@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-18 14:01",
+ "actualizado_utc": "2026-12-18 15:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 3881,
-  "activos_ahora": 156,
-  "nunca_operados_24h_pct": 14.8,
-  "creadores_en_serie_7d": 849,
+  "lanzamientos_24h": 3808,
+  "activos_ahora": 159,
+  "nunca_operados_24h_pct": 14.9,
+  "creadores_en_serie_7d": 855,
   "pct_lanzamientos_de_creadores_en_serie_7d": 76.3,
-  "lanzamientos_7d": 28371,
+  "lanzamientos_7d": 28516,
   "ultimo_dia": {
    "dia": "2026-12-16",
    "lanzamientos": 4320,
@@ -168,17 +168,87 @@
  ],
  "tokens": [
   {
+   "token": "0xc1889c0095d6babe64cf5ca40669018a16fae422",
+   "simbolo": "AssCoin",
+   "nombre": "AssCoin",
+   "launchpad": "Eleos",
+   "edad_h": 2.9,
+   "transferencias": 743,
+   "transferencias_6h": 739,
+   "tenedores": 10,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 2.8,
+   "senales": [
+    "serial_creator",
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xbd425c18067ddd8bb2a8539e3f0e4f28f87213d2",
+   "simbolo": "QUOTA",
+   "nombre": "Quota",
+   "launchpad": "Eleos",
+   "edad_h": 0.3,
+   "transferencias": 739,
+   "transferencias_6h": 735,
+   "tenedores": 11,
+   "top10_pct": 94.5,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 0.2,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x15d07da90b92580a9c848bc7d26e763bc486aee0",
+   "simbolo": "Aliens",
+   "nombre": "Aliens are real",
+   "launchpad": "Eleos",
+   "edad_h": 0.6,
+   "transferencias": 742,
+   "transferencias_6h": 734,
+   "tenedores": 18,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 0.5,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
    "token": "0x57401decbf9fd2e245f094ae8dc1d0a1742b15b9",
    "simbolo": "E/OPT",
    "nombre": "Effective Optimism",
    "launchpad": "Eleos",
-   "edad_h": 1.3,
+   "edad_h": 2.3,
    "transferencias": 738,
    "transferencias_6h": 734,
    "tenedores": 14,
    "top10_pct": 79.5,
-   "lanzamientos_creador_7d": 1836,
-   "sin_movimiento_h": 1.2,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 2.2,
+   "senales": [
+    "serial_creator",
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x25705b1d8b4d47faa4f37d354b2bf9a56666e257",
+   "simbolo": "Aliens",
+   "nombre": "Aliens are real",
+   "launchpad": "Eleos",
+   "edad_h": 2.7,
+   "transferencias": 737,
+   "transferencias_6h": 733,
+   "tenedores": 15,
+   "top10_pct": 77.7,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 2.6,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -190,13 +260,13 @@
    "simbolo": "Worgl",
    "nombre": "Worgl",
    "launchpad": "Eleos",
-   "edad_h": 1.2,
+   "edad_h": 2.2,
    "transferencias": 737,
    "transferencias_6h": 733,
    "tenedores": 10,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1836,
-   "sin_movimiento_h": 1.1,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 2.1,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -208,15 +278,51 @@
    "simbolo": "AssCoin",
    "nombre": "AssCoin",
    "launchpad": "Eleos",
-   "edad_h": 0.8,
+   "edad_h": 1.8,
    "transferencias": 735,
    "transferencias_6h": 731,
    "tenedores": 9,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1836,
-   "sin_movimiento_h": 0.7,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 1.7,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xb346ce66aabda3ed43e3a076a1942c6833df96d7",
+   "simbolo": "E/OPT",
+   "nombre": "Effective Optimism",
+   "launchpad": "Eleos",
+   "edad_h": 2.9,
+   "transferencias": 732,
+   "transferencias_6h": 728,
+   "tenedores": 12,
+   "top10_pct": 88.8,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 2.7,
+   "senales": [
+    "serial_creator",
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x11e3804570319d0b329ad9817478f24b7dce7d1b",
+   "simbolo": "BEANIE",
+   "nombre": "bitBeanieBabies",
+   "launchpad": "Eleos",
+   "edad_h": 1.0,
+   "transferencias": 726,
+   "transferencias_6h": 720,
+   "tenedores": 17,
+   "top10_pct": 69.5,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 1.0,
+   "senales": [
+    "serial_creator",
+    "inactive"
    ]
   },
   {
@@ -224,30 +330,13 @@
    "simbolo": "NEURON",
    "nombre": "Neuron Network",
    "launchpad": "Eleos",
-   "edad_h": 0.9,
+   "edad_h": 1.9,
    "transferencias": 725,
    "transferencias_6h": 717,
    "tenedores": 15,
    "top10_pct": 99.5,
-   "lanzamientos_creador_7d": 1836,
-   "sin_movimiento_h": 0.8,
-   "senales": [
-    "serial_creator",
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0x69b4ac28eeaca98b24ded8ed290c98072b3c9232",
-   "simbolo": "xMusk",
-   "nombre": "Merry Christmusk",
-   "launchpad": "Eleos",
-   "edad_h": 1.3,
-   "transferencias": 708,
-   "transferencias_6h": 701,
-   "tenedores": 10,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 4707,
-   "sin_movimiento_h": 1.2,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 1.8,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -255,173 +344,83 @@
    ]
   },
   {
-   "token": "0x9fe0b00fa8ec5088eebef2a1e2c9196108bce176",
-   "simbolo": "₿",
-   "nombre": "₿",
+   "token": "0xdf6e98c550b2311947bf05b910b7c4c1c7aeea77",
+   "simbolo": "E/OPT",
+   "nombre": "Effective Optimism",
    "launchpad": "Eleos",
-   "edad_h": 0.1,
-   "transferencias": 705,
-   "transferencias_6h": 701,
+   "edad_h": 0.7,
+   "transferencias": 719,
+   "transferencias_6h": 715,
    "tenedores": 11,
    "top10_pct": 92.8,
-   "lanzamientos_creador_7d": 4707,
-   "sin_movimiento_h": 0.0,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 0.6,
    "senales": [
     "serial_creator",
     "concentrated"
    ]
   },
   {
-   "token": "0x6f19109199e7a1dca18e353229107d3d9ff429d5",
-   "simbolo": "SKYNET",
-   "nombre": "Skynet",
+   "token": "0xc6125746d12b2725eb85dbe1d9a54e20d3464776",
+   "simbolo": "NEURON",
+   "nombre": "Neuron Network",
    "launchpad": "Eleos",
-   "edad_h": 0.4,
-   "transferencias": 702,
-   "transferencias_6h": 698,
+   "edad_h": 0.2,
+   "transferencias": 718,
+   "transferencias_6h": 714,
    "tenedores": 8,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 4707,
+   "lanzamientos_creador_7d": 1859,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x6079b1fe0ac9c3654384a2813a76bd514a63c591",
+   "simbolo": "BEANIE",
+   "nombre": "bitBeanieBabies",
+   "launchpad": "Eleos",
+   "edad_h": 0.4,
+   "transferencias": 714,
+   "transferencias_6h": 710,
+   "tenedores": 9,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 1859,
    "sin_movimiento_h": 0.3,
    "senales": [
     "serial_creator"
    ]
   },
   {
-   "token": "0x74d7f5c086b5a53d0b4be7d72e7574c8620a926e",
-   "simbolo": "STC",
-   "nombre": "Satoshi Coin",
-   "launchpad": "Eleos",
-   "edad_h": 0.2,
-   "transferencias": 707,
-   "transferencias_6h": 697,
-   "tenedores": 13,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 4707,
-   "sin_movimiento_h": 0.1,
-   "senales": [
-    "serial_creator",
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0xa2d4c09e4ac7d78aa242abf9ed7478a73aa1f602",
-   "simbolo": "CLAUDIA",
-   "nombre": "Claudia",
-   "launchpad": "Eleos",
-   "edad_h": 0.5,
-   "transferencias": 699,
-   "transferencias_6h": 695,
-   "tenedores": 8,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 4707,
-   "sin_movimiento_h": 0.4,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
-   "token": "0x351fe96fea327220c1106daa9c2fe8461105616c",
+   "token": "0xc43f9fbb41bd46fec3f46b51102ff351790f6b98",
    "simbolo": "OPENFACE",
    "nombre": "OpenFace",
    "launchpad": "Eleos",
-   "edad_h": 0.9,
-   "transferencias": 697,
-   "transferencias_6h": 693,
+   "edad_h": 0.3,
+   "transferencias": 709,
+   "transferencias_6h": 705,
    "tenedores": 9,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 4707,
-   "sin_movimiento_h": 0.8,
+   "lanzamientos_creador_7d": 4738,
+   "sin_movimiento_h": 0.2,
    "senales": [
     "serial_creator"
    ]
   },
   {
-   "token": "0x9603e680e4b0876f5b728bfee4161c5634fa1672",
-   "simbolo": "ALM",
-   "nombre": "Asian Lives Matter",
+   "token": "0x9d7175fef0840ec2d7b8227916f8a408593f8fb0",
+   "simbolo": "MOON",
+   "nombre": "The Moon Landing Was Fake",
    "launchpad": "Eleos",
-   "edad_h": 0.6,
-   "transferencias": 696,
-   "transferencias_6h": 692,
-   "tenedores": 13,
-   "top10_pct": 86.4,
-   "lanzamientos_creador_7d": 4707,
-   "sin_movimiento_h": 0.5,
-   "senales": [
-    "serial_creator",
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0xb3b5a46affae729ba68e3ad99919a06afb80d067",
-   "simbolo": "JOSE",
-   "nombre": "The Hero Father",
-   "launchpad": "Eleos",
-   "edad_h": 1.2,
-   "transferencias": 687,
-   "transferencias_6h": 683,
-   "tenedores": 13,
-   "top10_pct": 82.4,
-   "lanzamientos_creador_7d": 4707,
-   "sin_movimiento_h": 1.1,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x4f2511d66dca0281e34849bb4283febc880553f8",
-   "simbolo": "₿",
-   "nombre": "₿",
-   "launchpad": "Eleos",
-   "edad_h": 1.0,
-   "transferencias": 683,
-   "transferencias_6h": 679,
-   "tenedores": 9,
+   "edad_h": 0.7,
+   "transferencias": 712,
+   "transferencias_6h": 704,
+   "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 4707,
-   "sin_movimiento_h": 0.9,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
-   "token": "0x0750839073aeef431e2fbe3bae8e36d85a482754",
-   "simbolo": "TOYS",
-   "nombre": "Souvenir Toy Drive",
-   "launchpad": "Eleos",
-   "edad_h": 1.4,
-   "transferencias": 684,
-   "transferencias_6h": 678,
-   "tenedores": 11,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 4707,
-   "sin_movimiento_h": 1.3,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xf67831d905d0888095d7bd71089912b2bee1dfb7",
-   "simbolo": "STC",
-   "nombre": "Satoshi Coin",
-   "launchpad": "Eleos",
-   "edad_h": 1.1,
-   "transferencias": 677,
-   "transferencias_6h": 673,
-   "tenedores": 11,
-   "top10_pct": 93.0,
-   "lanzamientos_creador_7d": 4707,
-   "sin_movimiento_h": 1.0,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
+   "senales": []
   }
  ]
 }
