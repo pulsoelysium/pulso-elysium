@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-18 08:01",
+ "actualizado_utc": "2026-12-18 09:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 3872,
+  "lanzamientos_24h": 3910,
   "activos_ahora": 6,
-  "nunca_operados_24h_pct": 17.7,
-  "creadores_en_serie_7d": 863,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 77.3,
-  "lanzamientos_7d": 29441,
+  "nunca_operados_24h_pct": 17.0,
+  "creadores_en_serie_7d": 865,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 77.1,
+  "lanzamientos_7d": 29287,
   "ultimo_dia": {
    "dia": "2026-12-16",
    "lanzamientos": 4320,
@@ -168,49 +168,17 @@
  ],
  "tokens": [
   {
-   "token": "0xd396083080fe74627c9727a0969b6118af10164a",
-   "simbolo": "MIMI",
-   "nombre": "MIMI",
-   "launchpad": "Eleos",
-   "edad_h": 1.1,
-   "transferencias": 1063,
-   "transferencias_6h": 1058,
-   "tenedores": 0,
-   "top10_pct": 0,
-   "lanzamientos_creador_7d": 108,
-   "sin_movimiento_h": 0.9,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
-   "token": "0xfdd411f93eabf1852e806d85ffe45256535186ff",
-   "simbolo": "AGENC",
-   "nombre": "AGENC",
-   "launchpad": "Eleos",
-   "edad_h": 0.7,
-   "transferencias": 1043,
-   "transferencias_6h": 1037,
-   "tenedores": 0,
-   "top10_pct": 0,
-   "lanzamientos_creador_7d": 108,
-   "sin_movimiento_h": 0.6,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
    "token": "0xfd3a1f7b106f76506668691ca8dbda3428df9c99",
    "simbolo": "SANTA",
    "nombre": "SANTA",
    "launchpad": "Eleos",
-   "edad_h": 1.6,
+   "edad_h": 2.6,
    "transferencias": 1030,
    "transferencias_6h": 1024,
    "tenedores": 2,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 108,
-   "sin_movimiento_h": 1.4,
+   "lanzamientos_creador_7d": 115,
+   "sin_movimiento_h": 2.4,
    "senales": [
     "serial_creator",
     "inactive"
@@ -221,13 +189,13 @@
    "simbolo": "REGARD",
    "nombre": "Regard",
    "launchpad": "Eleos",
-   "edad_h": 1.9,
+   "edad_h": 2.9,
    "transferencias": 986,
    "transferencias_6h": 984,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 10,
-   "sin_movimiento_h": 1.9,
+   "sin_movimiento_h": 2.8,
    "senales": [
     "serial_creator",
     "inactive"
@@ -238,16 +206,32 @@
    "simbolo": "RUNES",
    "nombre": "CbRunes",
    "launchpad": "Uniswap v4 (direct)",
-   "edad_h": 18.5,
+   "edad_h": 19.5,
    "transferencias": 1370,
    "transferencias_6h": 983,
    "tenedores": 289,
    "top10_pct": 63.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 18.7,
+   "sin_movimiento_h": 20.0,
    "senales": [
     "liquidity_removed",
     "inactive"
+   ]
+  },
+  {
+   "token": "0x719852dea1473672cbba83d7d413cc219927f1c0",
+   "simbolo": "SAKURA",
+   "nombre": "SAKURA",
+   "launchpad": "Eleos",
+   "edad_h": 0.8,
+   "transferencias": 943,
+   "transferencias_6h": 938,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 115,
+   "sin_movimiento_h": 0.6,
+   "senales": [
+    "serial_creator"
    ]
   },
   {
@@ -255,16 +239,32 @@
    "simbolo": "AGENC",
    "nombre": "AGENC",
    "launchpad": "Eleos",
-   "edad_h": 1.8,
+   "edad_h": 2.8,
    "transferencias": 908,
    "transferencias_6h": 903,
    "tenedores": 1,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 108,
-   "sin_movimiento_h": 1.7,
+   "lanzamientos_creador_7d": 115,
+   "sin_movimiento_h": 2.7,
    "senales": [
     "serial_creator",
     "inactive"
+   ]
+  },
+  {
+   "token": "0xd47a8a241f7d1b9959222900ac795d4bedb9fb77",
+   "simbolo": "SAKURA",
+   "nombre": "SAKURA",
+   "launchpad": "Eleos",
+   "edad_h": 0.6,
+   "transferencias": 873,
+   "transferencias_6h": 869,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 115,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator"
    ]
   },
   {
@@ -272,13 +272,13 @@
    "simbolo": "E/OPT",
    "nombre": "Effective Optimism",
    "launchpad": "Eleos",
-   "edad_h": 2.8,
+   "edad_h": 3.8,
    "transferencias": 755,
    "transferencias_6h": 751,
    "tenedores": 13,
    "top10_pct": 84.8,
-   "lanzamientos_creador_7d": 1695,
-   "sin_movimiento_h": 2.7,
+   "lanzamientos_creador_7d": 1715,
+   "sin_movimiento_h": 3.7,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -286,17 +286,34 @@
    ]
   },
   {
-   "token": "0x6375c81cc1d38a974e6a37c1e6b785114073525d",
-   "simbolo": "BEANIE",
-   "nombre": "bitBeanieBabies",
+   "token": "0x9b70b3307de1f4705c72ca19d182a0598a1753a7",
+   "simbolo": "Aliens",
+   "nombre": "Aliens are real",
    "launchpad": "Eleos",
-   "edad_h": 0.7,
-   "transferencias": 752,
-   "transferencias_6h": 742,
+   "edad_h": 0.2,
+   "transferencias": 754,
+   "transferencias_6h": 748,
    "tenedores": 17,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1695,
+   "top10_pct": 99.1,
+   "lanzamientos_creador_7d": 1715,
    "sin_movimiento_h": 0.2,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0xb56a5475a6be444eb857004465ad8dcf3334de2b",
+   "simbolo": "NOAH",
+   "nombre": "TryNoah.ai",
+   "launchpad": "Eleos",
+   "edad_h": 0.9,
+   "transferencias": 747,
+   "transferencias_6h": 743,
+   "tenedores": 12,
+   "top10_pct": 88.5,
+   "lanzamientos_creador_7d": 1715,
+   "sin_movimiento_h": 0.7,
    "senales": [
     "serial_creator",
     "concentrated"
@@ -307,13 +324,13 @@
    "simbolo": "PUMPMAS",
    "nombre": "Pumpmas",
    "launchpad": "Eleos",
-   "edad_h": 18.6,
+   "edad_h": 19.6,
    "transferencias": 745,
    "transferencias_6h": 741,
    "tenedores": 10,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1695,
-   "sin_movimiento_h": 19.6,
+   "lanzamientos_creador_7d": 1715,
+   "sin_movimiento_h": 20.9,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -325,13 +342,13 @@
    "simbolo": "2027",
    "nombre": "2027",
    "launchpad": "Eleos",
-   "edad_h": 2.3,
+   "edad_h": 3.3,
    "transferencias": 745,
    "transferencias_6h": 741,
    "tenedores": 10,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1695,
-   "sin_movimiento_h": 2.3,
+   "lanzamientos_creador_7d": 1715,
+   "sin_movimiento_h": 3.2,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -339,34 +356,17 @@
    ]
   },
   {
-   "token": "0x0567a1b1bfd22a6308f302f4773035d8b205c9e0",
-   "simbolo": "Worgl",
-   "nombre": "Worgl",
-   "launchpad": "Eleos",
-   "edad_h": 0.3,
-   "transferencias": 743,
-   "transferencias_6h": 739,
-   "tenedores": 15,
-   "top10_pct": 76.0,
-   "lanzamientos_creador_7d": 1695,
-   "sin_movimiento_h": 0.2,
-   "senales": [
-    "serial_creator",
-    "concentrated"
-   ]
-  },
-  {
    "token": "0x474c28a8231dfc1c4eb3382ac63f4dcf744915b4",
    "simbolo": "E/OPT",
    "nombre": "Effective Optimism",
    "launchpad": "Eleos",
-   "edad_h": 1.8,
+   "edad_h": 2.8,
    "transferencias": 742,
    "transferencias_6h": 738,
    "tenedores": 15,
    "top10_pct": 75.6,
-   "lanzamientos_creador_7d": 1695,
-   "sin_movimiento_h": 1.7,
+   "lanzamientos_creador_7d": 1715,
+   "sin_movimiento_h": 2.7,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -378,13 +378,13 @@
    "simbolo": "Aliens",
    "nombre": "Aliens are real",
    "launchpad": "Eleos",
-   "edad_h": 1.6,
+   "edad_h": 2.6,
    "transferencias": 742,
    "transferencias_6h": 738,
    "tenedores": 9,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1695,
-   "sin_movimiento_h": 1.6,
+   "lanzamientos_creador_7d": 1715,
+   "sin_movimiento_h": 2.5,
    "senales": [
     "serial_creator",
     "inactive"
@@ -395,13 +395,13 @@
    "simbolo": "Worgl",
    "nombre": "Worgl",
    "launchpad": "Eleos",
-   "edad_h": 2.7,
+   "edad_h": 3.7,
    "transferencias": 740,
    "transferencias_6h": 736,
    "tenedores": 10,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1695,
-   "sin_movimiento_h": 2.6,
+   "lanzamientos_creador_7d": 1715,
+   "sin_movimiento_h": 3.6,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -409,19 +409,21 @@
    ]
   },
   {
-   "token": "0xdb29b43a97687996c92d9ec3679957684703bc25",
-   "simbolo": "PUMPMAS",
-   "nombre": "Pumpmas",
+   "token": "0xbdb90b42b10d2db6f838c7aeded716596871a615",
+   "simbolo": "WAVE",
+   "nombre": "Tetsuo Wave",
    "launchpad": "Eleos",
-   "edad_h": 0.1,
-   "transferencias": 739,
-   "transferencias_6h": 735,
-   "tenedores": 9,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1695,
-   "sin_movimiento_h": 0.1,
+   "edad_h": 3.6,
+   "transferencias": 737,
+   "transferencias_6h": 733,
+   "tenedores": 15,
+   "top10_pct": 75.2,
+   "lanzamientos_creador_7d": 1715,
+   "sin_movimiento_h": 3.5,
    "senales": [
-    "serial_creator"
+    "serial_creator",
+    "concentrated",
+    "inactive"
    ]
   }
  ]
