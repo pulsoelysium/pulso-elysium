@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-19 03:01",
+ "actualizado_utc": "2026-12-19 04:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 3582,
+  "lanzamientos_24h": 3584,
   "activos_ahora": 163,
-  "nunca_operados_24h_pct": 15.4,
-  "creadores_en_serie_7d": 883,
+  "nunca_operados_24h_pct": 15.3,
+  "creadores_en_serie_7d": 887,
   "pct_lanzamientos_de_creadores_en_serie_7d": 75.3,
-  "lanzamientos_7d": 28552,
+  "lanzamientos_7d": 28561,
   "ultimo_dia": {
    "dia": "2026-12-17",
    "lanzamientos": 4007,
@@ -147,7 +147,7 @@
    "lanzamientos": 156,
    "nunca_operados_pct": 91.7,
    "activos_24h_pct": 0.6,
-   "vida_mediana_min": 6
+   "vida_mediana_min": 10
   },
   {
    "contrato": "0xb3ff8ab07f055530aebbae8d73e03d12e6e49d94",
@@ -168,35 +168,66 @@
  ],
  "tokens": [
   {
+   "token": "0x32e20ac25d2d3b3c44a692185e56302655d9a278",
+   "simbolo": "SAKURA",
+   "nombre": "SAKURA",
+   "launchpad": "Eleos",
+   "edad_h": 0.7,
+   "transferencias": 876,
+   "transferencias_6h": 874,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 126,
+   "sin_movimiento_h": 0.6,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x344b943d30cbd4cf70852fd4bdbecd8a168701f6",
+   "simbolo": "AGENC",
+   "nombre": "AGENC",
+   "launchpad": "Eleos",
+   "edad_h": 0.9,
+   "transferencias": 754,
+   "transferencias_6h": 752,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 126,
+   "sin_movimiento_h": 0.7,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0xac7a7b69a01f44f3706ce02948a44705e5c381a1",
+   "simbolo": "E/OPT",
+   "nombre": "Effective Optimism",
+   "launchpad": "Eleos",
+   "edad_h": 0.1,
+   "transferencias": 749,
+   "transferencias_6h": 744,
+   "tenedores": 13,
+   "top10_pct": 88.8,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 0.0,
+   "senales": [
+    "serial_creator",
+    "concentrated"
+   ]
+  },
+  {
    "token": "0xc1889c0095d6babe64cf5ca40669018a16fae422",
    "simbolo": "AssCoin",
    "nombre": "AssCoin",
    "launchpad": "Eleos",
-   "edad_h": 14.9,
+   "edad_h": 15.9,
    "transferencias": 743,
    "transferencias_6h": 739,
    "tenedores": 10,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 15.2,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x182f8a6ed729e745edf9f86622d434273cc4e487",
-   "simbolo": "Achi",
-   "nombre": "Achi",
-   "launchpad": "Eleos",
-   "edad_h": 11.5,
-   "transferencias": 746,
-   "transferencias_6h": 738,
-   "tenedores": 11,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 11.9,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 16.4,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -208,13 +239,13 @@
    "simbolo": "QUOTA",
    "nombre": "Quota",
    "launchpad": "Eleos",
-   "edad_h": 12.3,
+   "edad_h": 13.3,
    "transferencias": 739,
    "transferencias_6h": 735,
    "tenedores": 11,
    "top10_pct": 94.5,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 12.6,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 13.8,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -226,13 +257,13 @@
    "simbolo": "Aliens",
    "nombre": "Aliens are real",
    "launchpad": "Eleos",
-   "edad_h": 12.6,
+   "edad_h": 13.6,
    "transferencias": 742,
    "transferencias_6h": 734,
    "tenedores": 18,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 12.9,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 14.1,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -244,13 +275,13 @@
    "simbolo": "E/OPT",
    "nombre": "Effective Optimism",
    "launchpad": "Eleos",
-   "edad_h": 14.3,
+   "edad_h": 15.3,
    "transferencias": 738,
    "transferencias_6h": 734,
    "tenedores": 14,
    "top10_pct": 79.5,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 14.6,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 15.8,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -262,13 +293,13 @@
    "simbolo": "Aliens",
    "nombre": "Aliens are real",
    "launchpad": "Eleos",
-   "edad_h": 14.7,
+   "edad_h": 15.7,
    "transferencias": 737,
    "transferencias_6h": 733,
    "tenedores": 15,
    "top10_pct": 77.7,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 14.9,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 16.1,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -280,50 +311,16 @@
    "simbolo": "Worgl",
    "nombre": "Worgl",
    "launchpad": "Eleos",
-   "edad_h": 14.2,
+   "edad_h": 15.2,
    "transferencias": 737,
    "transferencias_6h": 733,
    "tenedores": 10,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 14.5,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 15.7,
    "senales": [
     "serial_creator",
     "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xff2dc2a8926a50e5b92692f3aa97f48d61e452d3",
-   "simbolo": "E/OPT",
-   "nombre": "Effective Optimism",
-   "launchpad": "Eleos",
-   "edad_h": 0.6,
-   "transferencias": 734,
-   "transferencias_6h": 732,
-   "tenedores": 13,
-   "top10_pct": 84.7,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 0.6,
-   "senales": [
-    "serial_creator",
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0x7debe0af9eca90ec160756c5e6363c2a0b1ef698",
-   "simbolo": "NEURON",
-   "nombre": "Neuron Network",
-   "launchpad": "Eleos",
-   "edad_h": 11.6,
-   "transferencias": 737,
-   "transferencias_6h": 732,
-   "tenedores": 8,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 12.0,
-   "senales": [
-    "serial_creator",
     "inactive"
    ]
   },
@@ -332,51 +329,16 @@
    "simbolo": "AssCoin",
    "nombre": "AssCoin",
    "launchpad": "Eleos",
-   "edad_h": 13.8,
+   "edad_h": 14.8,
    "transferencias": 735,
    "transferencias_6h": 731,
    "tenedores": 9,
    "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 14.1,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 15.3,
    "senales": [
     "serial_creator",
     "inactive"
-   ]
-  },
-  {
-   "token": "0x7b506133056353636cd1648334b8235780ebae2a",
-   "simbolo": "Worgl",
-   "nombre": "Worgl",
-   "launchpad": "Eleos",
-   "edad_h": 12.0,
-   "transferencias": 737,
-   "transferencias_6h": 730,
-   "tenedores": 10,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 12.3,
-   "senales": [
-    "serial_creator",
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x121d4865973cde0232f5475d23bd5c88e5f39a43",
-   "simbolo": "WAVE",
-   "nombre": "Tetsuo Wave",
-   "launchpad": "Eleos",
-   "edad_h": 0.3,
-   "transferencias": 733,
-   "transferencias_6h": 729,
-   "tenedores": 12,
-   "top10_pct": 87.5,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 0.3,
-   "senales": [
-    "serial_creator",
-    "concentrated"
    ]
   },
   {
@@ -384,13 +346,13 @@
    "simbolo": "E/OPT",
    "nombre": "Effective Optimism",
    "launchpad": "Eleos",
-   "edad_h": 14.8,
+   "edad_h": 15.8,
    "transferencias": 732,
    "transferencias_6h": 728,
    "tenedores": 12,
    "top10_pct": 88.8,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 15.1,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 16.3,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -398,21 +360,20 @@
    ]
   },
   {
-   "token": "0xbbab56441d8223767fd01c48f533f6cf97ddea15",
-   "simbolo": "AssCoin",
-   "nombre": "AssCoin",
+   "token": "0xb2325d527398d0c41528e11a475e0b297298d587",
+   "simbolo": "WAVE",
+   "nombre": "Tetsuo Wave",
    "launchpad": "Eleos",
-   "edad_h": 11.4,
-   "transferencias": 728,
-   "transferencias_6h": 723,
-   "tenedores": 10,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 11.7,
+   "edad_h": 0.5,
+   "transferencias": 732,
+   "transferencias_6h": 728,
+   "tenedores": 13,
+   "top10_pct": 82.5,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 0.4,
    "senales": [
     "serial_creator",
-    "concentrated",
-    "inactive"
+    "concentrated"
    ]
   },
   {
@@ -420,15 +381,51 @@
    "simbolo": "BEANIE",
    "nombre": "bitBeanieBabies",
    "launchpad": "Eleos",
-   "edad_h": 13.0,
+   "edad_h": 14.0,
    "transferencias": 726,
    "transferencias_6h": 720,
    "tenedores": 17,
    "top10_pct": 69.5,
-   "lanzamientos_creador_7d": 2211,
-   "sin_movimiento_h": 13.4,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 14.5,
    "senales": [
     "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xf790ce29891a64c3c29d9405f02c1612a7e72e1f",
+   "simbolo": "NEURON",
+   "nombre": "Neuron Network",
+   "launchpad": "Eleos",
+   "edad_h": 14.9,
+   "transferencias": 726,
+   "transferencias_6h": 717,
+   "tenedores": 14,
+   "top10_pct": 87.5,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 12.2,
+   "senales": [
+    "serial_creator",
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xdf6e98c550b2311947bf05b910b7c4c1c7aeea77",
+   "simbolo": "E/OPT",
+   "nombre": "Effective Optimism",
+   "launchpad": "Eleos",
+   "edad_h": 13.7,
+   "transferencias": 719,
+   "transferencias_6h": 715,
+   "tenedores": 11,
+   "top10_pct": 92.8,
+   "lanzamientos_creador_7d": 2239,
+   "sin_movimiento_h": 14.2,
+   "senales": [
+    "serial_creator",
+    "concentrated",
     "inactive"
    ]
   }
