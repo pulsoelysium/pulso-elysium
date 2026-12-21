@@ -442,11 +442,11 @@
    "whype_supply": 69198.43555570322
   },
   "2026-12-21": {
-   "block": 28787652,
+   "block": 28791250,
    "closed": false,
-   "fees_cum_hype": 0.13106060089943444,
+   "fees_cum_hype": 0.17574179731994183,
    "usdc_supply": 6864599.245118,
-   "whype_supply": 67854.32253148468
+   "whype_supply": 67941.6206735322
   }
  },
  "snapshots": [
@@ -50912,10 +50912,66 @@
      "vol_24h": 79773
     }
    ]
+  },
+  {
+   "ts": 1797844557,
+   "block": 28791250,
+   "fee_account": "0x9b36ec4b5cff5f036f29bba2a493dd9204cc3570",
+   "gas_gwei": 0.5,
+   "block_time_s": 0.2378,
+   "bridge_hype": 398772.87905313994,
+   "rollup": {
+    "validators": 1,
+    "whitelist_enabled": true,
+    "confirm_period_blocks": 86400,
+    "paused": false,
+    "batches": 4602,
+    "upgrade_multisig": true,
+    "upgrade_threshold": 4,
+    "upgrade_owners": 11
+   },
+   "hype_usd": 65.9386271875,
+   "kntq_usd": 0.20571052107726304,
+   "tvl_usd": 15810106.909684688,
+   "dex_24h_usd": 11352605.69,
+   "dex_by_protocol": [
+    {
+     "name": "Aero Slipstream",
+     "vol_24h": 4976692
+    },
+    {
+     "name": "Uniswap V4",
+     "vol_24h": 3582822
+    },
+    {
+     "name": "Metric V1",
+     "vol_24h": 2693611
+    },
+    {
+     "name": "Ramses CL V2",
+     "vol_24h": 1593328
+    },
+    {
+     "name": "nest AVR",
+     "vol_24h": 1319253
+    },
+    {
+     "name": "HERMES",
+     "vol_24h": 733496
+    },
+    {
+     "name": "GMGN",
+     "vol_24h": 107642
+    },
+    {
+     "name": "Ramses DLMM",
+     "vol_24h": 79773
+    }
+   ]
   }
  ],
  "withdrawals": {
-  "last_block": 28787652,
+  "last_block": 28791250,
   "by_day": {
    "2026-10-21": {
     "count": 3,
@@ -51162,7 +51218,7 @@
     "hype": 4400.9556421158395
    },
    "2026-12-21": {
-    "count": 75,
+    "count": 85,
     "hype": 2168.667974064874
    }
   }
@@ -51353,7 +51409,7 @@
   }
  },
  "meta": {
-  "updated_ts": 1797843694,
+  "updated_ts": 1797844557,
   "genesis_day": "2026-10-19",
   "public_mainnet_day": "2026-11-09",
   "kntq_unlock": {
