@@ -442,11 +442,11 @@
    "whype_supply": 69198.43555570322
   },
   "2026-12-21": {
-   "block": 28982024,
+   "block": 28988198,
    "closed": false,
-   "fees_cum_hype": 3.645592604507563,
+   "fees_cum_hype": 3.7262678858486757,
    "usdc_supply": 6901551.430537,
-   "whype_supply": 68434.64368628844
+   "whype_supply": 68445.66675739244
   }
  },
  "snapshots": [
@@ -51528,10 +51528,66 @@
      "vol_24h": 94596
     }
    ]
+  },
+  {
+   "ts": 1797880450,
+   "block": 28988198,
+   "fee_account": "0x9b36ec4b5cff5f036f29bba2a493dd9204cc3570",
+   "gas_gwei": 0.5,
+   "block_time_s": 0.1232,
+   "bridge_hype": 399266.53853777476,
+   "rollup": {
+    "validators": 1,
+    "whitelist_enabled": true,
+    "confirm_period_blocks": 86400,
+    "paused": false,
+    "batches": 4617,
+    "upgrade_multisig": true,
+    "upgrade_threshold": 4,
+    "upgrade_owners": 11
+   },
+   "hype_usd": 64.9897196245,
+   "kntq_usd": 0.2012905450000609,
+   "tvl_usd": 15588736.994868005,
+   "dex_24h_usd": 12384153.69,
+   "dex_by_protocol": [
+    {
+     "name": "Aero Slipstream",
+     "vol_24h": 5404049
+    },
+    {
+     "name": "Uniswap V4",
+     "vol_24h": 4010315
+    },
+    {
+     "name": "Metric V1",
+     "vol_24h": 2923567
+    },
+    {
+     "name": "Ramses CL V2",
+     "vol_24h": 1816425
+    },
+    {
+     "name": "nest AVR",
+     "vol_24h": 1381640
+    },
+    {
+     "name": "HERMES",
+     "vol_24h": 1090749
+    },
+    {
+     "name": "Montra",
+     "vol_24h": 1064717
+    },
+    {
+     "name": "Ramses DLMM",
+     "vol_24h": 94596
+    }
+   ]
   }
  ],
  "withdrawals": {
-  "last_block": 28982024,
+  "last_block": 28988198,
   "by_day": {
    "2026-10-21": {
     "count": 3,
@@ -51969,7 +52025,7 @@
   }
  },
  "meta": {
-  "updated_ts": 1797879677,
+  "updated_ts": 1797880450,
   "genesis_day": "2026-10-19",
   "public_mainnet_day": "2026-11-09",
   "kntq_unlock": {
