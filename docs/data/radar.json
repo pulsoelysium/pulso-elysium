@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-22 09:11",
+ "actualizado_utc": "2026-12-22 10:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 3040,
-  "activos_ahora": 12,
-  "nunca_operados_24h_pct": 17.3,
-  "creadores_en_serie_7d": 876,
+  "lanzamientos_24h": 3101,
+  "activos_ahora": 15,
+  "nunca_operados_24h_pct": 17.0,
+  "creadores_en_serie_7d": 881,
   "pct_lanzamientos_de_creadores_en_serie_7d": 70.9,
-  "lanzamientos_7d": 22312,
+  "lanzamientos_7d": 22449,
   "ultimo_dia": {
    "dia": "2026-12-20",
    "lanzamientos": 3577,
@@ -172,13 +172,13 @@
    "simbolo": "CheeseDoge",
    "nombre": "치즈 도지",
    "launchpad": "Eleos",
-   "edad_h": 14.7,
+   "edad_h": 15.5,
    "transferencias": 1658,
    "transferencias_6h": 1592,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 11,
-   "sin_movimiento_h": 13.1,
+   "sin_movimiento_h": 14.0,
    "senales": [
     "serial_creator",
     "inactive"
@@ -189,13 +189,13 @@
    "simbolo": "MITNC",
    "nombre": "MIT + NO CLAUDE",
    "launchpad": "Eleos",
-   "edad_h": 14.7,
+   "edad_h": 15.5,
    "transferencias": 1518,
    "transferencias_6h": 1452,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 4,
-   "sin_movimiento_h": 13.1,
+   "sin_movimiento_h": 13.9,
    "senales": [
     "inactive"
    ]
@@ -205,13 +205,13 @@
    "simbolo": "SOLC",
    "nombre": "Solana Classic",
    "launchpad": "Eleos",
-   "edad_h": 19.1,
+   "edad_h": 19.9,
    "transferencias": 1263,
    "transferencias_6h": 1200,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 9,
-   "sin_movimiento_h": 17.1,
+   "sin_movimiento_h": 17.9,
    "senales": [
     "serial_creator",
     "inactive"
@@ -222,13 +222,13 @@
    "simbolo": "Gemini",
    "nombre": "Google | Official Team",
    "launchpad": "Eleos",
-   "edad_h": 2.3,
+   "edad_h": 3.1,
    "transferencias": 1179,
    "transferencias_6h": 1124,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 3,
-   "sin_movimiento_h": 2.2,
+   "sin_movimiento_h": 3.0,
    "senales": [
     "inactive"
    ]
@@ -238,13 +238,13 @@
    "simbolo": "YEYUAN",
    "nombre": "Justice for YeYuan",
    "launchpad": "Eleos",
-   "edad_h": 5.0,
+   "edad_h": 5.8,
    "transferencias": 1173,
    "transferencias_6h": 1114,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 2.2,
+   "sin_movimiento_h": 3.0,
    "senales": [
     "inactive"
    ]
@@ -254,13 +254,13 @@
    "simbolo": "LAMPORT",
    "nombre": "Lamport Robotics",
    "launchpad": "Eleos",
-   "edad_h": 23.1,
+   "edad_h": 23.9,
    "transferencias": 1176,
    "transferencias_6h": 1113,
    "tenedores": 21,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 14,
-   "sin_movimiento_h": 20.1,
+   "sin_movimiento_h": 21.0,
    "senales": [
     "serial_creator",
     "inactive"
@@ -271,13 +271,13 @@
    "simbolo": "Cheese",
    "nombre": "치즈호랑이",
    "launchpad": "Eleos",
-   "edad_h": 4.0,
+   "edad_h": 4.9,
    "transferencias": 1075,
    "transferencias_6h": 1013,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 2.2,
+   "sin_movimiento_h": 3.0,
    "senales": [
     "inactive"
    ]
@@ -287,13 +287,13 @@
    "simbolo": "PUMPFOLIO",
    "nombre": "Pumpfolio",
    "launchpad": "Eleos",
-   "edad_h": 5.2,
+   "edad_h": 6.0,
    "transferencias": 1288,
    "transferencias_6h": 998,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.2,
+   "sin_movimiento_h": 3.0,
    "senales": [
     "inactive"
    ]
@@ -303,13 +303,13 @@
    "simbolo": "AOI",
    "nombre": "Acceleration Of Intelligence",
    "launchpad": "Eleos",
-   "edad_h": 15.0,
+   "edad_h": 15.8,
    "transferencias": 1054,
    "transferencias_6h": 985,
    "tenedores": 19,
    "top10_pct": 79.8,
    "lanzamientos_creador_7d": 11,
-   "sin_movimiento_h": 13.5,
+   "sin_movimiento_h": 14.3,
    "senales": [
     "serial_creator",
     "concentrated",
@@ -321,45 +321,73 @@
    "simbolo": "ANGELA",
    "nombre": "Ask For Angela",
    "launchpad": "Eleos",
-   "edad_h": 2.3,
+   "edad_h": 3.1,
    "transferencias": 1027,
    "transferencias_6h": 970,
    "tenedores": 19,
    "top10_pct": 56.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.2,
+   "sin_movimiento_h": 3.0,
    "senales": [
     "inactive"
    ]
+  },
+  {
+   "token": "0x39e0d020b69f870ad5e158ce3ffe7582f5eb24bf",
+   "simbolo": "TAILA",
+   "nombre": "TAILA",
+   "launchpad": "Eleos",
+   "edad_h": 0.8,
+   "transferencias": 1019,
+   "transferencias_6h": 958,
+   "tenedores": 19,
+   "top10_pct": 58.3,
+   "lanzamientos_creador_7d": 2,
+   "sin_movimiento_h": 0.6,
+   "senales": []
   },
   {
    "token": "0x43d843f008befd0e8ef3458b48f3dca5515d05d1",
    "simbolo": "iiinu",
    "nombre": "iiinu",
    "launchpad": "Eleos",
-   "edad_h": 3.7,
+   "edad_h": 4.5,
    "transferencias": 997,
    "transferencias_6h": 938,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.2,
+   "sin_movimiento_h": 3.0,
    "senales": [
     "inactive"
    ]
+  },
+  {
+   "token": "0xde4713de8183f0785c0011725a805f54779e76fc",
+   "simbolo": "Kwat",
+   "nombre": "Kwat",
+   "launchpad": "Eleos",
+   "edad_h": 0.9,
+   "transferencias": 996,
+   "transferencias_6h": 937,
+   "tenedores": 17,
+   "top10_pct": 58.8,
+   "lanzamientos_creador_7d": 2,
+   "sin_movimiento_h": 0.6,
+   "senales": []
   },
   {
    "token": "0xdbc7726cf7169d0bfaa20b25ec2230d5c097eb47",
    "simbolo": "Cheesemas",
    "nombre": "Cheesemas",
    "launchpad": "Eleos",
-   "edad_h": 2.6,
+   "edad_h": 3.4,
    "transferencias": 987,
    "transferencias_6h": 932,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.2,
+   "sin_movimiento_h": 3.0,
    "senales": [
     "inactive"
    ]
@@ -369,45 +397,13 @@
    "simbolo": "Light",
    "nombre": "The Chosen Cat",
    "launchpad": "Eleos",
-   "edad_h": 1.9,
+   "edad_h": 2.7,
    "transferencias": 958,
    "transferencias_6h": 903,
    "tenedores": 18,
    "top10_pct": 56.9,
    "lanzamientos_creador_7d": 3,
-   "sin_movimiento_h": 1.8,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xf0fbbb807b4aa6a0514336afae2f724e6992d5f1",
-   "simbolo": "Light",
-   "nombre": "The Chosen Cat",
-   "launchpad": "Eleos",
-   "edad_h": 1.5,
-   "transferencias": 952,
-   "transferencias_6h": 896,
-   "tenedores": 17,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 4,
-   "sin_movimiento_h": 1.1,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x287c8df0961d928ec05e34bb3f80c630b663d989",
-   "simbolo": "Anthropic",
-   "nombre": "Anthropic | Official Team",
-   "launchpad": "Eleos",
-   "edad_h": 3.7,
-   "transferencias": 949,
-   "transferencias_6h": 894,
-   "tenedores": 17,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.2,
+   "sin_movimiento_h": 2.6,
    "senales": [
     "inactive"
    ]
