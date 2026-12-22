@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-22 21:01",
+ "actualizado_utc": "2026-12-22 22:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 3399,
-  "activos_ahora": 365,
-  "nunca_operados_24h_pct": 14.6,
-  "creadores_en_serie_7d": 913,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 70.8,
-  "lanzamientos_7d": 23888,
+  "lanzamientos_24h": 3397,
+  "activos_ahora": 366,
+  "nunca_operados_24h_pct": 14.7,
+  "creadores_en_serie_7d": 917,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 70.9,
+  "lanzamientos_7d": 24042,
   "ultimo_dia": {
    "dia": "2026-12-20",
    "lanzamientos": 3577,
@@ -172,13 +172,13 @@
    "simbolo": "Harvo",
    "nombre": "Harvo",
    "launchpad": "Eleos",
-   "edad_h": 5.5,
+   "edad_h": 6.5,
    "transferencias": 1313,
    "transferencias_6h": 1242,
    "tenedores": 21,
    "top10_pct": 56.9,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.0,
+   "sin_movimiento_h": 6.2,
    "senales": [
     "inactive"
    ]
@@ -188,13 +188,13 @@
    "simbolo": "YEYUAN",
    "nombre": "Justice for YeYuan",
    "launchpad": "Eleos",
-   "edad_h": 16.8,
+   "edad_h": 17.8,
    "transferencias": 1173,
    "transferencias_6h": 1110,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 12.8,
+   "sin_movimiento_h": 14.2,
    "senales": [
     "inactive"
    ]
@@ -204,13 +204,13 @@
    "simbolo": "StopAI",
    "nombre": "StopAI",
    "launchpad": "Eleos",
-   "edad_h": 5.8,
+   "edad_h": 6.8,
    "transferencias": 1175,
    "transferencias_6h": 1102,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.4,
+   "sin_movimiento_h": 6.6,
    "senales": [
     "inactive"
    ]
@@ -220,11 +220,11 @@
    "simbolo": "TIDE",
    "nombre": "Riptide",
    "launchpad": "Montra",
-   "edad_h": 4.3,
-   "transferencias": 5776,
-   "transferencias_6h": 1041,
-   "tenedores": 442,
-   "top10_pct": 59.1,
+   "edad_h": 5.3,
+   "transferencias": 6024,
+   "transferencias_6h": 1049,
+   "tenedores": 438,
+   "top10_pct": 59.8,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.0,
    "senales": []
@@ -234,13 +234,13 @@
    "simbolo": "Cheese",
    "nombre": "치즈호랑이",
    "launchpad": "Eleos",
-   "edad_h": 15.9,
+   "edad_h": 16.9,
    "transferencias": 1075,
    "transferencias_6h": 1009,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 12.8,
+   "sin_movimiento_h": 14.2,
    "senales": [
     "inactive"
    ]
@@ -250,13 +250,13 @@
    "simbolo": "PUMPFOLIO",
    "nombre": "Pumpfolio",
    "launchpad": "Eleos",
-   "edad_h": 17.0,
+   "edad_h": 18.0,
    "transferencias": 1288,
    "transferencias_6h": 995,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 12.8,
+   "sin_movimiento_h": 14.2,
    "senales": [
     "inactive"
    ]
@@ -266,13 +266,13 @@
    "simbolo": "iiinu",
    "nombre": "iiinu",
    "launchpad": "Eleos",
-   "edad_h": 15.5,
+   "edad_h": 16.5,
    "transferencias": 997,
    "transferencias_6h": 934,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 12.8,
+   "sin_movimiento_h": 14.2,
    "senales": [
     "inactive"
    ]
@@ -282,13 +282,13 @@
    "simbolo": "Anthropic",
    "nombre": "Anthropic | Official Team",
    "launchpad": "Eleos",
-   "edad_h": 15.6,
+   "edad_h": 16.6,
    "transferencias": 949,
    "transferencias_6h": 893,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 12.8,
+   "sin_movimiento_h": 14.2,
    "senales": [
     "inactive"
    ]
@@ -298,13 +298,13 @@
    "simbolo": "ALARO",
    "nombre": "Alaro",
    "launchpad": "Eleos",
-   "edad_h": 6.9,
+   "edad_h": 7.9,
    "transferencias": 901,
    "transferencias_6h": 886,
    "tenedores": 1,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 4,
-   "sin_movimiento_h": 6.5,
+   "sin_movimiento_h": 7.7,
    "senales": [
     "inactive"
    ]
@@ -314,13 +314,13 @@
    "simbolo": "SKILLMAX",
    "nombre": "Skillmaxxing",
    "launchpad": "Eleos",
-   "edad_h": 5.5,
+   "edad_h": 6.5,
    "transferencias": 946,
    "transferencias_6h": 863,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.1,
+   "sin_movimiento_h": 6.3,
    "senales": [
     "inactive"
    ]
@@ -330,43 +330,29 @@
    "simbolo": "YOYO",
    "nombre": "Self-Evolving Agent",
    "launchpad": "Eleos",
-   "edad_h": 1.3,
+   "edad_h": 2.3,
    "transferencias": 912,
    "transferencias_6h": 853,
    "tenedores": 19,
    "top10_pct": 57.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.0,
+   "sin_movimiento_h": 2.1,
    "senales": [
     "inactive"
    ]
-  },
-  {
-   "token": "0x53c8dbdb55db4ffdbce5d7650fe1d0b8ea16cb40",
-   "simbolo": "Zetch",
-   "nombre": "zetch.fun",
-   "launchpad": "Eleos",
-   "edad_h": 0.2,
-   "transferencias": 912,
-   "transferencias_6h": 849,
-   "tenedores": 18,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": []
   },
   {
    "token": "0x6ba2b839d2e244e036392b57ae9a10e714af3468",
    "simbolo": "COSMOS",
    "nombre": "Cosmos Universe",
    "launchpad": "Eleos",
-   "edad_h": 16.8,
+   "edad_h": 17.8,
    "transferencias": 910,
    "transferencias_6h": 847,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 12.8,
+   "sin_movimiento_h": 14.2,
    "senales": [
     "inactive"
    ]
@@ -376,13 +362,13 @@
    "simbolo": "SILK",
    "nombre": "Silk",
    "launchpad": "Eleos",
-   "edad_h": 15.7,
+   "edad_h": 16.7,
    "transferencias": 905,
    "transferencias_6h": 842,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 12.8,
+   "sin_movimiento_h": 14.2,
    "senales": [
     "inactive"
    ]
@@ -392,13 +378,29 @@
    "simbolo": "FIGHT",
    "nombre": "Fight.ID",
    "launchpad": "Eleos",
-   "edad_h": 8.7,
+   "edad_h": 9.7,
    "transferencias": 893,
    "transferencias_6h": 835,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 8.0,
+   "sin_movimiento_h": 9.3,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x55429912fc9c0451ea899cbe8e3a74bc4b6087ef",
+   "simbolo": "DREAM",
+   "nombre": "The American Dream",
+   "launchpad": "Eleos",
+   "edad_h": 16.3,
+   "transferencias": 888,
+   "transferencias_6h": 825,
+   "tenedores": 17,
+   "top10_pct": 58.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 14.2,
    "senales": [
     "inactive"
    ]
