@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-23 17:58",
+ "actualizado_utc": "2026-12-23 18:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 3765,
+  "lanzamientos_24h": 3766,
   "activos_ahora": 910,
   "nunca_operados_24h_pct": 14.7,
   "creadores_en_serie_7d": 949,
   "pct_lanzamientos_de_creadores_en_serie_7d": 70.0,
-  "lanzamientos_7d": 24754,
+  "lanzamientos_7d": 24751,
   "ultimo_dia": {
    "dia": "2026-12-21",
    "lanzamientos": 2687,
@@ -160,22 +160,6 @@
  ],
  "tokens": [
   {
-   "token": "0xd6216fbcd79c6cbafe65eefd79dc28ee7c78f702",
-   "simbolo": "EAGLY",
-   "nombre": "Eagly",
-   "launchpad": "Eleos",
-   "edad_h": 1.9,
-   "transferencias": 1654,
-   "transferencias_6h": 1559,
-   "tenedores": 18,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.5,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
    "token": "0x6c746161d028ebcb8f2a0d517bae24317c81b217",
    "simbolo": "EAGLY",
    "nombre": "Eagly",
@@ -186,7 +170,7 @@
    "tenedores": 19,
    "top10_pct": 56.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.3,
+   "sin_movimiento_h": 3.4,
    "senales": [
     "inactive"
    ]
@@ -196,13 +180,13 @@
    "simbolo": "NVIDIA",
    "nombre": "NVIDIA MEME Token",
    "launchpad": "Eleos",
-   "edad_h": 3.2,
+   "edad_h": 3.3,
    "transferencias": 1554,
    "transferencias_6h": 1485,
    "tenedores": 20,
    "top10_pct": 55.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.0,
+   "sin_movimiento_h": 3.1,
    "senales": [
     "inactive"
    ]
@@ -212,30 +196,16 @@
    "simbolo": "Shoggoth",
    "nombre": "Shoggoth",
    "launchpad": "Eleos",
-   "edad_h": 3.5,
+   "edad_h": 3.6,
    "transferencias": 1304,
    "transferencias_6h": 1244,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.1,
+   "sin_movimiento_h": 3.2,
    "senales": [
     "inactive"
    ]
-  },
-  {
-   "token": "0xdbf218dee615993948d879817161fbe83b44fd75",
-   "simbolo": "DINO",
-   "nombre": "Chrome Rex",
-   "launchpad": "Eleos",
-   "edad_h": 1.1,
-   "transferencias": 1287,
-   "transferencias_6h": 1211,
-   "tenedores": 19,
-   "top10_pct": 55.6,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.9,
-   "senales": []
   },
   {
    "token": "0x5766717334e23637aaa04c9dab922b05e4538bf1",
@@ -248,7 +218,7 @@
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.1,
+   "sin_movimiento_h": 3.2,
    "senales": [
     "inactive"
    ]
@@ -264,7 +234,7 @@
    "tenedores": 19,
    "top10_pct": 56.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
+   "sin_movimiento_h": 0.3,
    "senales": []
   },
   {
@@ -272,7 +242,7 @@
    "simbolo": "ZAPALLARO",
    "nombre": "pumpfun zapallaro",
    "launchpad": "Eleos",
-   "edad_h": 2.5,
+   "edad_h": 2.6,
    "transferencias": 1165,
    "transferencias_6h": 1095,
    "tenedores": 18,
@@ -284,44 +254,11 @@
    ]
   },
   {
-   "token": "0x2211bfd70dcac40bdeb11d9d93734161114d325c",
-   "simbolo": "INK",
-   "nombre": "Ink",
-   "launchpad": "Eleos",
-   "edad_h": 1.7,
-   "transferencias": 1218,
-   "transferencias_6h": 1089,
-   "tenedores": 22,
-   "top10_pct": 72.5,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.5,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x33aa4fa8156d9a413cdedbc4687b7985b4e1c4d5",
-   "simbolo": "SHIBMAS",
-   "nombre": "Shibmas",
-   "launchpad": "Eleos",
-   "edad_h": 1.4,
-   "transferencias": 1172,
-   "transferencias_6h": 1087,
-   "tenedores": 19,
-   "top10_pct": 63.5,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.2,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
    "token": "0x4a0a978333eabb08bfa882d50cc89f203e03b220",
    "simbolo": "2027",
    "nombre": "year of the Doge",
    "launchpad": "Eleos",
-   "edad_h": 2.9,
+   "edad_h": 3.0,
    "transferencias": 1079,
    "transferencias_6h": 1015,
    "tenedores": 18,
@@ -337,7 +274,7 @@
    "simbolo": "Pillino",
    "nombre": "Pillino Memerino",
    "launchpad": "Eleos",
-   "edad_h": 2.7,
+   "edad_h": 2.8,
    "transferencias": 1092,
    "transferencias_6h": 1011,
    "tenedores": 20,
@@ -353,31 +290,14 @@
    "simbolo": "Blizzard",
    "nombre": "The Last Polar Inu",
    "launchpad": "Eleos",
-   "edad_h": 14.8,
+   "edad_h": 14.9,
    "transferencias": 1054,
    "transferencias_6h": 987,
    "tenedores": 20,
    "top10_pct": 57.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 13.9,
+   "sin_movimiento_h": 14.0,
    "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x486b66cf1063ab1d51d1170273630efb711ebbfc",
-   "simbolo": "Orbitron",
-   "nombre": "Grok Bot Plushie",
-   "launchpad": "Eleos",
-   "edad_h": 2.1,
-   "transferencias": 964,
-   "transferencias_6h": 877,
-   "tenedores": 20,
-   "top10_pct": 71.1,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.0,
-   "senales": [
-    "concentrated",
     "inactive"
    ]
   },
@@ -388,13 +308,91 @@
    "launchpad": "Eleos",
    "edad_h": 2.3,
    "transferencias": 978,
-   "transferencias_6h": 877,
+   "transferencias_6h": 873,
    "tenedores": 20,
    "top10_pct": 95.9,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 2.0,
    "senales": [
     "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x5dfce7ef1b539e4df60754d2fee21e08d177c978",
+   "simbolo": "monke",
+   "nombre": "monke",
+   "launchpad": "Eleos",
+   "edad_h": 15.0,
+   "transferencias": 946,
+   "transferencias_6h": 872,
+   "tenedores": 18,
+   "top10_pct": 58.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 14.0,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x9c1c55aebc64c9ef32447f58e428b7f0e8979641",
+   "simbolo": "SANS",
+   "nombre": "Community Sans",
+   "launchpad": "Eleos",
+   "edad_h": 14.4,
+   "transferencias": 935,
+   "transferencias_6h": 855,
+   "tenedores": 19,
+   "top10_pct": 58.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 13.5,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x6602b7235d9f1f714dfae676474bad56c8e22598",
+   "simbolo": "Anthropic",
+   "nombre": "Anthropic | Official Team",
+   "launchpad": "Eleos",
+   "edad_h": 4.2,
+   "transferencias": 920,
+   "transferencias_6h": 848,
+   "tenedores": 20,
+   "top10_pct": 64.4,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 3.7,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xdbf218dee615993948d879817161fbe83b44fd75",
+   "simbolo": "DINO",
+   "nombre": "Chrome Rex",
+   "launchpad": "Eleos",
+   "edad_h": 1.1,
+   "transferencias": 1287,
+   "transferencias_6h": 781,
+   "tenedores": 19,
+   "top10_pct": 55.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.9,
+   "senales": []
+  },
+  {
+   "token": "0xa70e3ec2b874412c6278af83b44846d3d272679e",
+   "simbolo": "Wifmas",
+   "nombre": "DogWifSantaHat",
+   "launchpad": "Eleos",
+   "edad_h": 3.9,
+   "transferencias": 832,
+   "transferencias_6h": 767,
+   "tenedores": 19,
+   "top10_pct": 58.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 3.8,
+   "senales": [
     "inactive"
    ]
   }
