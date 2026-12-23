@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-23 10:01",
+ "actualizado_utc": "2026-12-23 10:28",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 3501,
+  "lanzamientos_24h": 3526,
   "activos_ahora": 660,
-  "nunca_operados_24h_pct": 16.2,
+  "nunca_operados_24h_pct": 16.5,
   "creadores_en_serie_7d": 948,
   "pct_lanzamientos_de_creadores_en_serie_7d": 70.3,
-  "lanzamientos_7d": 24944,
+  "lanzamientos_7d": 24901,
   "ultimo_dia": {
    "dia": "2026-12-21",
    "lanzamientos": 2687,
@@ -164,27 +164,57 @@
    "simbolo": "Nakima",
    "nombre": "The Anti-AI Ape",
    "launchpad": "Eleos",
-   "edad_h": 0.4,
-   "transferencias": 3054,
-   "transferencias_6h": 2848,
+   "edad_h": 0.9,
+   "transferencias": 3059,
+   "transferencias_6h": 2850,
    "tenedores": 2,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
+   "sin_movimiento_h": 0.0,
    "senales": []
+  },
+  {
+   "token": "0x2d20fddde64db0780f426d16ef45b1488aba5405",
+   "simbolo": "PEPINA",
+   "nombre": "Pepina",
+   "launchpad": "Eleos",
+   "edad_h": 0.4,
+   "transferencias": 2268,
+   "transferencias_6h": 2066,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 3,
+   "sin_movimiento_h": 0.2,
+   "senales": []
+  },
+  {
+   "token": "0x5f96acec26aec1b978791832a9c1f46b47115bfe",
+   "simbolo": "Qavvi",
+   "nombre": "Qavvi",
+   "launchpad": "Eleos",
+   "edad_h": 0.2,
+   "transferencias": 1621,
+   "transferencias_6h": 1616,
+   "tenedores": 72,
+   "top10_pct": 97.9,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": [
+    "concentrated"
+   ]
   },
   {
    "token": "0xb53210daea97dbc95033d5520f39997939a42196",
    "simbolo": "PURRYANI",
    "nombre": "PURRYANI",
    "launchpad": "Eleos",
-   "edad_h": 4.0,
+   "edad_h": 4.4,
    "transferencias": 1393,
    "transferencias_6h": 1330,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.2,
+   "sin_movimiento_h": 3.6,
    "senales": [
     "inactive"
    ]
@@ -194,13 +224,13 @@
    "simbolo": "TRENCH",
    "nombre": "Trench The Anime",
    "launchpad": "Eleos",
-   "edad_h": 2.7,
+   "edad_h": 3.1,
    "transferencias": 1315,
    "transferencias_6h": 1246,
    "tenedores": 19,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.1,
+   "sin_movimiento_h": 2.5,
    "senales": [
     "inactive"
    ]
@@ -210,13 +240,13 @@
    "simbolo": "ACCELERATE",
    "nombre": "ACCELERATE",
    "launchpad": "Eleos",
-   "edad_h": 3.6,
+   "edad_h": 4.1,
    "transferencias": 1217,
    "transferencias_6h": 1149,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.2,
+   "sin_movimiento_h": 3.6,
    "senales": [
     "inactive"
    ]
@@ -226,27 +256,29 @@
    "simbolo": "GRINCH",
    "nombre": "The Last Polar Bear",
    "launchpad": "Eleos",
-   "edad_h": 1.0,
+   "edad_h": 1.5,
    "transferencias": 1176,
    "transferencias_6h": 1105,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
-   "senales": []
+   "sin_movimiento_h": 1.2,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0xa8f2cde361278a44974bc913f5a6ee9e554afde4",
    "simbolo": "SOLG",
    "nombre": "SOLG",
    "launchpad": "Eleos",
-   "edad_h": 2.0,
+   "edad_h": 2.4,
    "transferencias": 1081,
    "transferencias_6h": 1079,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 105,
-   "sin_movimiento_h": 1.8,
+   "lanzamientos_creador_7d": 110,
+   "sin_movimiento_h": 2.3,
    "senales": [
     "serial_creator",
     "inactive"
@@ -257,13 +289,13 @@
    "simbolo": "XMUSK",
    "nombre": "XMUSK",
    "launchpad": "Eleos",
-   "edad_h": 1.4,
+   "edad_h": 1.9,
    "transferencias": 1072,
    "transferencias_6h": 1070,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 105,
-   "sin_movimiento_h": 1.3,
+   "lanzamientos_creador_7d": 110,
+   "sin_movimiento_h": 1.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -274,13 +306,30 @@
    "simbolo": "PUMPILLION",
    "nombre": "PUMPILLIONS",
    "launchpad": "Eleos",
-   "edad_h": 1.0,
+   "edad_h": 1.5,
    "transferencias": 1193,
    "transferencias_6h": 1041,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 105,
-   "sin_movimiento_h": 0.9,
+   "lanzamientos_creador_7d": 110,
+   "sin_movimiento_h": 1.4,
+   "senales": [
+    "serial_creator",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x8710de104124549afdbe6c54ed26b55ebd514d72",
+   "simbolo": "LEAN",
+   "nombre": "LEAN",
+   "launchpad": "Eleos",
+   "edad_h": 0.6,
+   "transferencias": 1037,
+   "transferencias_6h": 1035,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 110,
+   "sin_movimiento_h": 0.4,
    "senales": [
     "serial_creator"
    ]
@@ -290,13 +339,13 @@
    "simbolo": "Blizzard",
    "nombre": "The Last Polar Inu",
    "launchpad": "Eleos",
-   "edad_h": 6.9,
+   "edad_h": 7.3,
    "transferencias": 1054,
    "transferencias_6h": 987,
    "tenedores": 20,
    "top10_pct": 57.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.3,
+   "sin_movimiento_h": 6.7,
    "senales": [
     "inactive"
    ]
@@ -306,13 +355,13 @@
    "simbolo": "SOLG",
    "nombre": "Solana Genesis",
    "launchpad": "Eleos",
-   "edad_h": 5.9,
+   "edad_h": 6.4,
    "transferencias": 1008,
    "transferencias_6h": 937,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.1,
+   "sin_movimiento_h": 4.5,
    "senales": [
     "inactive"
    ]
@@ -322,13 +371,13 @@
    "simbolo": "gooncoin",
    "nombre": "gooncoin",
    "launchpad": "Eleos",
-   "edad_h": 4.3,
+   "edad_h": 4.7,
    "transferencias": 1014,
    "transferencias_6h": 932,
    "tenedores": 20,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.1,
+   "sin_movimiento_h": 4.5,
    "senales": [
     "inactive"
    ]
@@ -338,60 +387,13 @@
    "simbolo": "Zetched",
    "nombre": "Zetched",
    "launchpad": "Eleos",
-   "edad_h": 1.3,
+   "edad_h": 1.8,
    "transferencias": 987,
    "transferencias_6h": 925,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
-   "senales": []
-  },
-  {
-   "token": "0x630cbf023234c12bb43e3d96501681b590bd0446",
-   "simbolo": "AGENC",
-   "nombre": "AGENC",
-   "launchpad": "Eleos",
-   "edad_h": 1.8,
-   "transferencias": 895,
-   "transferencias_6h": 893,
-   "tenedores": 0,
-   "top10_pct": 0,
-   "lanzamientos_creador_7d": 105,
-   "sin_movimiento_h": 1.7,
-   "senales": [
-    "serial_creator",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x56280bc2348cf5799f274f37b1cf4065d415dfd1",
-   "simbolo": "ALARO",
-   "nombre": "Alaro",
-   "launchpad": "Eleos",
-   "edad_h": 19.9,
-   "transferencias": 901,
-   "transferencias_6h": 886,
-   "tenedores": 1,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 4,
-   "sin_movimiento_h": 19.7,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x13402204670054034259ec3cb8f0fcf551e043fb",
-   "simbolo": "DPAD",
-   "nombre": "DiscordPad",
-   "launchpad": "Eleos",
-   "edad_h": 3.4,
-   "transferencias": 944,
-   "transferencias_6h": 886,
-   "tenedores": 17,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.2,
+   "sin_movimiento_h": 1.3,
    "senales": [
     "inactive"
    ]
