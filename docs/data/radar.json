@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-24 18:58",
+ "actualizado_utc": "2026-12-24 19:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 3994,
+  "lanzamientos_24h": 3987,
   "activos_ahora": 363,
-  "nunca_operados_24h_pct": 14.0,
+  "nunca_operados_24h_pct": 14.1,
   "creadores_en_serie_7d": 953,
   "pct_lanzamientos_de_creadores_en_serie_7d": 69.6,
-  "lanzamientos_7d": 24533,
+  "lanzamientos_7d": 24527,
   "ultimo_dia": {
    "dia": "2026-12-22",
    "lanzamientos": 3458,
@@ -155,7 +155,7 @@
    "lanzamientos": 261,
    "nunca_operados_pct": 46.7,
    "activos_24h_pct": 2.3,
-   "vida_mediana_min": 6
+   "vida_mediana_min": 5
   }
  ],
  "tokens": [
@@ -164,13 +164,13 @@
    "simbolo": "GLITCH",
    "nombre": "GLITCH",
    "launchpad": "Eleos",
-   "edad_h": 13.8,
+   "edad_h": 13.9,
    "transferencias": 10740,
    "transferencias_6h": 5930,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 16,
-   "sin_movimiento_h": 12.6,
+   "sin_movimiento_h": 12.7,
    "senales": [
     "serial_creator",
     "inactive"
@@ -187,7 +187,7 @@
    "tenedores": 3,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 10.4,
+   "sin_movimiento_h": 10.5,
    "senales": [
     "inactive"
    ]
@@ -203,7 +203,7 @@
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 15.6,
+   "sin_movimiento_h": 15.8,
    "senales": [
     "inactive"
    ]
@@ -213,13 +213,13 @@
    "simbolo": "LEAR",
    "nombre": "Lear",
    "launchpad": "Eleos",
-   "edad_h": 15.6,
+   "edad_h": 15.7,
    "transferencias": 1311,
    "transferencias_6h": 1241,
    "tenedores": 19,
    "top10_pct": 58.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 15.4,
+   "sin_movimiento_h": 15.5,
    "senales": [
     "inactive"
    ]
@@ -235,7 +235,7 @@
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 14.9,
+   "sin_movimiento_h": 15.1,
    "senales": [
     "inactive"
    ]
@@ -245,13 +245,13 @@
    "simbolo": "BRUH",
    "nombre": "Bruh",
    "launchpad": "Eleos",
-   "edad_h": 15.1,
+   "edad_h": 15.2,
    "transferencias": 1219,
    "transferencias_6h": 1147,
    "tenedores": 19,
    "top10_pct": 58.2,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 13.9,
+   "sin_movimiento_h": 14.0,
    "senales": [
     "inactive"
    ]
@@ -267,7 +267,7 @@
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 13.9,
+   "sin_movimiento_h": 14.0,
    "senales": [
     "inactive"
    ]
@@ -283,7 +283,7 @@
    "tenedores": 19,
    "top10_pct": 56.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 15.3,
+   "sin_movimiento_h": 15.4,
    "senales": [
     "inactive"
    ]
@@ -299,7 +299,7 @@
    "tenedores": 19,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.5,
+   "sin_movimiento_h": 0.6,
    "senales": []
   },
   {
@@ -308,12 +308,12 @@
    "nombre": "Cater Coin",
    "launchpad": "Eleos",
    "edad_h": 0.2,
-   "transferencias": 1036,
-   "transferencias_6h": 962,
-   "tenedores": 25,
+   "transferencias": 1038,
+   "transferencias_6h": 963,
+   "tenedores": 24,
    "top10_pct": 99.9,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
+   "sin_movimiento_h": 0.1,
    "senales": [
     "concentrated"
    ]
@@ -323,13 +323,13 @@
    "simbolo": "LETHE",
    "nombre": "Lethe",
    "launchpad": "Eleos",
-   "edad_h": 0.7,
+   "edad_h": 0.8,
    "transferencias": 999,
    "transferencias_6h": 915,
    "tenedores": 21,
    "top10_pct": 57.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
+   "sin_movimiento_h": 0.4,
    "senales": []
   },
   {
@@ -337,13 +337,13 @@
    "simbolo": "Ember",
    "nombre": "The Mother's Monster",
    "launchpad": "Eleos",
-   "edad_h": 14.0,
+   "edad_h": 14.1,
    "transferencias": 899,
    "transferencias_6h": 828,
    "tenedores": 19,
    "top10_pct": 55.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 13.9,
+   "sin_movimiento_h": 14.0,
    "senales": [
     "inactive"
    ]
@@ -359,7 +359,7 @@
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 15.3,
+   "sin_movimiento_h": 15.4,
    "senales": [
     "inactive"
    ]
@@ -375,7 +375,7 @@
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 13.8,
+   "sin_movimiento_h": 13.9,
    "senales": [
     "inactive"
    ]
@@ -385,13 +385,13 @@
    "simbolo": "SANTA",
    "nombre": "The Bagholder",
    "launchpad": "Eleos",
-   "edad_h": 13.3,
+   "edad_h": 13.4,
    "transferencias": 823,
    "transferencias_6h": 746,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 13.3,
+   "sin_movimiento_h": 13.4,
    "senales": [
     "inactive"
    ]
