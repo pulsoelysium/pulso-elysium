@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-24 17:01",
+ "actualizado_utc": "2026-12-24 18:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 4003,
+  "lanzamientos_24h": 4014,
   "activos_ahora": 363,
-  "nunca_operados_24h_pct": 14.3,
-  "creadores_en_serie_7d": 948,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 69.6,
-  "lanzamientos_7d": 24678,
+  "nunca_operados_24h_pct": 14.1,
+  "creadores_en_serie_7d": 951,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 69.7,
+  "lanzamientos_7d": 24629,
   "ultimo_dia": {
    "dia": "2026-12-22",
    "lanzamientos": 3458,
@@ -160,33 +160,17 @@
  ],
  "tokens": [
   {
-   "token": "0xbe712137bf9aef20367ed94bed53a64af7186ec7",
-   "simbolo": "epacc",
-   "nombre": "Elysium Pepe Acceleration",
-   "launchpad": "Eleos",
-   "edad_h": 5.5,
-   "transferencias": 6412,
-   "transferencias_6h": 6406,
-   "tenedores": 2,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.8,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
    "token": "0xc09662298412c620e509080317032d579379946e",
    "simbolo": "GLITCH",
    "nombre": "GLITCH",
    "launchpad": "Eleos",
-   "edad_h": 11.9,
+   "edad_h": 12.9,
    "transferencias": 10740,
    "transferencias_6h": 5930,
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 16,
-   "sin_movimiento_h": 10.5,
+   "sin_movimiento_h": 11.6,
    "senales": [
     "serial_creator",
     "inactive"
@@ -197,29 +181,13 @@
    "simbolo": "REGARD",
    "nombre": "Regard",
    "launchpad": "Eleos",
-   "edad_h": 12.8,
+   "edad_h": 13.8,
    "transferencias": 5622,
    "transferencias_6h": 5612,
    "tenedores": 3,
    "top10_pct": 100.0,
    "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 8.4,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x31fe3abf73f9c37547e30cbc1c19abfac50fd2c6",
-   "simbolo": "OBELISK",
-   "nombre": "Obelisk",
-   "launchpad": "Eleos",
-   "edad_h": 4.3,
-   "transferencias": 13182,
-   "transferencias_6h": 2172,
-   "tenedores": 501,
-   "top10_pct": 12.4,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.9,
+   "sin_movimiento_h": 9.4,
    "senales": [
     "inactive"
    ]
@@ -229,59 +197,89 @@
    "simbolo": "LEAR",
    "nombre": "Lear",
    "launchpad": "Eleos",
-   "edad_h": 14.0,
+   "edad_h": 15.1,
    "transferencias": 1383,
    "transferencias_6h": 1325,
    "tenedores": 17,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 13.5,
+   "sin_movimiento_h": 14.6,
    "senales": [
     "inactive"
    ]
   },
   {
-   "token": "0x0976409deae90dc8d1efce3682b3bc394f504f61",
-   "simbolo": "LONGCAT",
-   "nombre": "LONGCAT",
+   "token": "0x0004bc0dfbd34953920aec7c108cc537bcc23597",
+   "simbolo": "Yobu",
+   "nombre": "Yobu",
    "launchpad": "Eleos",
-   "edad_h": 0.9,
-   "transferencias": 1372,
-   "transferencias_6h": 1299,
-   "tenedores": 18,
-   "top10_pct": 58.8,
+   "edad_h": 0.3,
+   "transferencias": 1309,
+   "transferencias_6h": 1248,
+   "tenedores": 21,
+   "top10_pct": 99.9,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.5,
-   "senales": []
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "concentrated"
+   ]
   },
   {
    "token": "0x49905cc92047df0a35e747e6a519d88acb93b56c",
    "simbolo": "LEAR",
    "nombre": "Lear",
    "launchpad": "Eleos",
-   "edad_h": 13.7,
+   "edad_h": 14.7,
    "transferencias": 1311,
    "transferencias_6h": 1241,
    "tenedores": 19,
    "top10_pct": 58.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 13.3,
+   "sin_movimiento_h": 14.4,
    "senales": [
     "inactive"
    ]
+  },
+  {
+   "token": "0x95e783c76f9c42ca1b870adac534bf9ea4589937",
+   "simbolo": "WLX",
+   "nombre": "wallex",
+   "launchpad": "Eleos",
+   "edad_h": 0.8,
+   "transferencias": 1291,
+   "transferencias_6h": 1233,
+   "tenedores": 17,
+   "top10_pct": 58.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.5,
+   "senales": []
+  },
+  {
+   "token": "0xdcf3a6a3eb75b12ed8a6210b42f001be6db20068",
+   "simbolo": "KEKIUS",
+   "nombre": "Kekius Maximus Persona",
+   "launchpad": "Eleos",
+   "edad_h": 0.5,
+   "transferencias": 1278,
+   "transferencias_6h": 1213,
+   "tenedores": 18,
+   "top10_pct": 58.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
+   "senales": []
   },
   {
    "token": "0x6756c98d6bb7602650b89bfac88d1c1590579ab7",
    "simbolo": "SUNSHINE",
    "nombre": "Sunshine",
    "launchpad": "Eleos",
-   "edad_h": 13.2,
+   "edad_h": 14.2,
    "transferencias": 1219,
    "transferencias_6h": 1151,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 12.9,
+   "sin_movimiento_h": 13.9,
    "senales": [
     "inactive"
    ]
@@ -291,59 +289,13 @@
    "simbolo": "BRUH",
    "nombre": "Bruh",
    "launchpad": "Eleos",
-   "edad_h": 13.2,
+   "edad_h": 14.2,
    "transferencias": 1219,
    "transferencias_6h": 1147,
    "tenedores": 19,
    "top10_pct": 58.2,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 11.9,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xf4d081dcbfc1e4cfb5be68e9afaca86dcf1b235c",
-   "simbolo": "KEKIUS",
-   "nombre": "Kekius Maximus",
-   "launchpad": "Eleos",
-   "edad_h": 0.4,
-   "transferencias": 1236,
-   "transferencias_6h": 1137,
-   "tenedores": 22,
-   "top10_pct": 55.1,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
-   "senales": []
-  },
-  {
-   "token": "0xafc71195717f51d6bb0f33e0a26a26dacf64e523",
-   "simbolo": "ZPAD",
-   "nombre": "zpad",
-   "launchpad": "Eleos",
-   "edad_h": 4.9,
-   "transferencias": 1190,
-   "transferencias_6h": 1127,
-   "tenedores": 19,
-   "top10_pct": 57.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.7,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x80139bd2c1ff8e994c7c305ba542769124562de6",
-   "simbolo": "OPENAI",
-   "nombre": "OpenAI PreStocks",
-   "launchpad": "Eleos",
-   "edad_h": 4.7,
-   "transferencias": 1186,
-   "transferencias_6h": 1119,
-   "tenedores": 22,
-   "top10_pct": 53.1,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.5,
+   "sin_movimiento_h": 12.9,
    "senales": [
     "inactive"
    ]
@@ -353,29 +305,13 @@
    "simbolo": "TEC",
    "nombre": "Trump Error Coin",
    "launchpad": "Eleos",
-   "edad_h": 12.1,
+   "edad_h": 13.1,
    "transferencias": 1181,
    "transferencias_6h": 1116,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 11.8,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xe4548219697260430c9f53f555e2b8578644ad52",
-   "simbolo": "Ladder",
-   "nombre": "Ladder",
-   "launchpad": "Eleos",
-   "edad_h": 5.4,
-   "transferencias": 1153,
-   "transferencias_6h": 1090,
-   "tenedores": 18,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.7,
+   "sin_movimiento_h": 12.9,
    "senales": [
     "inactive"
    ]
@@ -385,13 +321,77 @@
    "simbolo": "OpenBot",
    "nombre": "OpenBot",
    "launchpad": "Eleos",
-   "edad_h": 13.5,
+   "edad_h": 14.5,
    "transferencias": 1150,
    "transferencias_6h": 1083,
    "tenedores": 19,
    "top10_pct": 56.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 13.2,
+   "sin_movimiento_h": 14.3,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x2870b13671db5e4884e5c9fa7474731b13754a5c",
+   "simbolo": "Zhdun",
+   "nombre": "Ждун",
+   "launchpad": "Eleos",
+   "edad_h": 6.7,
+   "transferencias": 1152,
+   "transferencias_6h": 1082,
+   "tenedores": 20,
+   "top10_pct": 56.3,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 6.5,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x33da353fe65b73cb33ce56443a131417a6662c1b",
+   "simbolo": "PAIR",
+   "nombre": "Everpair",
+   "launchpad": "Eleos",
+   "edad_h": 7.0,
+   "transferencias": 1143,
+   "transferencias_6h": 1067,
+   "tenedores": 18,
+   "top10_pct": 58.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 6.8,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xdb40ae648e96b67ae69a7a8ec398edd454dcaf66",
+   "simbolo": "PAIR",
+   "nombre": "Everpair",
+   "launchpad": "Eleos",
+   "edad_h": 6.6,
+   "transferencias": 1086,
+   "transferencias_6h": 1015,
+   "tenedores": 19,
+   "top10_pct": 58.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 6.5,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xbe712137bf9aef20367ed94bed53a64af7186ec7",
+   "simbolo": "epacc",
+   "nombre": "Elysium Pepe Acceleration",
+   "launchpad": "Eleos",
+   "edad_h": 6.5,
+   "transferencias": 6412,
+   "transferencias_6h": 980,
+   "tenedores": 2,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 5.8,
    "senales": [
     "inactive"
    ]
