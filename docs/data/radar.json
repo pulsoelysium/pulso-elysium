@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-26 14:59",
+ "actualizado_utc": "2026-12-26 15:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 4027,
-  "activos_ahora": 655,
+  "lanzamientos_24h": 4029,
+  "activos_ahora": 654,
   "nunca_operados_24h_pct": 14.5,
   "creadores_en_serie_7d": 1017,
   "pct_lanzamientos_de_creadores_en_serie_7d": 68.2,
-  "lanzamientos_7d": 25499,
+  "lanzamientos_7d": 25502,
   "ultimo_dia": {
    "dia": "2026-12-24",
    "lanzamientos": 3864,
@@ -172,13 +172,13 @@
    "simbolo": "TURBO",
    "nombre": "Turbo on Robinhood",
    "launchpad": "Eleos",
-   "edad_h": 14.2,
+   "edad_h": 14.3,
    "transferencias": 10817,
-   "transferencias_6h": 2505,
+   "transferencias_6h": 2375,
    "tenedores": 502,
    "top10_pct": 97.2,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 10.7,
+   "sin_movimiento_h": 10.9,
    "senales": [
     "concentrated",
     "inactive"
@@ -195,7 +195,7 @@
    "tenedores": 0,
    "top10_pct": 0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 15.9,
+   "sin_movimiento_h": 16.2,
    "senales": [
     "inactive"
    ]
@@ -205,13 +205,13 @@
    "simbolo": "Musk-rat",
    "nombre": "The Musk-rat",
    "launchpad": "Eleos",
-   "edad_h": 18.0,
+   "edad_h": 18.1,
    "transferencias": 1516,
    "transferencias_6h": 1452,
    "tenedores": 21,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 17.8,
+   "sin_movimiento_h": 18.1,
    "senales": [
     "inactive"
    ]
@@ -221,13 +221,13 @@
    "simbolo": "MUSK",
    "nombre": "SpaceXAITeslaNeuralinkMars420",
    "launchpad": "Eleos",
-   "edad_h": 14.9,
+   "edad_h": 15.0,
    "transferencias": 1476,
    "transferencias_6h": 1401,
    "tenedores": 21,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 15.4,
+   "sin_movimiento_h": 15.7,
    "senales": [
     "inactive"
    ]
@@ -243,7 +243,7 @@
    "tenedores": 22,
    "top10_pct": 47.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 15.9,
+   "sin_movimiento_h": 16.2,
    "senales": [
     "inactive"
    ]
@@ -259,24 +259,10 @@
    "tenedores": 21,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 18.3,
+   "sin_movimiento_h": 18.6,
    "senales": [
     "inactive"
    ]
-  },
-  {
-   "token": "0xd92a64c928de37fad6fd62cd943ecaf6dc133f62",
-   "simbolo": "PayPal",
-   "nombre": "PayPal Coin",
-   "launchpad": "0x140e…2398",
-   "edad_h": 0.7,
-   "transferencias": 1324,
-   "transferencias_6h": 1262,
-   "tenedores": 20,
-   "top10_pct": 50.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
-   "senales": []
   },
   {
    "token": "0x1a3e5a583eca63006757eaa7d86d5a69e8e700cb",
@@ -289,7 +275,7 @@
    "tenedores": 22,
    "top10_pct": 49.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 17.5,
+   "sin_movimiento_h": 17.8,
    "senales": [
     "inactive"
    ]
@@ -299,13 +285,13 @@
    "simbolo": "KING",
    "nombre": "Jesus Christ is KING",
    "launchpad": "Eleos",
-   "edad_h": 15.5,
+   "edad_h": 15.6,
    "transferencias": 1222,
    "transferencias_6h": 1130,
    "tenedores": 21,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 13.7,
+   "sin_movimiento_h": 14.0,
    "senales": [
     "inactive"
    ]
@@ -315,13 +301,13 @@
    "simbolo": "DOGEFATHER",
    "nombre": "Dogefather",
    "launchpad": "Eleos",
-   "edad_h": 14.7,
+   "edad_h": 14.8,
    "transferencias": 1150,
    "transferencias_6h": 1082,
    "tenedores": 22,
    "top10_pct": 48.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 15.2,
+   "sin_movimiento_h": 15.5,
    "senales": [
     "inactive"
    ]
@@ -337,7 +323,7 @@
    "tenedores": 20,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 16.5,
+   "sin_movimiento_h": 16.8,
    "senales": [
     "inactive"
    ]
@@ -353,7 +339,7 @@
    "tenedores": 22,
    "top10_pct": 50.2,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 16.7,
+   "sin_movimiento_h": 17.0,
    "senales": [
     "inactive"
    ]
@@ -369,7 +355,7 @@
    "tenedores": 23,
    "top10_pct": 51.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 17.1,
+   "sin_movimiento_h": 17.4,
    "senales": [
     "inactive"
    ]
@@ -385,7 +371,7 @@
    "tenedores": 23,
    "top10_pct": 48.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 18.6,
+   "sin_movimiento_h": 19.0,
    "senales": [
     "inactive"
    ]
@@ -395,11 +381,27 @@
    "simbolo": "prohuman",
    "nombre": "Prohuman",
    "launchpad": "Eleos",
-   "edad_h": 16.3,
+   "edad_h": 16.4,
    "transferencias": 1032,
    "transferencias_6h": 947,
    "tenedores": 22,
    "top10_pct": 58.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 17.1,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xde92d9f5d64bfeda39e7ddc49e62b27045a838cb",
+   "simbolo": "ratio",
+   "nombre": "ratio",
+   "launchpad": "Eleos",
+   "edad_h": 16.0,
+   "transferencias": 1087,
+   "transferencias_6h": 929,
+   "tenedores": 21,
+   "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 16.8,
    "senales": [
