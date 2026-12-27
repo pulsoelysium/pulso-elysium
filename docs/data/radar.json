@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-27 13:39",
+ "actualizado_utc": "2026-12-27 14:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 3574,
+  "lanzamientos_24h": 3581,
   "activos_ahora": 2,
-  "nunca_operados_24h_pct": 12.2,
-  "creadores_en_serie_7d": 903,
+  "nunca_operados_24h_pct": 12.1,
+  "creadores_en_serie_7d": 904,
   "pct_lanzamientos_de_creadores_en_serie_7d": 66.9,
-  "lanzamientos_7d": 23295,
+  "lanzamientos_7d": 23359,
   "ultimo_dia": {
    "dia": "2026-12-25",
    "lanzamientos": 4165,
@@ -164,13 +164,27 @@
    "simbolo": "MERDEX",
    "nombre": "merexchange",
    "launchpad": "0x7e5c…8e7d",
-   "edad_h": 0.5,
+   "edad_h": 0.8,
    "transferencias": 1439,
    "transferencias_6h": 1363,
    "tenedores": 21,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
+   "sin_movimiento_h": 0.6,
+   "senales": []
+  },
+  {
+   "token": "0xa8bd55a124bd9ddf99afdb104d8dbfe571fbf82b",
+   "simbolo": "Lattice",
+   "nombre": "Lattice",
+   "launchpad": "0x06ea…cae9",
+   "edad_h": 0.3,
+   "transferencias": 1346,
+   "transferencias_6h": 1269,
+   "tenedores": 23,
+   "top10_pct": 46.9,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
    "senales": []
   },
   {
@@ -178,13 +192,13 @@
    "simbolo": "OVERKEY",
    "nombre": "Overkey",
    "launchpad": "0x12b8…4d72",
-   "edad_h": 8.3,
+   "edad_h": 8.7,
    "transferencias": 1346,
    "transferencias_6h": 1257,
    "tenedores": 21,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 7.9,
+   "sin_movimiento_h": 8.3,
    "senales": [
     "inactive"
    ]
@@ -194,13 +208,27 @@
    "simbolo": "JUBAO",
    "nombre": "Voldemort Cat",
    "launchpad": "0x9be2…43bb",
-   "edad_h": 0.7,
+   "edad_h": 1.1,
    "transferencias": 1316,
    "transferencias_6h": 1197,
    "tenedores": 21,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.5,
+   "sin_movimiento_h": 0.9,
+   "senales": []
+  },
+  {
+   "token": "0x56a0a98ae6ed56a47beb6d43069f6ef35ac7906b",
+   "simbolo": "GenZ",
+   "nombre": "MoggedUncNPCLarpingGlazingWhimZ",
+   "launchpad": "0x2e0f…30f3",
+   "edad_h": 0.2,
+   "transferencias": 1217,
+   "transferencias_6h": 1145,
+   "tenedores": 22,
+   "top10_pct": 48.7,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
    "senales": []
   },
   {
@@ -208,13 +236,13 @@
    "simbolo": "Gyurareru",
    "nombre": "ギュられる",
    "launchpad": "0xc643…3725",
-   "edad_h": 9.5,
+   "edad_h": 9.9,
    "transferencias": 1173,
    "transferencias_6h": 1098,
    "tenedores": 21,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 8.9,
+   "sin_movimiento_h": 9.3,
    "senales": [
     "inactive"
    ]
@@ -224,13 +252,13 @@
    "simbolo": "SOCIAL",
    "nombre": "Social",
    "launchpad": "0x2a2a…bd85",
-   "edad_h": 9.4,
+   "edad_h": 9.7,
    "transferencias": 1196,
    "transferencias_6h": 1087,
    "tenedores": 22,
    "top10_pct": 52.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 8.8,
+   "sin_movimiento_h": 9.2,
    "senales": [
     "inactive"
    ]
@@ -240,13 +268,13 @@
    "simbolo": "FREE",
    "nombre": "freemilk_ai",
    "launchpad": "0x0670…cc5d",
-   "edad_h": 6.8,
+   "edad_h": 7.2,
    "transferencias": 1120,
    "transferencias_6h": 1056,
    "tenedores": 23,
    "top10_pct": 47.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.5,
+   "sin_movimiento_h": 6.9,
    "senales": [
     "inactive"
    ]
@@ -256,27 +284,29 @@
    "simbolo": "CIRCUIT",
    "nombre": "Circuit",
    "launchpad": "0x3d02…6c6e",
-   "edad_h": 1.0,
+   "edad_h": 1.4,
    "transferencias": 1092,
    "transferencias_6h": 1018,
    "tenedores": 23,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
-   "senales": []
+   "sin_movimiento_h": 1.2,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0xd3834ff54f789904d6497da004b6631522a97b8b",
    "simbolo": "Trump",
    "nombre": "TrumpCoin",
    "launchpad": "0x5d10…9a1b",
-   "edad_h": 6.7,
+   "edad_h": 7.0,
    "transferencias": 1089,
    "transferencias_6h": 1003,
    "tenedores": 22,
    "top10_pct": 48.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.4,
+   "sin_movimiento_h": 6.8,
    "senales": [
     "inactive"
    ]
@@ -286,16 +316,15 @@
    "simbolo": "Tesla",
    "nombre": "Tesla Owners Silicon Valley",
    "launchpad": "0x7972…acc4",
-   "edad_h": 7.3,
-   "transferencias": 1065,
-   "transferencias_6h": 995,
+   "edad_h": 7.7,
+   "transferencias": 1067,
+   "transferencias_6h": 996,
    "tenedores": 22,
-   "top10_pct": 97.9,
+   "top10_pct": 96.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.1,
+   "sin_movimiento_h": 0.1,
    "senales": [
-    "concentrated",
-    "inactive"
+    "concentrated"
    ]
   },
   {
@@ -303,13 +332,13 @@
    "simbolo": "KING",
    "nombre": "King Of The Callout",
    "launchpad": "0xdb0e…af39",
-   "edad_h": 8.3,
+   "edad_h": 8.7,
    "transferencias": 994,
    "transferencias_6h": 916,
    "tenedores": 24,
    "top10_pct": 47.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.0,
+   "sin_movimiento_h": 5.3,
    "senales": [
     "inactive"
    ]
@@ -319,13 +348,13 @@
    "simbolo": "E=MC²",
    "nombre": "Exponential Marketcap",
    "launchpad": "0xde86…8703",
-   "edad_h": 8.0,
+   "edad_h": 8.4,
    "transferencias": 965,
    "transferencias_6h": 899,
    "tenedores": 21,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 7.7,
+   "sin_movimiento_h": 8.1,
    "senales": [
     "inactive"
    ]
@@ -335,13 +364,13 @@
    "simbolo": "GLOSS",
    "nombre": "glossmagpie",
    "launchpad": "0x6edb…18ae",
-   "edad_h": 1.4,
+   "edad_h": 1.8,
    "transferencias": 954,
    "transferencias_6h": 884,
    "tenedores": 21,
    "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.1,
+   "sin_movimiento_h": 1.5,
    "senales": [
     "inactive"
    ]
@@ -351,45 +380,13 @@
    "simbolo": "Hedwig",
    "nombre": "Baby Hedwig",
    "launchpad": "0xe282…1cb2",
-   "edad_h": 6.8,
+   "edad_h": 7.2,
    "transferencias": 947,
    "transferencias_6h": 863,
    "tenedores": 24,
    "top10_pct": 55.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.6,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x71cd12ef3a59ac0592537ccecfb3e5db51b92502",
-   "simbolo": "PUMPBLOX",
-   "nombre": "PUMPBLOX",
-   "launchpad": "0x644c…7aa4",
-   "edad_h": 9.9,
-   "transferencias": 964,
-   "transferencias_6h": 860,
-   "tenedores": 26,
-   "top10_pct": 58.3,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 9.3,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x59784caff99de85e19d2eaf045cd217b095aee55",
-   "simbolo": "PEWDSAI",
-   "nombre": "PewDiePie AI Hack",
-   "launchpad": "0x382a…8d8c",
-   "edad_h": 8.1,
-   "transferencias": 988,
-   "transferencias_6h": 856,
-   "tenedores": 24,
-   "top10_pct": 51.9,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 7.7,
+   "sin_movimiento_h": 6.9,
    "senales": [
     "inactive"
    ]
