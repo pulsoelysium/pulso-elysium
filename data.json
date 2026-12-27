@@ -484,11 +484,11 @@
    "whype_supply": 65059.77066310113
   },
   "2026-12-27": {
-   "block": 32117510,
+   "block": 32133450,
    "closed": false,
-   "fees_cum_hype": 0.3474511765072852,
+   "fees_cum_hype": 0.4694170219443761,
    "usdc_supply": 6884651.510285,
-   "whype_supply": 65962.76381078734
+   "whype_supply": 65960.63300770678
   }
  },
  "snapshots": [
@@ -59802,10 +59802,66 @@
      "vol_24h": 33073
     }
    ]
+  },
+  {
+   "ts": 1798336868,
+   "block": 32133450,
+   "fee_account": "0x9b36ec4b5cff5f036f29bba2a493dd9204cc3570",
+   "gas_gwei": 0.5,
+   "block_time_s": 0.2184,
+   "bridge_hype": 387605.6622910178,
+   "rollup": {
+    "validators": 1,
+    "whitelist_enabled": true,
+    "confirm_period_blocks": 86400,
+    "paused": false,
+    "batches": 4829,
+    "upgrade_multisig": true,
+    "upgrade_threshold": 4,
+    "upgrade_owners": 11
+   },
+   "hype_usd": 69.250288595,
+   "kntq_usd": 0.19401710815306616,
+   "tvl_usd": 15387630.939780053,
+   "dex_24h_usd": 8551510.41,
+   "dex_by_protocol": [
+    {
+     "name": "Aero Slipstream",
+     "vol_24h": 3238239
+    },
+    {
+     "name": "Uniswap V4",
+     "vol_24h": 2151860
+    },
+    {
+     "name": "Metric V1",
+     "vol_24h": 1482939
+    },
+    {
+     "name": "HERMES",
+     "vol_24h": 993812
+    },
+    {
+     "name": "Ramses CL V2",
+     "vol_24h": 616585
+    },
+    {
+     "name": "nest AVR",
+     "vol_24h": 529334
+    },
+    {
+     "name": "Ramses DLMM",
+     "vol_24h": 38701
+    },
+    {
+     "name": "GMGN",
+     "vol_24h": 33073
+    }
+   ]
   }
  ],
  "withdrawals": {
-  "last_block": 32117510,
+  "last_block": 32133450,
   "by_day": {
    "2026-10-21": {
     "count": 3,
@@ -60076,8 +60132,8 @@
     "hype": 2356.93872002525
    },
    "2026-12-27": {
-    "count": 3,
-    "hype": 410.0150705503369
+    "count": 4,
+    "hype": 413.9347402903369
    }
   }
  },
@@ -60213,8 +60269,8 @@
    "2026-12-23": 15868665,
    "2026-12-24": 15777299,
    "2026-12-25": 16417025,
-   "2026-12-26": 15459357,
-   "2026-12-27": 15470150
+   "2026-12-26": 15424147,
+   "2026-12-27": 15321694
   },
   "llama_app_fees_by_day": {
    "2026-10-24": 760,
@@ -60280,11 +60336,11 @@
    "2026-12-23": 25027.929999999993,
    "2026-12-24": 25547.21999999999,
    "2026-12-25": 19707.8,
-   "2026-12-26": 18001.530000000002
+   "2026-12-26": 18271.61
   }
  },
  "meta": {
-  "updated_ts": 1798333267,
+  "updated_ts": 1798336868,
   "genesis_day": "2026-10-19",
   "public_mainnet_day": "2026-11-09",
   "kntq_unlock": {
