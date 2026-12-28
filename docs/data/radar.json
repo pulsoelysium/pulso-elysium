@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-28 22:44",
+ "actualizado_utc": "2026-12-28 23:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 2120,
+  "lanzamientos_24h": 2149,
   "activos_ahora": 0,
-  "nunca_operados_24h_pct": 27.3,
+  "nunca_operados_24h_pct": 27.2,
   "creadores_en_serie_7d": 738,
   "pct_lanzamientos_de_creadores_en_serie_7d": 67.4,
-  "lanzamientos_7d": 19556,
+  "lanzamientos_7d": 19596,
   "ultimo_dia": {
    "dia": "2026-12-26",
    "lanzamientos": 4167,
@@ -172,13 +172,13 @@
    "simbolo": "CUBA",
    "nombre": "u.s. department of war",
    "launchpad": "0x9758…0e7b",
-   "edad_h": 5.7,
+   "edad_h": 6.0,
    "transferencias": 1542,
    "transferencias_6h": 1464,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 5.5,
+   "sin_movimiento_h": 5.4,
    "senales": [
     "inactive"
    ]
@@ -188,13 +188,13 @@
    "simbolo": "TRUMPO",
    "nombre": "el presidento trumpo",
    "launchpad": "0xb43f…7cfe",
-   "edad_h": 8.6,
+   "edad_h": 8.9,
    "transferencias": 1421,
    "transferencias_6h": 1344,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 8.1,
+   "sin_movimiento_h": 7.8,
    "senales": [
     "inactive"
    ]
@@ -204,13 +204,13 @@
    "simbolo": "Ketnipz",
    "nombre": "Mr 2027 Guy",
    "launchpad": "0x3cc6…6e4a",
-   "edad_h": 0.8,
+   "edad_h": 1.0,
    "transferencias": 1409,
    "transferencias_6h": 1326,
    "tenedores": 22,
    "top10_pct": 98.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
+   "sin_movimiento_h": 0.7,
    "senales": [
     "concentrated"
    ]
@@ -220,13 +220,13 @@
    "simbolo": "Disney",
    "nombre": "Disney",
    "launchpad": "0xdfa9…0d01",
-   "edad_h": 7.0,
+   "edad_h": 7.2,
    "transferencias": 1290,
    "transferencias_6h": 1201,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.9,
+   "sin_movimiento_h": 6.7,
    "senales": [
     "inactive"
    ]
@@ -236,13 +236,13 @@
    "simbolo": "HERMES",
    "nombre": "Hermes",
    "launchpad": "0xb52c…abee",
-   "edad_h": 8.1,
+   "edad_h": 8.4,
    "transferencias": 1180,
    "transferencias_6h": 1113,
    "tenedores": 21,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 7.5,
+   "sin_movimiento_h": 7.3,
    "senales": [
     "inactive"
    ]
@@ -252,13 +252,13 @@
    "simbolo": "Lingo",
    "nombre": "Lingo",
    "launchpad": "0x0bc9…6861",
-   "edad_h": 6.3,
+   "edad_h": 6.5,
    "transferencias": 1239,
    "transferencias_6h": 1085,
    "tenedores": 22,
    "top10_pct": 52.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.6,
+   "sin_movimiento_h": 5.5,
    "senales": [
     "inactive"
    ]
@@ -268,13 +268,13 @@
    "simbolo": "$KROMI",
    "nombre": "KuromiCoin",
    "launchpad": "0xf9a4…8fc9",
-   "edad_h": 3.1,
+   "edad_h": 3.4,
    "transferencias": 1132,
    "transferencias_6h": 1063,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.0,
+   "sin_movimiento_h": 3.1,
    "senales": [
     "inactive"
    ]
@@ -284,13 +284,13 @@
    "simbolo": "KINDLE",
    "nombre": "Kindle",
    "launchpad": "0x2391…7d8c",
-   "edad_h": 8.6,
+   "edad_h": 8.9,
    "transferencias": 1128,
    "transferencias_6h": 1047,
    "tenedores": 22,
    "top10_pct": 54.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 8.1,
+   "sin_movimiento_h": 7.8,
    "senales": [
     "inactive"
    ]
@@ -300,13 +300,13 @@
    "simbolo": "Goku",
    "nombre": "Goku",
    "launchpad": "0x2502…2163",
-   "edad_h": 7.2,
+   "edad_h": 7.5,
    "transferencias": 1135,
    "transferencias_6h": 1023,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.6,
+   "sin_movimiento_h": 6.5,
    "senales": [
     "inactive"
    ]
@@ -316,13 +316,13 @@
    "simbolo": "CHOCO",
    "nombre": "Chococat",
    "launchpad": "0x07fc…c102",
-   "edad_h": 6.6,
+   "edad_h": 6.9,
    "transferencias": 1098,
    "transferencias_6h": 1003,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.6,
+   "sin_movimiento_h": 6.4,
    "senales": [
     "inactive"
    ]
@@ -332,13 +332,13 @@
    "simbolo": "PHOTON",
    "nombre": "photoncoin",
    "launchpad": "0x8c4c…17cb",
-   "edad_h": 6.5,
+   "edad_h": 6.7,
    "transferencias": 1084,
    "transferencias_6h": 989,
    "tenedores": 21,
    "top10_pct": 51.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.4,
+   "sin_movimiento_h": 6.3,
    "senales": [
     "inactive"
    ]
@@ -348,13 +348,13 @@
    "simbolo": "CryBB",
    "nombre": "CryBaby",
    "launchpad": "0xd6b7…1ce1",
-   "edad_h": 5.7,
+   "edad_h": 6.0,
    "transferencias": 1062,
    "transferencias_6h": 985,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.4,
+   "sin_movimiento_h": 5.3,
    "senales": [
     "inactive"
    ]
@@ -364,13 +364,13 @@
    "simbolo": "GOAT",
    "nombre": "The Goat",
    "launchpad": "0x4016…1466",
-   "edad_h": 0.6,
+   "edad_h": 0.9,
    "transferencias": 1068,
    "transferencias_6h": 982,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
+   "sin_movimiento_h": 0.7,
    "senales": []
   },
   {
@@ -378,13 +378,13 @@
    "simbolo": "GEMINI",
    "nombre": "Gemini",
    "launchpad": "0xc3ec…fa37",
-   "edad_h": 0.5,
+   "edad_h": 0.8,
    "transferencias": 1039,
    "transferencias_6h": 955,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
+   "sin_movimiento_h": 0.7,
    "senales": []
   },
   {
@@ -392,13 +392,13 @@
    "simbolo": "Moon",
    "nombre": "Youtube",
    "launchpad": "0x2750…a952",
-   "edad_h": 3.4,
+   "edad_h": 3.7,
    "transferencias": 1051,
    "transferencias_6h": 950,
    "tenedores": 22,
    "top10_pct": 60.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.4,
+   "sin_movimiento_h": 3.5,
    "senales": [
     "inactive"
    ]
