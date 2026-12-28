@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-28 17:01",
+ "actualizado_utc": "2026-12-28 18:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 2249,
+  "lanzamientos_24h": 2202,
   "activos_ahora": 0,
-  "nunca_operados_24h_pct": 22.9,
-  "creadores_en_serie_7d": 731,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 66.4,
-  "lanzamientos_7d": 18758,
+  "nunca_operados_24h_pct": 23.9,
+  "creadores_en_serie_7d": 736,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 66.7,
+  "lanzamientos_7d": 18918,
   "ultimo_dia": {
    "dia": "2026-12-26",
    "lanzamientos": 4167,
@@ -168,17 +168,31 @@
  ],
  "tokens": [
   {
+   "token": "0xb9b404ce91cfcb4e36cf3545ff7f4dced707e55b",
+   "simbolo": "CUBA",
+   "nombre": "u.s. department of war",
+   "launchpad": "0x9758…0e7b",
+   "edad_h": 1.0,
+   "transferencias": 1542,
+   "transferencias_6h": 1464,
+   "tenedores": 20,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 2,
+   "sin_movimiento_h": 0.8,
+   "senales": []
+  },
+  {
    "token": "0xb515ab69853038ce896c06d8e8a19493027bde9b",
    "simbolo": "TRUMPO",
    "nombre": "el presidento trumpo",
    "launchpad": "0xb43f…7cfe",
-   "edad_h": 2.9,
+   "edad_h": 3.9,
    "transferencias": 1421,
    "transferencias_6h": 1344,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.6,
+   "sin_movimiento_h": 3.5,
    "senales": [
     "inactive"
    ]
@@ -188,13 +202,13 @@
    "simbolo": "Disney",
    "nombre": "Disney",
    "launchpad": "0xdfa9…0d01",
-   "edad_h": 1.2,
+   "edad_h": 2.2,
    "transferencias": 1290,
    "transferencias_6h": 1201,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.2,
+   "sin_movimiento_h": 2.2,
    "senales": [
     "inactive"
    ]
@@ -204,13 +218,13 @@
    "simbolo": "HERMES",
    "nombre": "Hermes",
    "launchpad": "0xb52c…abee",
-   "edad_h": 2.4,
+   "edad_h": 3.4,
    "transferencias": 1180,
    "transferencias_6h": 1113,
    "tenedores": 21,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.9,
+   "sin_movimiento_h": 2.9,
    "senales": [
     "inactive"
    ]
@@ -220,13 +234,13 @@
    "simbolo": "Lingo",
    "nombre": "Lingo",
    "launchpad": "0x0bc9…6861",
-   "edad_h": 0.5,
-   "transferencias": 1237,
-   "transferencias_6h": 1084,
-   "tenedores": 23,
-   "top10_pct": 50.1,
+   "edad_h": 1.5,
+   "transferencias": 1239,
+   "transferencias_6h": 1085,
+   "tenedores": 22,
+   "top10_pct": 52.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
+   "sin_movimiento_h": 0.9,
    "senales": []
   },
   {
@@ -234,165 +248,156 @@
    "simbolo": "KINDLE",
    "nombre": "Kindle",
    "launchpad": "0x2391…7d8c",
-   "edad_h": 2.9,
+   "edad_h": 3.9,
    "transferencias": 1128,
    "transferencias_6h": 1047,
    "tenedores": 22,
    "top10_pct": 54.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.7,
+   "sin_movimiento_h": 3.6,
    "senales": [
     "inactive"
    ]
+  },
+  {
+   "token": "0x0b0b2d386c0927cfc65aaf9f82ee46ba3330aeb4",
+   "simbolo": "ELMO",
+   "nombre": "ELMO",
+   "launchpad": "0x1c46…2824",
+   "edad_h": 0.3,
+   "transferencias": 1129,
+   "transferencias_6h": 1030,
+   "tenedores": 21,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.2,
+   "senales": []
   },
   {
    "token": "0x11dfa26e93c86ad6e3fd02d04bb42cb86db6dfb6",
    "simbolo": "Goku",
    "nombre": "Goku",
    "launchpad": "0x2502…2163",
-   "edad_h": 1.5,
+   "edad_h": 2.5,
    "transferencias": 1135,
    "transferencias_6h": 1023,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.9,
-   "senales": []
+   "sin_movimiento_h": 2.0,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0x842510bced50150f480731de0bf0920c2e9cb8b0",
    "simbolo": "CHOCO",
    "nombre": "Chococat",
    "launchpad": "0x07fc…c102",
-   "edad_h": 0.9,
+   "edad_h": 1.9,
    "transferencias": 1098,
    "transferencias_6h": 1003,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
-   "senales": []
+   "sin_movimiento_h": 1.9,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0x6bf3f984dc40de0efe06079f353d26027984036b",
    "simbolo": "PHOTON",
    "nombre": "photoncoin",
    "launchpad": "0x8c4c…17cb",
-   "edad_h": 0.8,
+   "edad_h": 1.7,
    "transferencias": 1084,
    "transferencias_6h": 989,
    "tenedores": 21,
    "top10_pct": 51.7,
    "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 1.8,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xe9343777d54668df514a8e6f501041acb120ff78",
+   "simbolo": "CryBB",
+   "nombre": "CryBaby",
+   "launchpad": "0xd6b7…1ce1",
+   "edad_h": 1.0,
+   "transferencias": 1062,
+   "transferencias_6h": 985,
+   "tenedores": 20,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.7,
    "senales": []
+  },
+  {
+   "token": "0xc1981288efda1e143a70231e21f6b4649278b6dd",
+   "simbolo": "Domino's",
+   "nombre": "Domino's Pizza",
+   "launchpad": "0x37dc…7382",
+   "edad_h": 0.2,
+   "transferencias": 1069,
+   "transferencias_6h": 982,
+   "tenedores": 27,
+   "top10_pct": 99.9,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": [
+    "concentrated"
+   ]
   },
   {
    "token": "0xd4b4a8ac93a05ad6d688089dbee4cc4f9bd92d9b",
    "simbolo": "Siri",
    "nombre": "Siri",
    "launchpad": "0x0a31…8bd6",
-   "edad_h": 0.3,
+   "edad_h": 1.3,
    "transferencias": 1031,
    "transferencias_6h": 934,
    "tenedores": 24,
    "top10_pct": 90.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
+   "sin_movimiento_h": 1.3,
+   "senales": [
+    "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xc825376832a502653fab500b7648fd30c0699bf4",
+   "simbolo": "CUBA",
+   "nombre": "The 51st State",
+   "launchpad": "0x5265…d864",
+   "edad_h": 0.5,
+   "transferencias": 998,
+   "transferencias_6h": 922,
+   "tenedores": 21,
+   "top10_pct": 89.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
    "senales": [
     "concentrated"
    ]
   },
   {
-   "token": "0x345750c8306a1c06e123ca833b32680309999cd4",
-   "simbolo": "Trump",
-   "nombre": "The Liberator",
-   "launchpad": "0x5ea9…19f8",
-   "edad_h": 0.9,
-   "transferencias": 876,
-   "transferencias_6h": 805,
-   "tenedores": 20,
-   "top10_pct": 52.6,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
-   "senales": []
-  },
-  {
-   "token": "0xb4d7cef9293342cbbdaec2f4eb523d756f41f003",
-   "simbolo": "TOMCAT",
-   "nombre": "tomcat",
-   "launchpad": "0x1295…5539",
-   "edad_h": 1.0,
-   "transferencias": 914,
-   "transferencias_6h": 803,
-   "tenedores": 22,
-   "top10_pct": 62.3,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.1,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x12dc7fba1ef64110bea4f15908f8ed751dfb133c",
-   "simbolo": "PUMP2",
-   "nombre": "Project PUMP2",
-   "launchpad": "0x7ebe…df90",
-   "edad_h": 1.2,
-   "transferencias": 804,
-   "transferencias_6h": 714,
-   "tenedores": 22,
-   "top10_pct": 59.4,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.2,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x634906d9ec854045e429dcb21cf9fe139b29caca",
-   "simbolo": "WIKIPEDIA",
-   "nombre": "Wikipedia",
-   "launchpad": "0x3372…691c",
-   "edad_h": 2.6,
-   "transferencias": 769,
-   "transferencias_6h": 684,
-   "tenedores": 21,
-   "top10_pct": 63.3,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.6,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x48292b54f8cdf6b7f5c2ce548eca83c5e3b9d909",
-   "simbolo": "POPN",
-   "nombre": "Popn",
-   "launchpad": "0x9758…0e7b",
-   "edad_h": 0.2,
-   "transferencias": 801,
-   "transferencias_6h": 682,
-   "tenedores": 25,
-   "top10_pct": 69.2,
+   "token": "0x60c713768b05a1389dd8cb70bb1471007e1abe5e",
+   "simbolo": "ECHAN",
+   "nombre": "Elysium Chan",
+   "launchpad": "0xd5d6…ccd6",
+   "edad_h": 0.1,
+   "transferencias": 911,
+   "transferencias_6h": 836,
+   "tenedores": 23,
+   "top10_pct": 99.9,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.0,
-   "senales": []
-  },
-  {
-   "token": "0x2e9986fa082234a036391bb46c31437107fd3237",
-   "simbolo": "PEPPA",
-   "nombre": "PEPPA",
-   "launchpad": "0x6ea5…3652",
-   "edad_h": 1.6,
-   "transferencias": 747,
-   "transferencias_6h": 665,
-   "tenedores": 23,
-   "top10_pct": 56.1,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.6,
    "senales": [
-    "inactive"
+    "concentrated"
    ]
   }
  ]
