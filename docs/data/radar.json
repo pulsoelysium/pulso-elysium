@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-27 23:01",
+ "actualizado_utc": "2026-12-28 00:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 3161,
+  "lanzamientos_24h": 3153,
   "activos_ahora": 2,
-  "nunca_operados_24h_pct": 12.7,
-  "creadores_en_serie_7d": 830,
+  "nunca_operados_24h_pct": 12.6,
+  "creadores_en_serie_7d": 832,
   "pct_lanzamientos_de_creadores_en_serie_7d": 66.9,
-  "lanzamientos_7d": 22057,
+  "lanzamientos_7d": 22139,
   "ultimo_dia": {
    "dia": "2026-12-25",
    "lanzamientos": 4165,
@@ -164,27 +164,29 @@
    "simbolo": "LABUBU",
    "nombre": "LABUBU",
    "launchpad": "0xf641…b11d",
-   "edad_h": 0.5,
+   "edad_h": 1.5,
    "transferencias": 1453,
    "transferencias_6h": 1354,
    "tenedores": 22,
    "top10_pct": 49.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
-   "senales": []
+   "sin_movimiento_h": 1.1,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0x0cc3a81364ed6efd29e36bf28b19752a882ec029",
    "simbolo": "PCTLS",
    "nombre": "PACTOLUS",
    "launchpad": "0xd8d9…b41a",
-   "edad_h": 2.6,
+   "edad_h": 3.6,
    "transferencias": 1266,
    "transferencias_6h": 1188,
    "tenedores": 23,
    "top10_pct": 46.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.1,
+   "sin_movimiento_h": 3.1,
    "senales": [
     "inactive"
    ]
@@ -194,13 +196,27 @@
    "simbolo": "Pepsi",
    "nombre": "Pepsi",
    "launchpad": "0xf6ec…6be0",
-   "edad_h": 0.7,
-   "transferencias": 1220,
-   "transferencias_6h": 1125,
-   "tenedores": 24,
-   "top10_pct": 47.0,
+   "edad_h": 1.7,
+   "transferencias": 1224,
+   "transferencias_6h": 1127,
+   "tenedores": 22,
+   "top10_pct": 49.9,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
+   "sin_movimiento_h": 0.6,
+   "senales": []
+  },
+  {
+   "token": "0xad1cc8bc87964a491bac559e502191accaad5337",
+   "simbolo": "GOAT",
+   "nombre": "The Goat",
+   "launchpad": "0x7866…b555",
+   "edad_h": 0.8,
+   "transferencias": 1170,
+   "transferencias_6h": 1084,
+   "tenedores": 22,
+   "top10_pct": 48.9,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.6,
    "senales": []
   },
   {
@@ -208,13 +224,13 @@
    "simbolo": "SSTR",
    "nombre": "SatRush Strategy",
    "launchpad": "0x452e…46b1",
-   "edad_h": 3.7,
+   "edad_h": 4.7,
    "transferencias": 1179,
    "transferencias_6h": 1082,
    "tenedores": 23,
    "top10_pct": 91.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.5,
+   "sin_movimiento_h": 3.5,
    "senales": [
     "concentrated",
     "inactive"
@@ -225,104 +241,11 @@
    "simbolo": "Cheems",
    "nombre": "Cheems",
    "launchpad": "0xb1d2…23d2",
-   "edad_h": 2.3,
+   "edad_h": 3.3,
    "transferencias": 1166,
    "transferencias_6h": 1081,
    "tenedores": 23,
    "top10_pct": 47.9,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.8,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x13dccdb991b8073c862c834f50ca6ff245e805c4",
-   "simbolo": "Claude AI",
-   "nombre": "Claude | Official",
-   "launchpad": "0x0dfd…65be",
-   "edad_h": 0.8,
-   "transferencias": 940,
-   "transferencias_6h": 825,
-   "tenedores": 22,
-   "top10_pct": 50.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.6,
-   "senales": []
-  },
-  {
-   "token": "0xf35284bdb45b4fd90f3eca9ef4b003577d52cef1",
-   "simbolo": "HYLQ",
-   "nombre": "Hylq",
-   "launchpad": "0xb6be…5fb2",
-   "edad_h": 2.3,
-   "transferencias": 896,
-   "transferencias_6h": 820,
-   "tenedores": 23,
-   "top10_pct": 47.4,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.9,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xd2a557a0db5a586e460aac361af32e34cf6f7e0c",
-   "simbolo": "CWF",
-   "nombre": "CAT WIF FRIES",
-   "launchpad": "0x87ee…33d9",
-   "edad_h": 2.5,
-   "transferencias": 814,
-   "transferencias_6h": 735,
-   "tenedores": 24,
-   "top10_pct": 75.5,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.1,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x70e14a99df858dab8ef61c753fed19e939e4f173",
-   "simbolo": "twttr",
-   "nombre": "twttr",
-   "launchpad": "0x9d35…9774",
-   "edad_h": 3.9,
-   "transferencias": 800,
-   "transferencias_6h": 705,
-   "tenedores": 23,
-   "top10_pct": 50.9,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.3,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x28cd42237b28b3ca4487fc86330a5702857cc2dd",
-   "simbolo": "Google",
-   "nombre": "GoogleAI",
-   "launchpad": "0x605d…83e6",
-   "edad_h": 3.7,
-   "transferencias": 782,
-   "transferencias_6h": 667,
-   "tenedores": 23,
-   "top10_pct": 48.4,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.9,
-   "senales": []
-  },
-  {
-   "token": "0x22b18589c367caf989f9d8a57ea7e41bf3bd4dba",
-   "simbolo": "KITTY",
-   "nombre": "Hello Kitty",
-   "launchpad": "0xa71d…c625",
-   "edad_h": 3.3,
-   "transferencias": 773,
-   "transferencias_6h": 662,
-   "tenedores": 20,
-   "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 2.8,
    "senales": [
@@ -330,65 +253,140 @@
    ]
   },
   {
-   "token": "0x887ba6cf12ce632ee244f7f75fb835d55754555c",
-   "simbolo": "minecat",
-   "nombre": "minecat",
-   "launchpad": "0x071e…28e8",
-   "edad_h": 2.8,
-   "transferencias": 740,
-   "transferencias_6h": 657,
-   "tenedores": 23,
-   "top10_pct": 54.0,
+   "token": "0x647717e509983c2f95c7cf60af8dd2ec4a4c856c",
+   "simbolo": "VINE",
+   "nombre": "Vine Coin",
+   "launchpad": "0xc262…6823",
+   "edad_h": 0.3,
+   "transferencias": 1095,
+   "transferencias_6h": 1021,
+   "tenedores": 22,
+   "top10_pct": 50.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.4,
+   "sin_movimiento_h": 0.1,
+   "senales": []
+  },
+  {
+   "token": "0xcd7f2b89615646e0636e7472d509d2dafeee99b9",
+   "simbolo": "SNAPCHAT",
+   "nombre": "snapchat coin",
+   "launchpad": "0x3058…96e4",
+   "edad_h": 0.2,
+   "transferencias": 984,
+   "transferencias_6h": 871,
+   "tenedores": 27,
+   "top10_pct": 99.9,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0xd3bc7a05f79be27af240fdf2161e6ec105049063",
+   "simbolo": "XMONEY",
+   "nombre": "XMONEY",
+   "launchpad": "0xe6a2…9d3b",
+   "edad_h": 0.5,
+   "transferencias": 915,
+   "transferencias_6h": 841,
+   "tenedores": 21,
+   "top10_pct": 50.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
+   "senales": []
+  },
+  {
+   "token": "0x13dccdb991b8073c862c834f50ca6ff245e805c4",
+   "simbolo": "Claude AI",
+   "nombre": "Claude | Official",
+   "launchpad": "0x0dfd…65be",
+   "edad_h": 1.8,
+   "transferencias": 940,
+   "transferencias_6h": 825,
+   "tenedores": 22,
+   "top10_pct": 50.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 1.5,
    "senales": [
     "inactive"
    ]
   },
   {
-   "token": "0xd0d7f581d3e5d28fe43603e672d85b23b0340fba",
-   "simbolo": "Coca-Cola",
-   "nombre": "CocaCola | Offical",
-   "launchpad": "0x52ea…cc49",
-   "edad_h": 2.8,
-   "transferencias": 765,
-   "transferencias_6h": 657,
+   "token": "0xf35284bdb45b4fd90f3eca9ef4b003577d52cef1",
+   "simbolo": "HYLQ",
+   "nombre": "Hylq",
+   "launchpad": "0xb6be…5fb2",
+   "edad_h": 3.3,
+   "transferencias": 896,
+   "transferencias_6h": 820,
+   "tenedores": 23,
+   "top10_pct": 47.4,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 2.9,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xbc34bbb440defcc7d65e3a90bc67139dfabf8709",
+   "simbolo": "SPOTIFY",
+   "nombre": "SPOTIFY CTO",
+   "launchpad": "0xb12d…a100",
+   "edad_h": 0.9,
+   "transferencias": 867,
+   "transferencias_6h": 760,
    "tenedores": 24,
-   "top10_pct": 62.7,
+   "top10_pct": 71.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.8,
+   "sin_movimiento_h": 0.6,
    "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0xd2a557a0db5a586e460aac361af32e34cf6f7e0c",
+   "simbolo": "CWF",
+   "nombre": "CAT WIF FRIES",
+   "launchpad": "0x87ee…33d9",
+   "edad_h": 3.5,
+   "transferencias": 814,
+   "transferencias_6h": 735,
+   "tenedores": 24,
+   "top10_pct": 75.5,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 3.1,
+   "senales": [
+    "concentrated",
     "inactive"
    ]
   },
   {
-   "token": "0x6d526215a6a43be07f3dfdaa7daf89eb62e749bf",
-   "simbolo": "OPENAI",
-   "nombre": "OpenAI PreStocks",
-   "launchpad": "0xca7f…67d9",
-   "edad_h": 2.7,
-   "transferencias": 693,
-   "transferencias_6h": 604,
-   "tenedores": 25,
-   "top10_pct": 59.1,
+   "token": "0x47792d119a6e03ae3db8e89eeae12822a88f8c54",
+   "simbolo": "PEW",
+   "nombre": "PewDiePie",
+   "launchpad": "0xf86d…cf01",
+   "edad_h": 0.6,
+   "transferencias": 806,
+   "transferencias_6h": 707,
+   "tenedores": 21,
+   "top10_pct": 50.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.3,
-   "senales": [
-    "inactive"
-   ]
+   "sin_movimiento_h": 0.4,
+   "senales": []
   },
   {
-   "token": "0x005acf6cf649f20e9b47223481e41ee7ed671a98",
-   "simbolo": "$KROMI",
-   "nombre": "KuromiCoin",
-   "launchpad": "0xf9e7…2f42",
-   "edad_h": 4.0,
-   "transferencias": 659,
-   "transferencias_6h": 574,
+   "token": "0x70e14a99df858dab8ef61c753fed19e939e4f173",
+   "simbolo": "twttr",
+   "nombre": "twttr",
+   "launchpad": "0x9d35…9774",
+   "edad_h": 4.9,
+   "transferencias": 800,
+   "transferencias_6h": 705,
    "tenedores": 23,
-   "top10_pct": 68.9,
+   "top10_pct": 50.9,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.5,
+   "sin_movimiento_h": 4.3,
    "senales": [
     "inactive"
    ]
