@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-30 17:48",
+ "actualizado_utc": "2026-12-30 18:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 789,
+  "lanzamientos_24h": 786,
   "activos_ahora": 2,
   "nunca_operados_24h_pct": 39.1,
   "creadores_en_serie_7d": 565,
   "pct_lanzamientos_de_creadores_en_serie_7d": 67.5,
-  "lanzamientos_7d": 15865,
+  "lanzamientos_7d": 15872,
   "ultimo_dia": {
    "dia": "2026-12-28",
    "lanzamientos": 2201,
@@ -172,13 +172,13 @@
    "simbolo": "Pingu",
    "nombre": "Pingu",
    "launchpad": "0xee03…7145",
-   "edad_h": 6.0,
+   "edad_h": 6.2,
    "transferencias": 1596,
    "transferencias_6h": 1526,
    "tenedores": 21,
    "top10_pct": 52.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.9,
+   "sin_movimiento_h": 6.3,
    "senales": [
     "inactive"
    ]
@@ -188,13 +188,13 @@
    "simbolo": "PRRO",
    "nombre": "Pororo",
    "launchpad": "0xe984…67fd",
-   "edad_h": 6.2,
+   "edad_h": 6.4,
    "transferencias": 1279,
    "transferencias_6h": 1214,
    "tenedores": 21,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.2,
+   "sin_movimiento_h": 6.6,
    "senales": [
     "inactive"
    ]
@@ -204,13 +204,13 @@
    "simbolo": "Cupsey",
    "nombre": "Cupsey",
    "launchpad": "Eleos",
-   "edad_h": 5.6,
+   "edad_h": 5.8,
    "transferencias": 1279,
    "transferencias_6h": 1211,
    "tenedores": 19,
    "top10_pct": 55.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.4,
+   "sin_movimiento_h": 5.8,
    "senales": [
     "inactive"
    ]
@@ -220,43 +220,11 @@
    "simbolo": "WhatsApp",
    "nombre": "WhatsApp Coin",
    "launchpad": "0x5342…4b64",
-   "edad_h": 4.5,
+   "edad_h": 4.7,
    "transferencias": 1276,
    "transferencias_6h": 1184,
    "tenedores": 24,
    "top10_pct": 50.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.6,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x30f1c8c3b063c918cf1964dee70364c583e66881",
-   "simbolo": "2026",
-   "nombre": "Last Coin To 100M In 2026",
-   "launchpad": "Eleos",
-   "edad_h": 0.6,
-   "transferencias": 1256,
-   "transferencias_6h": 1179,
-   "tenedores": 19,
-   "top10_pct": 98.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": [
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0xd2cee942bc8ab42e7087d832b0aca3fd57a85b06",
-   "simbolo": "ChatGPT",
-   "nombre": "ChatGPT",
-   "launchpad": "0xe755…d993",
-   "edad_h": 4.7,
-   "transferencias": 1194,
-   "transferencias_6h": 1127,
-   "tenedores": 21,
-   "top10_pct": 51.0,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 4.9,
    "senales": [
@@ -264,31 +232,33 @@
    ]
   },
   {
-   "token": "0x85693433f396aef738dfd1bc8a5d7bde68a2e36c",
-   "simbolo": "fomo",
-   "nombre": "Fomofamily | Official Team",
-   "launchpad": "Eleos",
-   "edad_h": 0.2,
-   "transferencias": 1149,
-   "transferencias_6h": 1081,
-   "tenedores": 138,
-   "top10_pct": 26.9,
+   "token": "0xd2cee942bc8ab42e7087d832b0aca3fd57a85b06",
+   "simbolo": "ChatGPT",
+   "nombre": "ChatGPT",
+   "launchpad": "0xe755…d993",
+   "edad_h": 4.9,
+   "transferencias": 1194,
+   "transferencias_6h": 1127,
+   "tenedores": 21,
+   "top10_pct": 51.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": []
+   "sin_movimiento_h": 5.2,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0x930d3667ddbbe313cf6fb4644a30077cdec09f1d",
    "simbolo": "HAILEY",
    "nombre": "Emilia Hailey",
    "launchpad": "0xaa6e…d432",
-   "edad_h": 6.1,
+   "edad_h": 6.4,
    "transferencias": 1202,
    "transferencias_6h": 1062,
    "tenedores": 22,
    "top10_pct": 50.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.4,
+   "sin_movimiento_h": 1.6,
    "senales": [
     "inactive"
    ]
@@ -298,13 +268,13 @@
    "simbolo": "Cupsey",
    "nombre": "Cupsey",
    "launchpad": "Eleos",
-   "edad_h": 4.1,
+   "edad_h": 4.3,
    "transferencias": 1117,
    "transferencias_6h": 1051,
    "tenedores": 19,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.1,
+   "sin_movimiento_h": 4.4,
    "senales": [
     "inactive"
    ]
@@ -314,13 +284,13 @@
    "simbolo": "TOMCAT",
    "nombre": "tomcat",
    "launchpad": "0x6c35…54b9",
-   "edad_h": 4.0,
+   "edad_h": 4.3,
    "transferencias": 1125,
    "transferencias_6h": 1033,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.0,
+   "sin_movimiento_h": 4.3,
    "senales": [
     "inactive"
    ]
@@ -330,13 +300,13 @@
    "simbolo": "X-Grok",
    "nombre": "Grok | Official Team",
    "launchpad": "Eleos",
-   "edad_h": 6.5,
+   "edad_h": 6.7,
    "transferencias": 1097,
    "transferencias_6h": 1021,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.4,
+   "sin_movimiento_h": 6.8,
    "senales": [
     "inactive"
    ]
@@ -346,13 +316,13 @@
    "simbolo": "X-Grok",
    "nombre": "Grok | Official Team",
    "launchpad": "Eleos",
-   "edad_h": 4.8,
+   "edad_h": 5.0,
    "transferencias": 1068,
    "transferencias_6h": 1002,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.9,
+   "sin_movimiento_h": 5.3,
    "senales": [
     "inactive"
    ]
@@ -362,13 +332,13 @@
    "simbolo": "2026",
    "nombre": "Last Coin To 100M In 2026",
    "launchpad": "Eleos",
-   "edad_h": 5.3,
+   "edad_h": 5.6,
    "transferencias": 1062,
    "transferencias_6h": 991,
    "tenedores": 21,
    "top10_pct": 94.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.4,
+   "sin_movimiento_h": 5.7,
    "senales": [
     "concentrated",
     "inactive"
@@ -379,13 +349,13 @@
    "simbolo": "SATOSHI",
    "nombre": "SATOSHI NAKAMOTO",
    "launchpad": "Eleos",
-   "edad_h": 6.8,
+   "edad_h": 7.0,
    "transferencias": 1054,
    "transferencias_6h": 983,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 6.7,
+   "sin_movimiento_h": 7.0,
    "senales": [
     "inactive"
    ]
@@ -395,15 +365,47 @@
    "simbolo": "TINDER",
    "nombre": "Tinder",
    "launchpad": "0xf481…bde7",
-   "edad_h": 13.0,
+   "edad_h": 13.2,
    "transferencias": 1082,
    "transferencias_6h": 977,
    "tenedores": 23,
    "top10_pct": 99.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 7.9,
+   "sin_movimiento_h": 8.3,
    "senales": [
     "concentrated",
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xd1cc699e80ada9fbc507bfab9045ce28ab703326",
+   "simbolo": "LONGCAT",
+   "nombre": "LONGCAT",
+   "launchpad": "0xa87d…f734",
+   "edad_h": 13.3,
+   "transferencias": 1046,
+   "transferencias_6h": 965,
+   "tenedores": 21,
+   "top10_pct": 51.5,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 13.1,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x2a107b51a37a903f0158d96c71f5925c8295f159",
+   "simbolo": "PUMPBDAY",
+   "nombre": "OFFICIAL PUMP BIRTHDAY",
+   "launchpad": "Eleos",
+   "edad_h": 13.4,
+   "transferencias": 994,
+   "transferencias_6h": 934,
+   "tenedores": 18,
+   "top10_pct": 58.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 13.3,
+   "senales": [
     "inactive"
    ]
   }
