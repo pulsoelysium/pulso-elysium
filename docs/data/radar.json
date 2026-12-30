@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-30 07:01",
+ "actualizado_utc": "2026-12-30 08:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 960,
-  "activos_ahora": 0,
-  "nunca_operados_24h_pct": 47.2,
+  "lanzamientos_24h": 939,
+  "activos_ahora": 1,
+  "nunca_operados_24h_pct": 47.0,
   "creadores_en_serie_7d": 576,
   "pct_lanzamientos_de_creadores_en_serie_7d": 67.9,
-  "lanzamientos_7d": 15850,
+  "lanzamientos_7d": 15885,
   "ultimo_dia": {
    "dia": "2026-12-28",
    "lanzamientos": 2201,
@@ -172,29 +172,71 @@
    "simbolo": "VINE",
    "nombre": "Vine Coin",
    "launchpad": "0x0c8b…e794",
-   "edad_h": 1.9,
+   "edad_h": 2.9,
    "transferencias": 1287,
    "transferencias_6h": 1192,
    "tenedores": 21,
    "top10_pct": 52.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.9,
+   "sin_movimiento_h": 2.9,
    "senales": [
     "inactive"
    ]
+  },
+  {
+   "token": "0xc6c43a2d2b71c6b611c2572d10d6de3452feb3f2",
+   "simbolo": "Mr Beast",
+   "nombre": "Mr Beast | Official Team",
+   "launchpad": "Eleos",
+   "edad_h": 1.0,
+   "transferencias": 1248,
+   "transferencias_6h": 1186,
+   "tenedores": 19,
+   "top10_pct": 55.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.5,
+   "senales": []
+  },
+  {
+   "token": "0xce4d76055bcade3eea50500297e592c25b2ad9f9",
+   "simbolo": "AMANDA",
+   "nombre": "The Claudemother",
+   "launchpad": "0xe8dd…4346",
+   "edad_h": 0.5,
+   "transferencias": 1101,
+   "transferencias_6h": 1017,
+   "tenedores": 22,
+   "top10_pct": 49.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
+   "senales": []
+  },
+  {
+   "token": "0x1e6ae27b9d9ce5ac7a7e8b929425376993815adf",
+   "simbolo": "Cupsey",
+   "nombre": "Cupsey",
+   "launchpad": "Eleos",
+   "edad_h": 0.5,
+   "transferencias": 1085,
+   "transferencias_6h": 1015,
+   "tenedores": 19,
+   "top10_pct": 57.4,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
+   "senales": []
   },
   {
    "token": "0xb690e39d4b5eba84bb2bf5bdb7c11808e2794e38",
    "simbolo": "TINDER",
    "nombre": "Tinder",
    "launchpad": "0xf481…bde7",
-   "edad_h": 2.2,
+   "edad_h": 3.2,
    "transferencias": 1075,
    "transferencias_6h": 981,
    "tenedores": 23,
    "top10_pct": 82.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.2,
+   "sin_movimiento_h": 3.2,
    "senales": [
     "concentrated",
     "inactive"
@@ -205,13 +247,13 @@
    "simbolo": "LONGCAT",
    "nombre": "LONGCAT",
    "launchpad": "0xa87d…f734",
-   "edad_h": 2.3,
+   "edad_h": 3.3,
    "transferencias": 1046,
    "transferencias_6h": 965,
    "tenedores": 21,
    "top10_pct": 51.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.3,
+   "sin_movimiento_h": 3.3,
    "senales": [
     "inactive"
    ]
@@ -221,29 +263,43 @@
    "simbolo": "PUMPBDAY",
    "nombre": "OFFICIAL PUMP BIRTHDAY",
    "launchpad": "Eleos",
-   "edad_h": 2.4,
+   "edad_h": 3.4,
    "transferencias": 994,
    "transferencias_6h": 934,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.4,
+   "sin_movimiento_h": 3.4,
    "senales": [
     "inactive"
    ]
+  },
+  {
+   "token": "0x606cf4be44483321bd6928d97d885c3728c5a518",
+   "simbolo": "SNAPCHAT",
+   "nombre": "snapchat coin",
+   "launchpad": "0x6fb8…59d9",
+   "edad_h": 0.9,
+   "transferencias": 978,
+   "transferencias_6h": 916,
+   "tenedores": 20,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.7,
+   "senales": []
   },
   {
    "token": "0x683009aa8b570642108d1539da6f407bc293106e",
    "simbolo": "½",
    "nombre": "halfminds",
    "launchpad": "0x79c1…1492",
-   "edad_h": 1.8,
+   "edad_h": 2.8,
    "transferencias": 1006,
    "transferencias_6h": 897,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.8,
+   "sin_movimiento_h": 2.8,
    "senales": [
     "inactive"
    ]
@@ -253,29 +309,71 @@
    "simbolo": "MOLLOP",
    "nombre": "Mollop",
    "launchpad": "0x3d39…0d88",
-   "edad_h": 1.6,
+   "edad_h": 2.6,
    "transferencias": 987,
    "transferencias_6h": 885,
    "tenedores": 24,
    "top10_pct": 48.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.5,
+   "sin_movimiento_h": 2.5,
    "senales": [
     "inactive"
    ]
+  },
+  {
+   "token": "0x1df99b1eae5008a48c14c26b5743fc6d8f54af3b",
+   "simbolo": "PUMPBDAY",
+   "nombre": "OFFICIAL PUMP BIRTHDAY",
+   "launchpad": "Eleos",
+   "edad_h": 0.7,
+   "transferencias": 936,
+   "transferencias_6h": 874,
+   "tenedores": 20,
+   "top10_pct": 58.4,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.4,
+   "senales": []
+  },
+  {
+   "token": "0x0e0cccee1f60488a57268f6dae0aa750c124eb68",
+   "simbolo": "USEDGTR",
+   "nombre": "A Gently Used 2021 Nissan GT-R",
+   "launchpad": "0xd894…e22a",
+   "edad_h": 0.7,
+   "transferencias": 961,
+   "transferencias_6h": 848,
+   "tenedores": 22,
+   "top10_pct": 51.5,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
+   "senales": []
+  },
+  {
+   "token": "0x2b278e2de8fe28aa6cb43d257e5e4f4035df7053",
+   "simbolo": "DUOLINGO",
+   "nombre": "duolingo",
+   "launchpad": "0x0027…a116",
+   "edad_h": 0.3,
+   "transferencias": 909,
+   "transferencias_6h": 833,
+   "tenedores": 21,
+   "top10_pct": 59.1,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.2,
+   "senales": []
   },
   {
    "token": "0x4ffbc80ca22a57ba16ceb1000e8dc2ee832ea515",
    "simbolo": "X-Grok",
    "nombre": "Grok | Official Team",
    "launchpad": "Eleos",
-   "edad_h": 1.7,
+   "edad_h": 2.7,
    "transferencias": 900,
    "transferencias_6h": 828,
    "tenedores": 20,
    "top10_pct": 60.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.6,
+   "sin_movimiento_h": 2.6,
    "senales": [
     "inactive"
    ]
@@ -285,128 +383,14 @@
    "simbolo": "WIKIPEDIA",
    "nombre": "Wikipedia",
    "launchpad": "0x0e15…fd8c",
-   "edad_h": 1.4,
+   "edad_h": 2.4,
    "transferencias": 896,
    "transferencias_6h": 825,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.4,
+   "sin_movimiento_h": 2.4,
    "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x388487027df909d169a2aada188239b32ee0a0b4",
-   "simbolo": "BENTO",
-   "nombre": "bento",
-   "launchpad": "0xaef9…35b6",
-   "edad_h": 1.4,
-   "transferencias": 891,
-   "transferencias_6h": 794,
-   "tenedores": 24,
-   "top10_pct": 96.7,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.3,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x06c68d6ac3424290e4894cbb890d37ae46a35d1b",
-   "simbolo": "Max",
-   "nombre": "Pope Leo XIV Dog",
-   "launchpad": "0x083f…1fea",
-   "edad_h": 1.2,
-   "transferencias": 840,
-   "transferencias_6h": 756,
-   "tenedores": 23,
-   "top10_pct": 59.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
-   "senales": []
-  },
-  {
-   "token": "0x67c5ad018e1d60a84306cbb0420dc396a6d51621",
-   "simbolo": "SATOSHI",
-   "nombre": "SATOSHI NAKAMOTO",
-   "launchpad": "Eleos",
-   "edad_h": 1.9,
-   "transferencias": 811,
-   "transferencias_6h": 742,
-   "tenedores": 18,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.0,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xdcb1bd635bffcb2d31aadabcac76b900b6f1afd8",
-   "simbolo": "TOMCAT",
-   "nombre": "tomcat",
-   "launchpad": "0x1ba4…abfe",
-   "edad_h": 1.7,
-   "transferencias": 821,
-   "transferencias_6h": 738,
-   "tenedores": 23,
-   "top10_pct": 70.7,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.6,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xe783dea42ea060d25dfc94e6753a7f0fe32739d9",
-   "simbolo": "2027",
-   "nombre": "Live Until 2027",
-   "launchpad": "Eleos",
-   "edad_h": 1.4,
-   "transferencias": 795,
-   "transferencias_6h": 736,
-   "tenedores": 19,
-   "top10_pct": 60.4,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.3,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xdb9d0373c20b318b86d700f4adf29fd146688bfa",
-   "simbolo": "PUMP2",
-   "nombre": "Project PUMP2",
-   "launchpad": "0xbf15…f37a",
-   "edad_h": 1.2,
-   "transferencias": 755,
-   "transferencias_6h": 669,
-   "tenedores": 23,
-   "top10_pct": 93.9,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.1,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x19a89d9d7cbac9fd3965d2e873875ad4954d72dc",
-   "simbolo": "Mr Beast",
-   "nombre": "Mr Beast | Official Team",
-   "launchpad": "Eleos",
-   "edad_h": 1.2,
-   "transferencias": 705,
-   "transferencias_6h": 623,
-   "tenedores": 19,
-   "top10_pct": 74.3,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.2,
-   "senales": [
-    "concentrated",
     "inactive"
    ]
   }
