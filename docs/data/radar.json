@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-30 05:01",
+ "actualizado_utc": "2026-12-30 06:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 953,
+  "lanzamientos_24h": 964,
   "activos_ahora": 0,
-  "nunca_operados_24h_pct": 46.1,
+  "nunca_operados_24h_pct": 46.7,
   "creadores_en_serie_7d": 576,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 68.1,
-  "lanzamientos_7d": 15750,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 68.0,
+  "lanzamientos_7d": 15809,
   "ultimo_dia": {
    "dia": "2026-12-28",
    "lanzamientos": 2201,
@@ -168,19 +168,34 @@
  ],
  "tokens": [
   {
+   "token": "0xcd629680dbbdfa0091f32784f387b4121196e238",
+   "simbolo": "VINE",
+   "nombre": "Vine Coin",
+   "launchpad": "0x0c8b…e794",
+   "edad_h": 0.9,
+   "transferencias": 1287,
+   "transferencias_6h": 1192,
+   "tenedores": 21,
+   "top10_pct": 52.5,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.8,
+   "senales": []
+  },
+  {
    "token": "0xb690e39d4b5eba84bb2bf5bdb7c11808e2794e38",
    "simbolo": "TINDER",
    "nombre": "Tinder",
    "launchpad": "0xf481…bde7",
-   "edad_h": 0.2,
-   "transferencias": 1069,
-   "transferencias_6h": 977,
-   "tenedores": 27,
-   "top10_pct": 99.9,
+   "edad_h": 1.2,
+   "transferencias": 1075,
+   "transferencias_6h": 981,
+   "tenedores": 23,
+   "top10_pct": 82.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
+   "sin_movimiento_h": 1.1,
    "senales": [
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -188,204 +203,196 @@
    "simbolo": "LONGCAT",
    "nombre": "LONGCAT",
    "launchpad": "0xa87d…f734",
-   "edad_h": 0.3,
+   "edad_h": 1.3,
    "transferencias": 1046,
    "transferencias_6h": 965,
    "tenedores": 21,
    "top10_pct": 51.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": []
+   "sin_movimiento_h": 1.2,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0x2a107b51a37a903f0158d96c71f5925c8295f159",
    "simbolo": "PUMPBDAY",
    "nombre": "OFFICIAL PUMP BIRTHDAY",
    "launchpad": "Eleos",
-   "edad_h": 0.4,
+   "edad_h": 1.4,
    "transferencias": 994,
    "transferencias_6h": 934,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
-   "senales": []
+   "sin_movimiento_h": 1.3,
+   "senales": [
+    "inactive"
+   ]
   },
   {
-   "token": "0xdc3f080470eb5e5d83f1203c5e9ad74783c1ade7",
-   "simbolo": "2027",
-   "nombre": "Live Until 2027",
-   "launchpad": "Eleos",
+   "token": "0x683009aa8b570642108d1539da6f407bc293106e",
+   "simbolo": "½",
+   "nombre": "halfminds",
+   "launchpad": "0x79c1…1492",
    "edad_h": 0.8,
-   "transferencias": 687,
-   "transferencias_6h": 611,
-   "tenedores": 21,
-   "top10_pct": 58.1,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.5,
-   "senales": []
-  },
-  {
-   "token": "0x51d193e8b2279472f4abe0e72fe091486dcbf822",
-   "simbolo": "Mr Beast",
-   "nombre": "Mr Beast | Official Team",
-   "launchpad": "Eleos",
-   "edad_h": 0.5,
-   "transferencias": 674,
-   "transferencias_6h": 601,
+   "transferencias": 1006,
+   "transferencias_6h": 897,
    "tenedores": 20,
-   "top10_pct": 59.3,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
-   "senales": []
-  },
-  {
-   "token": "0x8f5a7c1b6431c2265540b0bda705e20f3dd417ab",
-   "simbolo": "ye",
-   "nombre": "kanye",
-   "launchpad": "Eleos",
-   "edad_h": 0.7,
-   "transferencias": 645,
-   "transferencias_6h": 570,
-   "tenedores": 18,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
-   "senales": []
-  },
-  {
-   "token": "0x562669ee9fa16718a778e8ae2bd9e779c4a45ec8",
-   "simbolo": "SOLC",
-   "nombre": "Solana Classic",
-   "launchpad": "Eleos",
-   "edad_h": 0.9,
-   "transferencias": 508,
-   "transferencias_6h": 448,
-   "tenedores": 18,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.6,
-   "senales": []
-  },
-  {
-   "token": "0xc08750e4890ec5ac7096bd3454dd56f46b2fb112",
-   "simbolo": "2026",
-   "nombre": "Last Coin To 100M In 2026",
-   "launchpad": "Eleos",
-   "edad_h": 0.2,
-   "transferencias": 451,
-   "transferencias_6h": 389,
-   "tenedores": 20,
-   "top10_pct": 99.7,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
-   "senales": [
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0xf7cf70986cde79691092771d660c17d2a6db56e0",
-   "simbolo": "Cupsey",
-   "nombre": "Cupsey",
-   "launchpad": "Eleos",
-   "edad_h": 0.2,
-   "transferencias": 384,
-   "transferencias_6h": 325,
-   "tenedores": 19,
-   "top10_pct": 77.2,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
-   "senales": [
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0x7b8fb005ac0aa60568d386e60e421e1cbfc76e7c",
-   "simbolo": "SOLC",
-   "nombre": "Solana Classic",
-   "launchpad": "Eleos",
-   "edad_h": 0.1,
-   "transferencias": 285,
-   "transferencias_6h": 226,
-   "tenedores": 138,
-   "top10_pct": 27.2,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": []
-  },
-  {
-   "token": "0x11fcbb0f82cfa733f18c8e5f793257b6f02d3280",
-   "simbolo": "2026",
-   "nombre": "Last Coin To 100M In 2026",
-   "launchpad": "Eleos",
-   "edad_h": 1.0,
-   "transferencias": 274,
-   "transferencias_6h": 215,
-   "tenedores": 19,
-   "top10_pct": 65.9,
+   "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.7,
    "senales": []
   },
   {
-   "token": "0x5ffb7dc8e8d06c9bfbf04c0ae1f195350eea6b18",
-   "simbolo": "CORPUS",
-   "nombre": "Corpus",
-   "launchpad": "0x3f80…3e05",
-   "edad_h": 0.0,
-   "transferencias": 178,
-   "transferencias_6h": 116,
-   "tenedores": 125,
-   "top10_pct": 25.6,
+   "token": "0x1a9df3154daa4c505905dd8f3ac193faa3884f1c",
+   "simbolo": "MOLLOP",
+   "nombre": "Mollop",
+   "launchpad": "0x3d39…0d88",
+   "edad_h": 0.6,
+   "transferencias": 987,
+   "transferencias_6h": 885,
+   "tenedores": 24,
+   "top10_pct": 48.4,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.4,
+   "senales": []
+  },
+  {
+   "token": "0x4ffbc80ca22a57ba16ceb1000e8dc2ee832ea515",
+   "simbolo": "X-Grok",
+   "nombre": "Grok | Official Team",
+   "launchpad": "Eleos",
+   "edad_h": 0.7,
+   "transferencias": 900,
+   "transferencias_6h": 828,
+   "tenedores": 20,
+   "top10_pct": 60.7,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.5,
+   "senales": []
+  },
+  {
+   "token": "0xf8233fc7c059bd3862bfb7a81557a8fbbe86bc8e",
+   "simbolo": "WIKIPEDIA",
+   "nombre": "Wikipedia",
+   "launchpad": "0x0e15…fd8c",
+   "edad_h": 0.4,
+   "transferencias": 896,
+   "transferencias_6h": 825,
+   "tenedores": 20,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
+   "senales": []
+  },
+  {
+   "token": "0x388487027df909d169a2aada188239b32ee0a0b4",
+   "simbolo": "BENTO",
+   "nombre": "bento",
+   "launchpad": "0xaef9…35b6",
+   "edad_h": 0.4,
+   "transferencias": 891,
+   "transferencias_6h": 794,
+   "tenedores": 24,
+   "top10_pct": 96.7,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.2,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x06c68d6ac3424290e4894cbb890d37ae46a35d1b",
+   "simbolo": "Max",
+   "nombre": "Pope Leo XIV Dog",
+   "launchpad": "0x083f…1fea",
+   "edad_h": 0.2,
+   "transferencias": 838,
+   "transferencias_6h": 756,
+   "tenedores": 24,
+   "top10_pct": 70.4,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.0,
-   "senales": []
-  },
-  {
-   "token": "0xdd89f59ab2b3d2645c0e7c01950c5a666a4a19d8",
-   "simbolo": "MONKEYTXT",
-   "nombre": "monkey.txt",
-   "launchpad": "Montra",
-   "edad_h": 0.5,
-   "transferencias": 8,
-   "transferencias_6h": 3,
-   "tenedores": 1,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 24,
-   "sin_movimiento_h": 0.3,
    "senales": [
-    "serial_creator"
+    "concentrated"
    ]
   },
   {
-   "token": "0x8bc3c99a490a737c8aa71dbe99eb3a69554bcccc",
-   "simbolo": "MAGMA",
-   "nombre": "Magma Protocol",
-   "launchpad": "0xca11…ca16",
-   "edad_h": 0.4,
-   "transferencias": 8,
-   "transferencias_6h": 3,
-   "tenedores": 2,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 207,
-   "sin_movimiento_h": 0.3,
-   "senales": [
-    "serial_creator"
-   ]
-  },
-  {
-   "token": "0x756e0182f8a5cb5e2a7e13075a02fef38eafa81c",
-   "simbolo": "PISTACIO",
-   "nombre": "Pistacio",
-   "launchpad": "0xeaa5…d006",
-   "edad_h": 3.0,
-   "transferencias": 345,
-   "transferencias_6h": 2,
-   "tenedores": 21,
-   "top10_pct": 62.4,
+   "token": "0x67c5ad018e1d60a84306cbb0420dc396a6d51621",
+   "simbolo": "SATOSHI",
+   "nombre": "SATOSHI NAKAMOTO",
+   "launchpad": "Eleos",
+   "edad_h": 0.9,
+   "transferencias": 811,
+   "transferencias_6h": 742,
+   "tenedores": 18,
+   "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
+   "sin_movimiento_h": 0.9,
    "senales": []
+  },
+  {
+   "token": "0xdcb1bd635bffcb2d31aadabcac76b900b6f1afd8",
+   "simbolo": "TOMCAT",
+   "nombre": "tomcat",
+   "launchpad": "0x1ba4…abfe",
+   "edad_h": 0.7,
+   "transferencias": 821,
+   "transferencias_6h": 738,
+   "tenedores": 23,
+   "top10_pct": 70.7,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.5,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0xe783dea42ea060d25dfc94e6753a7f0fe32739d9",
+   "simbolo": "2027",
+   "nombre": "Live Until 2027",
+   "launchpad": "Eleos",
+   "edad_h": 0.4,
+   "transferencias": 795,
+   "transferencias_6h": 736,
+   "tenedores": 19,
+   "top10_pct": 60.4,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.2,
+   "senales": []
+  },
+  {
+   "token": "0xdb9d0373c20b318b86d700f4adf29fd146688bfa",
+   "simbolo": "PUMP2",
+   "nombre": "Project PUMP2",
+   "launchpad": "0xbf15…f37a",
+   "edad_h": 0.2,
+   "transferencias": 755,
+   "transferencias_6h": 669,
+   "tenedores": 23,
+   "top10_pct": 93.9,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x19a89d9d7cbac9fd3965d2e873875ad4954d72dc",
+   "simbolo": "Mr Beast",
+   "nombre": "Mr Beast | Official Team",
+   "launchpad": "Eleos",
+   "edad_h": 0.2,
+   "transferencias": 705,
+   "transferencias_6h": 623,
+   "tenedores": 19,
+   "top10_pct": 74.3,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "concentrated"
+   ]
   }
  ]
 }
