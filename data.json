@@ -505,11 +505,11 @@
    "whype_supply": 70319.2099470202
   },
   "2026-12-30": {
-   "block": 33488278,
+   "block": 33502051,
    "closed": false,
-   "fees_cum_hype": 0.7951638668262162,
-   "usdc_supply": 6426550.465151,
-   "whype_supply": 70991.74219429061
+   "fees_cum_hype": 1.1567629568966842,
+   "usdc_supply": 6429043.965151,
+   "whype_supply": 70945.27296577112
   }
  },
  "snapshots": [
@@ -64919,10 +64919,66 @@
      "vol_24h": 83781
     }
    ]
+  },
+  {
+   "ts": 1798632075,
+   "block": 33502051,
+   "fee_account": "0x9b36ec4b5cff5f036f29bba2a493dd9204cc3570",
+   "gas_gwei": 0.5,
+   "block_time_s": 0.2146,
+   "bridge_hype": 416358.9016734999,
+   "rollup": {
+    "validators": 1,
+    "whitelist_enabled": true,
+    "confirm_period_blocks": 86400,
+    "paused": false,
+    "batches": 4925,
+    "upgrade_multisig": true,
+    "upgrade_threshold": 4,
+    "upgrade_owners": 11
+   },
+   "hype_usd": 64.8986568,
+   "kntq_usd": 0.17412298667585555,
+   "tvl_usd": 17698539.197831187,
+   "dex_24h_usd": 15446526.879999999,
+   "dex_by_protocol": [
+    {
+     "name": "Aero Slipstream",
+     "vol_24h": 5438509
+    },
+    {
+     "name": "Metric V1",
+     "vol_24h": 4006114
+    },
+    {
+     "name": "Uniswap V4",
+     "vol_24h": 3295591
+    },
+    {
+     "name": "HERMES",
+     "vol_24h": 1632195
+    },
+    {
+     "name": "Ramses CL V2",
+     "vol_24h": 1521538
+    },
+    {
+     "name": "nest AVR",
+     "vol_24h": 682509
+    },
+    {
+     "name": "Ramses DLMM",
+     "vol_24h": 90977
+    },
+    {
+     "name": "Uniswap V3",
+     "vol_24h": 69033
+    }
+   ]
   }
  ],
  "withdrawals": {
-  "last_block": 33488278,
+  "last_block": 33502051,
   "by_day": {
    "2026-10-21": {
     "count": 3,
@@ -65349,7 +65405,7 @@
    "2026-12-27": 15323790,
    "2026-12-28": 14956259,
    "2026-12-29": 18841060,
-   "2026-12-30": 17635147
+   "2026-12-30": 17632601
   },
   "llama_app_fees_by_day": {
    "2026-10-24": 760,
@@ -65419,11 +65475,11 @@
    "2026-12-27": 16858.35,
    "2026-12-28": 21336.100000000002,
    "2026-12-29": 25261.01,
-   "2026-12-30": 25655.21
+   "2026-12-30": 25736.420000000006
   }
  },
  "meta": {
-  "updated_ts": 1798628482,
+  "updated_ts": 1798632075,
   "genesis_day": "2026-10-19",
   "public_mainnet_day": "2026-11-09",
   "kntq_unlock": {
