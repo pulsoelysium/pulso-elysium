@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-30 06:01",
+ "actualizado_utc": "2026-12-30 07:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 964,
+  "lanzamientos_24h": 960,
   "activos_ahora": 0,
-  "nunca_operados_24h_pct": 46.7,
+  "nunca_operados_24h_pct": 47.2,
   "creadores_en_serie_7d": 576,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 68.0,
-  "lanzamientos_7d": 15809,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 67.9,
+  "lanzamientos_7d": 15850,
   "ultimo_dia": {
    "dia": "2026-12-28",
    "lanzamientos": 2201,
@@ -172,27 +172,29 @@
    "simbolo": "VINE",
    "nombre": "Vine Coin",
    "launchpad": "0x0c8b…e794",
-   "edad_h": 0.9,
+   "edad_h": 1.9,
    "transferencias": 1287,
    "transferencias_6h": 1192,
    "tenedores": 21,
    "top10_pct": 52.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
-   "senales": []
+   "sin_movimiento_h": 1.9,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0xb690e39d4b5eba84bb2bf5bdb7c11808e2794e38",
    "simbolo": "TINDER",
    "nombre": "Tinder",
    "launchpad": "0xf481…bde7",
-   "edad_h": 1.2,
+   "edad_h": 2.2,
    "transferencias": 1075,
    "transferencias_6h": 981,
    "tenedores": 23,
    "top10_pct": 82.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.1,
+   "sin_movimiento_h": 2.2,
    "senales": [
     "concentrated",
     "inactive"
@@ -203,13 +205,13 @@
    "simbolo": "LONGCAT",
    "nombre": "LONGCAT",
    "launchpad": "0xa87d…f734",
-   "edad_h": 1.3,
+   "edad_h": 2.3,
    "transferencias": 1046,
    "transferencias_6h": 965,
    "tenedores": 21,
    "top10_pct": 51.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.2,
+   "sin_movimiento_h": 2.3,
    "senales": [
     "inactive"
    ]
@@ -219,13 +221,13 @@
    "simbolo": "PUMPBDAY",
    "nombre": "OFFICIAL PUMP BIRTHDAY",
    "launchpad": "Eleos",
-   "edad_h": 1.4,
+   "edad_h": 2.4,
    "transferencias": 994,
    "transferencias_6h": 934,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.3,
+   "sin_movimiento_h": 2.4,
    "senales": [
     "inactive"
    ]
@@ -235,71 +237,80 @@
    "simbolo": "½",
    "nombre": "halfminds",
    "launchpad": "0x79c1…1492",
-   "edad_h": 0.8,
+   "edad_h": 1.8,
    "transferencias": 1006,
    "transferencias_6h": 897,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.7,
-   "senales": []
+   "sin_movimiento_h": 1.8,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0x1a9df3154daa4c505905dd8f3ac193faa3884f1c",
    "simbolo": "MOLLOP",
    "nombre": "Mollop",
    "launchpad": "0x3d39…0d88",
-   "edad_h": 0.6,
+   "edad_h": 1.6,
    "transferencias": 987,
    "transferencias_6h": 885,
    "tenedores": 24,
    "top10_pct": 48.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
-   "senales": []
+   "sin_movimiento_h": 1.5,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0x4ffbc80ca22a57ba16ceb1000e8dc2ee832ea515",
    "simbolo": "X-Grok",
    "nombre": "Grok | Official Team",
    "launchpad": "Eleos",
-   "edad_h": 0.7,
+   "edad_h": 1.7,
    "transferencias": 900,
    "transferencias_6h": 828,
    "tenedores": 20,
    "top10_pct": 60.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.5,
-   "senales": []
+   "sin_movimiento_h": 1.6,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0xf8233fc7c059bd3862bfb7a81557a8fbbe86bc8e",
    "simbolo": "WIKIPEDIA",
    "nombre": "Wikipedia",
    "launchpad": "0x0e15…fd8c",
-   "edad_h": 0.4,
+   "edad_h": 1.4,
    "transferencias": 896,
    "transferencias_6h": 825,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
-   "senales": []
+   "sin_movimiento_h": 1.4,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0x388487027df909d169a2aada188239b32ee0a0b4",
    "simbolo": "BENTO",
    "nombre": "bento",
    "launchpad": "0xaef9…35b6",
-   "edad_h": 0.4,
+   "edad_h": 1.4,
    "transferencias": 891,
    "transferencias_6h": 794,
    "tenedores": 24,
    "top10_pct": 96.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
+   "sin_movimiento_h": 1.3,
    "senales": [
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -307,45 +318,46 @@
    "simbolo": "Max",
    "nombre": "Pope Leo XIV Dog",
    "launchpad": "0x083f…1fea",
-   "edad_h": 0.2,
-   "transferencias": 838,
+   "edad_h": 1.2,
+   "transferencias": 840,
    "transferencias_6h": 756,
-   "tenedores": 24,
-   "top10_pct": 70.4,
+   "tenedores": 23,
+   "top10_pct": 59.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": [
-    "concentrated"
-   ]
+   "sin_movimiento_h": 0.8,
+   "senales": []
   },
   {
    "token": "0x67c5ad018e1d60a84306cbb0420dc396a6d51621",
    "simbolo": "SATOSHI",
    "nombre": "SATOSHI NAKAMOTO",
    "launchpad": "Eleos",
-   "edad_h": 0.9,
+   "edad_h": 1.9,
    "transferencias": 811,
    "transferencias_6h": 742,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.9,
-   "senales": []
+   "sin_movimiento_h": 2.0,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0xdcb1bd635bffcb2d31aadabcac76b900b6f1afd8",
    "simbolo": "TOMCAT",
    "nombre": "tomcat",
    "launchpad": "0x1ba4…abfe",
-   "edad_h": 0.7,
+   "edad_h": 1.7,
    "transferencias": 821,
    "transferencias_6h": 738,
    "tenedores": 23,
    "top10_pct": 70.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.5,
+   "sin_movimiento_h": 1.6,
    "senales": [
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -353,29 +365,32 @@
    "simbolo": "2027",
    "nombre": "Live Until 2027",
    "launchpad": "Eleos",
-   "edad_h": 0.4,
+   "edad_h": 1.4,
    "transferencias": 795,
    "transferencias_6h": 736,
    "tenedores": 19,
    "top10_pct": 60.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
-   "senales": []
+   "sin_movimiento_h": 1.3,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0xdb9d0373c20b318b86d700f4adf29fd146688bfa",
    "simbolo": "PUMP2",
    "nombre": "Project PUMP2",
    "launchpad": "0xbf15…f37a",
-   "edad_h": 0.2,
+   "edad_h": 1.2,
    "transferencias": 755,
    "transferencias_6h": 669,
    "tenedores": 23,
    "top10_pct": 93.9,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
+   "sin_movimiento_h": 1.1,
    "senales": [
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
@@ -383,15 +398,16 @@
    "simbolo": "Mr Beast",
    "nombre": "Mr Beast | Official Team",
    "launchpad": "Eleos",
-   "edad_h": 0.2,
+   "edad_h": 1.2,
    "transferencias": 705,
    "transferencias_6h": 623,
    "tenedores": 19,
    "top10_pct": 74.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
+   "sin_movimiento_h": 1.2,
    "senales": [
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   }
  ]
