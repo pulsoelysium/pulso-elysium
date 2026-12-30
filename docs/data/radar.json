@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-30 01:59",
+ "actualizado_utc": "2026-12-30 02:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 947,
+  "lanzamientos_24h": 949,
   "activos_ahora": 0,
   "nunca_operados_24h_pct": 48.4,
-  "creadores_en_serie_7d": 602,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 67.8,
-  "lanzamientos_7d": 16406,
+  "creadores_en_serie_7d": 595,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 67.9,
+  "lanzamientos_7d": 16245,
   "ultimo_dia": {
    "dia": "2026-12-28",
    "lanzamientos": 2201,
@@ -168,87 +168,15 @@
  ],
  "tokens": [
   {
-   "token": "0x67f6f15db7ad4e7e2b20913c99ef7cdc99872bf3",
-   "simbolo": "Domino's",
-   "nombre": "Domino's Pizza",
-   "launchpad": "0x9f10…6db9",
-   "edad_h": 0.6,
-   "transferencias": 1191,
-   "transferencias_6h": 1122,
-   "tenedores": 21,
-   "top10_pct": 98.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
-   "senales": [
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0xb1590a86223010ca76bd4d6537a53b7407dc4e44",
-   "simbolo": "Dino",
-   "nombre": "Chrome Dino",
-   "launchpad": "0x6c05…014d",
-   "edad_h": 0.7,
-   "transferencias": 1166,
-   "transferencias_6h": 1087,
-   "tenedores": 22,
-   "top10_pct": 50.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
-   "senales": []
-  },
-  {
-   "token": "0xae2a5ef255a51a54ad6bf611dd76c783fdbda6fd",
-   "simbolo": "MUSK",
-   "nombre": "SpaceXAITeslaNeuralinkMars420",
-   "launchpad": "0xfe23…9071",
-   "edad_h": 1.0,
-   "transferencias": 951,
-   "transferencias_6h": 880,
-   "tenedores": 20,
-   "top10_pct": 52.6,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.7,
-   "senales": []
-  },
-  {
-   "token": "0x2aab635a2b38679d8e139fc179005735e7b4d8e4",
-   "simbolo": "REDDIT",
-   "nombre": "Reddit",
-   "launchpad": "0x2249…53e6",
-   "edad_h": 0.3,
-   "transferencias": 867,
-   "transferencias_6h": 779,
-   "tenedores": 22,
-   "top10_pct": 67.3,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
-   "senales": []
-  },
-  {
-   "token": "0x98982609539891328097e532109294ae9e443a26",
-   "simbolo": "Codex",
-   "nombre": "Codex Agent",
-   "launchpad": "0x7fbb…57ee",
-   "edad_h": 0.8,
-   "transferencias": 861,
-   "transferencias_6h": 770,
-   "tenedores": 21,
-   "top10_pct": 67.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
-   "senales": []
-  },
-  {
-   "token": "0x2ae35a9bf45d7a61a8e69eb990851099822fa3fd",
-   "simbolo": "WIZART",
-   "nombre": "Wizart",
-   "launchpad": "0xf3f6…1a6f",
-   "edad_h": 0.1,
-   "transferencias": 803,
-   "transferencias_6h": 695,
-   "tenedores": 24,
-   "top10_pct": 75.8,
+   "token": "0x756e0182f8a5cb5e2a7e13075a02fef38eafa81c",
+   "simbolo": "PISTACIO",
+   "nombre": "Pistacio",
+   "launchpad": "0xeaa5…d006",
+   "edad_h": 0.0,
+   "transferencias": 338,
+   "transferencias_6h": 233,
+   "tenedores": 25,
+   "top10_pct": 88.6,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.0,
    "senales": [
@@ -256,31 +184,17 @@
    ]
   },
   {
-   "token": "0x31c1b09de2e7d2b98717fe3397c5fe21d7ab5252",
-   "simbolo": "shrek",
-   "nombre": "shrek",
-   "launchpad": "0xdf40…1ac7",
-   "edad_h": 0.4,
-   "transferencias": 535,
-   "transferencias_6h": 458,
-   "tenedores": 21,
-   "top10_pct": 60.5,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
-   "senales": []
-  },
-  {
-   "token": "0xa26bd3627334920fb01f5e7d495fb203694a61de",
-   "simbolo": "perc",
-   "nombre": "perc",
+   "token": "0x8f7bb5f13afbf6e320a26c246ed623fffe89a264",
+   "simbolo": "2027",
+   "nombre": "Live Until 2027",
    "launchpad": "Eleos",
-   "edad_h": 0.3,
-   "transferencias": 441,
-   "transferencias_6h": 434,
-   "tenedores": 2,
-   "top10_pct": 100.0,
+   "edad_h": 0.0,
+   "transferencias": 225,
+   "transferencias_6h": 166,
+   "tenedores": 138,
+   "top10_pct": 27.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
+   "sin_movimiento_h": 0.0,
    "senales": []
   },
   {
@@ -289,98 +203,204 @@
    "nombre": "Last Coin To 100M In 2026",
    "launchpad": "Eleos",
    "edad_h": 0.1,
-   "transferencias": 194,
-   "transferencias_6h": 192,
-   "tenedores": 30,
-   "top10_pct": 67.9,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": []
-  },
-  {
-   "token": "0xa52174d4241564a1b331a0369655e6988fd451e9",
-   "simbolo": "Grinch",
-   "nombre": "The Last Polar Bear",
-   "launchpad": "Eleos",
-   "edad_h": 0.5,
-   "transferencias": 183,
-   "transferencias_6h": 175,
-   "tenedores": 1,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 0.2,
-   "senales": []
-  },
-  {
-   "token": "0xa92f8ff78ac07d5b33ea5014bfd619f57610adc5",
-   "simbolo": "ZECT",
-   "nombre": "ZecTerminal",
-   "launchpad": "Eleos",
-   "edad_h": 0.7,
-   "transferencias": 143,
-   "transferencias_6h": 138,
-   "tenedores": 1,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.5,
-   "senales": []
-  },
-  {
-   "token": "0xbb43879ec2d03340df4eb43c53b795b911e87e3e",
-   "simbolo": "ZSHIB",
-   "nombre": "Anonymous Shiba",
-   "launchpad": "Eleos",
-   "edad_h": 0.6,
-   "transferencias": 86,
-   "transferencias_6h": 76,
-   "tenedores": 3,
-   "top10_pct": 100.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
-   "senales": []
-  },
-  {
-   "token": "0xc99f039a732261c1230cd2b631775f7585e64fcb",
-   "simbolo": "Grinch",
-   "nombre": "The Last Polar Bear",
-   "launchpad": "Eleos",
-   "edad_h": 0.5,
-   "transferencias": 40,
-   "transferencias_6h": 38,
+   "transferencias": 267,
+   "transferencias_6h": 73,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 2,
-   "sin_movimiento_h": 0.4,
-   "senales": []
-  },
-  {
-   "token": "0x756e0182f8a5cb5e2a7e13075a02fef38eafa81c",
-   "simbolo": "PISTACIO",
-   "nombre": "Pistacio",
-   "launchpad": "0xeaa5…d006",
-   "edad_h": 0.0,
-   "transferencias": 93,
-   "transferencias_6h": 33,
-   "tenedores": 76,
-   "top10_pct": 25.7,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.0,
    "senales": []
   },
   {
-   "token": "0xf08eadd41a27317d2a384582d1f2b366c6d3b936",
-   "simbolo": "NVIDIA",
-   "nombre": "NVIDIA MEME Token",
-   "launchpad": "0xf1ea…0d1e",
-   "edad_h": 1.1,
-   "transferencias": 727,
-   "transferencias_6h": 5,
-   "tenedores": 26,
-   "top10_pct": 99.5,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
+   "token": "0x39cee92ea7233ea9278776ab879bd732503d9c6c",
+   "simbolo": "UHI",
+   "nombre": "UHI",
+   "launchpad": "Montra",
+   "edad_h": 0.0,
+   "transferencias": 3,
+   "transferencias_6h": 1,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 23,
+   "sin_movimiento_h": 0.0,
    "senales": [
-    "concentrated"
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x4ba8e9deed0b685e27436334128bbd44f33cee95",
+   "simbolo": "BLUE",
+   "nombre": "Blue Mode",
+   "launchpad": "0x6ca8…3c31",
+   "edad_h": 9.8,
+   "transferencias": 1671,
+   "transferencias_6h": 0,
+   "tenedores": 21,
+   "top10_pct": 51.3,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 10.0,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x541c9ecb75188ef34d290428a6a2d241c543ab22",
+   "simbolo": "Rolex",
+   "nombre": "CROWN TIME",
+   "launchpad": "0x651a…1caf",
+   "edad_h": 4.0,
+   "transferencias": 1609,
+   "transferencias_6h": 0,
+   "tenedores": 22,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 3.2,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x19578a4d7c5d06e074fdc380fc09b8fb875cb3b0",
+   "simbolo": "1M",
+   "nombre": "1 Million mcap before 2027",
+   "launchpad": "0xd462…f50a",
+   "edad_h": 8.7,
+   "transferencias": 1550,
+   "transferencias_6h": 0,
+   "tenedores": 20,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 8.8,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x90c32efeb840fd5d7397a33ce4dd0f991c7310ad",
+   "simbolo": "Cheems",
+   "nombre": "Cheems",
+   "launchpad": "0x64b0…d01a",
+   "edad_h": 5.8,
+   "transferencias": 1482,
+   "transferencias_6h": 0,
+   "tenedores": 24,
+   "top10_pct": 60.5,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 5.5,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x42a98c3f21dd93dfb517d2700402e1fe075f8aa5",
+   "simbolo": "Samsung",
+   "nombre": "SAMSUNG ｜ Official Team",
+   "launchpad": "0xe64d…b384",
+   "edad_h": 5.4,
+   "transferencias": 1478,
+   "transferencias_6h": 0,
+   "tenedores": 21,
+   "top10_pct": 51.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 4.7,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x884e3e9b674fdaaf8a10a519b5fa55110ba2db6d",
+   "simbolo": "PERCOLATOR",
+   "nombre": "Percolator",
+   "launchpad": "0x8fb4…39e9",
+   "edad_h": 23.7,
+   "transferencias": 1439,
+   "transferencias_6h": 0,
+   "tenedores": 21,
+   "top10_pct": 51.9,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 26.4,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xea2b75acbe600ab5290ed49b34928bedad68ba8f",
+   "simbolo": "PP",
+   "nombre": "Pink Panther",
+   "launchpad": "0x5025…4a12",
+   "edad_h": 7.5,
+   "transferencias": 1465,
+   "transferencias_6h": 0,
+   "tenedores": 20,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 7.4,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xe10d6000652bba6165c9ee6588d9147bfcdbfd43",
+   "simbolo": "$27",
+   "nombre": "just buy $27 and thank me in 27",
+   "launchpad": "0x5e0c…83d8",
+   "edad_h": 9.1,
+   "transferencias": 1474,
+   "transferencias_6h": 0,
+   "tenedores": 21,
+   "top10_pct": 57.7,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 9.4,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x077b980521e7f7bdd2753ca2adfcb7d85719c142",
+   "simbolo": "Redbull",
+   "nombre": "RedBull official",
+   "launchpad": "0x6337…827e",
+   "edad_h": 5.1,
+   "transferencias": 1371,
+   "transferencias_6h": 0,
+   "tenedores": 20,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 4.4,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xcf780a9b8b8c943f519955ffb8dcb24d94da730c",
+   "simbolo": "Goku",
+   "nombre": "Goku",
+   "launchpad": "0xa319…dc78",
+   "edad_h": 12.6,
+   "transferencias": 1361,
+   "transferencias_6h": 0,
+   "tenedores": 20,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 13.9,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x46cb8624730a762483e125563adc5d1d822e01fb",
+   "simbolo": "Noggin",
+   "nombre": "Noggin",
+   "launchpad": "0xa835…83f4",
+   "edad_h": 14.6,
+   "transferencias": 1354,
+   "transferencias_6h": 0,
+   "tenedores": 22,
+   "top10_pct": 51.1,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 15.9,
+   "senales": [
+    "inactive"
    ]
   }
  ]
