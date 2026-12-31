@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-31 08:01",
+ "actualizado_utc": "2026-12-31 09:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 775,
+  "lanzamientos_24h": 789,
   "activos_ahora": 0,
-  "nunca_operados_24h_pct": 38.4,
+  "nunca_operados_24h_pct": 38.6,
   "creadores_en_serie_7d": 492,
   "pct_lanzamientos_de_creadores_en_serie_7d": 67.7,
-  "lanzamientos_7d": 14263,
+  "lanzamientos_7d": 14304,
   "ultimo_dia": {
    "dia": "2026-12-29",
    "lanzamientos": 982,
@@ -172,73 +172,15 @@
    "simbolo": "KITTY",
    "nombre": "Hello Kitty",
    "launchpad": "0x076c…fe50",
-   "edad_h": 0.6,
+   "edad_h": 1.7,
    "transferencias": 1308,
    "transferencias_6h": 1216,
    "tenedores": 22,
    "top10_pct": 50.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
-   "senales": []
-  },
-  {
-   "token": "0x0c1ba5caf2cc9e03492fe69d3bc143cf3e5fb841",
-   "simbolo": "2027",
-   "nombre": "Live Until 2027",
-   "launchpad": "Eleos",
-   "edad_h": 0.7,
-   "transferencias": 1013,
-   "transferencias_6h": 954,
-   "tenedores": 17,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
-   "senales": []
-  },
-  {
-   "token": "0xf147c0045c70db3800207737abbd4747c4a02dd8",
-   "simbolo": "ishowspeed",
-   "nombre": "ishowspeed official coin",
-   "launchpad": "0x71cc…e425",
-   "edad_h": 0.3,
-   "transferencias": 1064,
-   "transferencias_6h": 946,
-   "tenedores": 23,
-   "top10_pct": 67.5,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
-   "senales": []
-  },
-  {
-   "token": "0x05b36bd9bd6519f6ee183f905b85bedbd5beae52",
-   "simbolo": "OPENAI",
-   "nombre": "OpenAI PreStocks",
-   "launchpad": "0x6178…2418",
-   "edad_h": 1.0,
-   "transferencias": 1041,
-   "transferencias_6h": 944,
-   "tenedores": 24,
-   "top10_pct": 73.7,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
+   "sin_movimiento_h": 1.3,
    "senales": [
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0xa9380543c7fa0fdea5e5e140b4cd39203f445531",
-   "simbolo": "GOS",
-   "nombre": "Grok On Shift",
-   "launchpad": "0x27c4…0474",
-   "edad_h": 0.4,
-   "transferencias": 986,
-   "transferencias_6h": 878,
-   "tenedores": 24,
-   "top10_pct": 75.0,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
-   "senales": [
-    "concentrated"
+    "inactive"
    ]
   },
   {
@@ -246,145 +188,214 @@
    "simbolo": "QBTC",
    "nombre": "QUANTUM SAFE BITCOIN",
    "launchpad": "0xc05a…d847",
-   "edad_h": 0.1,
-   "transferencias": 927,
-   "transferencias_6h": 827,
-   "tenedores": 143,
-   "top10_pct": 27.0,
+   "edad_h": 1.1,
+   "transferencias": 1240,
+   "transferencias_6h": 1128,
+   "tenedores": 25,
+   "top10_pct": 99.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
+   "sin_movimiento_h": 0.6,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x8f81f240de99616b232de10e7bb37581ad42f570",
+   "simbolo": "SCBATTERY",
+   "nombre": "Social Baterry",
+   "launchpad": "0x2d2b…971f",
+   "edad_h": 0.3,
+   "transferencias": 1154,
+   "transferencias_6h": 1044,
+   "tenedores": 24,
+   "top10_pct": 94.1,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x0c1ba5caf2cc9e03492fe69d3bc143cf3e5fb841",
+   "simbolo": "2027",
+   "nombre": "Live Until 2027",
+   "launchpad": "Eleos",
+   "edad_h": 1.7,
+   "transferencias": 1013,
+   "transferencias_6h": 954,
+   "tenedores": 17,
+   "top10_pct": 58.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 1.4,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xf147c0045c70db3800207737abbd4747c4a02dd8",
+   "simbolo": "ishowspeed",
+   "nombre": "ishowspeed official coin",
+   "launchpad": "0x71cc…e425",
+   "edad_h": 1.3,
+   "transferencias": 1066,
+   "transferencias_6h": 947,
+   "tenedores": 22,
+   "top10_pct": 55.3,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.9,
    "senales": []
+  },
+  {
+   "token": "0x05b36bd9bd6519f6ee183f905b85bedbd5beae52",
+   "simbolo": "OPENAI",
+   "nombre": "OpenAI PreStocks",
+   "launchpad": "0x6178…2418",
+   "edad_h": 2.0,
+   "transferencias": 1043,
+   "transferencias_6h": 945,
+   "tenedores": 23,
+   "top10_pct": 74.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.6,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0xea31ca2d03b342ecf5b6c13ffebaf305c737340f",
+   "simbolo": "spk",
+   "nombre": "superkinokスーパーキノコ",
+   "launchpad": "0x336b…f19c",
+   "edad_h": 0.6,
+   "transferencias": 959,
+   "transferencias_6h": 884,
+   "tenedores": 21,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.5,
+   "senales": []
+  },
+  {
+   "token": "0xa9380543c7fa0fdea5e5e140b4cd39203f445531",
+   "simbolo": "GOS",
+   "nombre": "Grok On Shift",
+   "launchpad": "0x27c4…0474",
+   "edad_h": 1.4,
+   "transferencias": 988,
+   "transferencias_6h": 879,
+   "tenedores": 23,
+   "top10_pct": 75.4,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.6,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0xe65e238b1e0630b0e890c1e31e518df00d516dbd",
+   "simbolo": "ZOLO",
+   "nombre": "Justice for Zolo",
+   "launchpad": "0x52d0…e114",
+   "edad_h": 0.7,
+   "transferencias": 955,
+   "transferencias_6h": 862,
+   "tenedores": 23,
+   "top10_pct": 77.7,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.5,
+   "senales": [
+    "concentrated"
+   ]
   },
   {
    "token": "0x4aec06102ced54339f3eaf1f782cffbbd3221b9b",
    "simbolo": "WHATAPEARL",
    "nombre": "What A Pearl",
    "launchpad": "0x1d76…b347",
-   "edad_h": 1.1,
+   "edad_h": 2.1,
    "transferencias": 1144,
    "transferencias_6h": 801,
    "tenedores": 23,
    "top10_pct": 80.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
+   "sin_movimiento_h": 1.7,
    "senales": [
-    "concentrated"
+    "concentrated",
+    "inactive"
    ]
   },
   {
-   "token": "0x1cf09b55e874cec36d5554a406dd818e2618a7a2",
-   "simbolo": "SCBATTERY",
-   "nombre": "Social Baterry",
-   "launchpad": "0xbccf…6436",
-   "edad_h": 0.8,
-   "transferencias": 853,
-   "transferencias_6h": 759,
+   "token": "0x7d6b15b5d2f7c5bb2611803a9c15e44ddbfbe137",
+   "simbolo": "Crayola",
+   "nombre": "Crayola",
+   "launchpad": "0x3802…760b",
+   "edad_h": 0.7,
+   "transferencias": 883,
+   "transferencias_6h": 799,
    "tenedores": 22,
-   "top10_pct": 62.9,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.5,
-   "senales": []
-  },
-  {
-   "token": "0x5946590cab39dfe03b4c4544487a25128c0e39ac",
-   "simbolo": "Coca-Cola",
-   "nombre": "CocaCola | Offical",
-   "launchpad": "0x2b65…cc54",
-   "edad_h": 0.8,
-   "transferencias": 814,
-   "transferencias_6h": 736,
-   "tenedores": 22,
-   "top10_pct": 50.3,
+   "top10_pct": 58.0,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.6,
    "senales": []
-  },
-  {
-   "token": "0x8b6af20c5d2d0ea2c61a6cc2c8f3b105bb15a267",
-   "simbolo": "Microsoft",
-   "nombre": "Microsoft",
-   "launchpad": "0x5e37…2264",
-   "edad_h": 0.4,
-   "transferencias": 761,
-   "transferencias_6h": 686,
-   "tenedores": 24,
-   "top10_pct": 93.9,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.2,
-   "senales": [
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0x224eadfc0611359f8c287e4be72bdf6f33086a3e",
-   "simbolo": "VIRUS",
-   "nombre": "VIRUS",
-   "launchpad": "0x4bed…7329",
-   "edad_h": 0.6,
-   "transferencias": 753,
-   "transferencias_6h": 679,
-   "tenedores": 21,
-   "top10_pct": 75.6,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
-   "senales": [
-    "concentrated"
-   ]
   },
   {
    "token": "0x251e4521cf6170d794ed63c9cf6c3e4d0c9d002a",
    "simbolo": "GENUARY",
    "nombre": "Generational January",
    "launchpad": "0xd3aa…e54c",
-   "edad_h": 0.1,
-   "transferencias": 471,
-   "transferencias_6h": 393,
-   "tenedores": 145,
-   "top10_pct": 25.3,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": []
-  },
-  {
-   "token": "0xe75108d67072ee96f7dd19cf3876e0b42789ac90",
-   "simbolo": "AIPN",
-   "nombre": "Ai Programming Network",
-   "launchpad": "0x1092…73c1",
-   "edad_h": 0.1,
-   "transferencias": 300,
-   "transferencias_6h": 234,
-   "tenedores": 20,
-   "top10_pct": 52.6,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.1,
-   "senales": []
-  },
-  {
-   "token": "0xe88ba9184c0b43e0b71ae87f013908134c4747b5",
-   "simbolo": "Amazon",
-   "nombre": "amazon",
-   "launchpad": "0xc8e0…5954",
-   "edad_h": 1.0,
-   "transferencias": 408,
-   "transferencias_6h": 193,
-   "tenedores": 21,
-   "top10_pct": 57.4,
+   "edad_h": 1.1,
+   "transferencias": 924,
+   "transferencias_6h": 797,
+   "tenedores": 23,
+   "top10_pct": 63.6,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.9,
    "senales": []
   },
   {
-   "token": "0xbe99ca0e43780080de176ec2213f0b237e96aca8",
-   "simbolo": "faucet",
-   "nombre": "self-replicating faucet",
-   "launchpad": "0x1b53…1f0d",
-   "edad_h": 0.8,
-   "transferencias": 209,
-   "transferencias_6h": 143,
-   "tenedores": 21,
-   "top10_pct": 52.6,
+   "token": "0x1cf09b55e874cec36d5554a406dd818e2618a7a2",
+   "simbolo": "SCBATTERY",
+   "nombre": "Social Baterry",
+   "launchpad": "0xbccf…6436",
+   "edad_h": 1.8,
+   "transferencias": 853,
+   "transferencias_6h": 759,
+   "tenedores": 22,
+   "top10_pct": 62.9,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
+   "sin_movimiento_h": 1.5,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x5946590cab39dfe03b4c4544487a25128c0e39ac",
+   "simbolo": "Coca-Cola",
+   "nombre": "CocaCola | Offical",
+   "launchpad": "0x2b65…cc54",
+   "edad_h": 1.8,
+   "transferencias": 814,
+   "transferencias_6h": 736,
+   "tenedores": 22,
+   "top10_pct": 50.3,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 1.6,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x56e6ac86141863f149f97d394f8fd5f3f6773e23",
+   "simbolo": "HI",
+   "nombre": "HYPER INU",
+   "launchpad": "0x5219…c6e2",
+   "edad_h": 1.0,
+   "transferencias": 812,
+   "transferencias_6h": 710,
+   "tenedores": 22,
+   "top10_pct": 55.5,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.7,
    "senales": []
   }
  ]
