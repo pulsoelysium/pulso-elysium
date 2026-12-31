@@ -505,11 +505,18 @@
    "whype_supply": 70319.2099470202
   },
   "2026-12-30": {
-   "block": 33690267,
-   "closed": false,
-   "fees_cum_hype": 2.158912254215506,
+   "block": 33693515,
+   "closed": true,
+   "fees_cum_hype": 0.057362859560307206,
    "usdc_supply": 6456854.689256,
-   "whype_supply": 71963.77772211413
+   "whype_supply": 71984.39312216954
+  },
+  "2026-12-31": {
+   "block": 33693888,
+   "closed": false,
+   "fees_cum_hype": 0.07938302237729318,
+   "usdc_supply": 6456854.689256,
+   "whype_supply": 71954.03881142306
   }
  },
  "snapshots": [
@@ -65703,10 +65710,66 @@
      "vol_24h": 54513
     }
    ]
+  },
+  {
+   "ts": 1798675278,
+   "block": 33693888,
+   "fee_account": "0x9b36ec4b5cff5f036f29bba2a493dd9204cc3570",
+   "gas_gwei": 0.5,
+   "block_time_s": 0.233,
+   "bridge_hype": 416263.12851695577,
+   "rollup": {
+    "validators": 1,
+    "whitelist_enabled": true,
+    "confirm_period_blocks": 86400,
+    "paused": false,
+    "batches": 4938,
+    "upgrade_multisig": true,
+    "upgrade_threshold": 4,
+    "upgrade_owners": 11
+   },
+   "hype_usd": 66.21106879999999,
+   "kntq_usd": 0.16230062062036252,
+   "tvl_usd": 17362112.275301877,
+   "dex_24h_usd": 15446526.879999999,
+   "dex_by_protocol": [
+    {
+     "name": "Aero Slipstream",
+     "vol_24h": 3489525
+    },
+    {
+     "name": "Uniswap V4",
+     "vol_24h": 2165067
+    },
+    {
+     "name": "Metric V1",
+     "vol_24h": 1332979
+    },
+    {
+     "name": "HERMES",
+     "vol_24h": 1184288
+    },
+    {
+     "name": "Ramses CL V2",
+     "vol_24h": 1075353
+    },
+    {
+     "name": "nest AVR",
+     "vol_24h": 508386
+    },
+    {
+     "name": "Uniswap V3",
+     "vol_24h": 60338
+    },
+    {
+     "name": "Ramses DLMM",
+     "vol_24h": 54513
+    }
+   ]
   }
  ],
  "withdrawals": {
-  "last_block": 33690267,
+  "last_block": 33693888,
   "by_day": {
    "2026-10-21": {
     "count": 3,
@@ -65989,8 +66052,8 @@
     "hype": 1602.4739352331835
    },
    "2026-12-30": {
-    "count": 111,
-    "hype": 750.275973073603
+    "count": 116,
+    "hype": 770.738410880692
    }
   }
  },
@@ -66068,7 +66131,7 @@
    "2026-12-27": 69.51712753796474,
    "2026-12-28": 69.21739037992977,
    "2026-12-29": 68.91751270899854,
-   "2026-12-30": 64.77708737266981
+   "2026-12-30": 66.12879051499621
   },
   "tvl_by_day": {
    "2026-10-29": 71333,
@@ -66207,7 +66270,7 @@
   }
  },
  "meta": {
-  "updated_ts": 1798674467,
+  "updated_ts": 1798675278,
   "genesis_day": "2026-10-19",
   "public_mainnet_day": "2026-11-09",
   "kntq_unlock": {
