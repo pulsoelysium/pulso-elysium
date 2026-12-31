@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-31 10:01",
+ "actualizado_utc": "2026-12-31 11:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 781,
+  "lanzamientos_24h": 779,
   "activos_ahora": 0,
-  "nunca_operados_24h_pct": 39.1,
-  "creadores_en_serie_7d": 493,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 67.7,
-  "lanzamientos_7d": 14338,
+  "nunca_operados_24h_pct": 39.3,
+  "creadores_en_serie_7d": 426,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 67.8,
+  "lanzamientos_7d": 12085,
   "ultimo_dia": {
    "dia": "2026-12-29",
    "lanzamientos": 982,
@@ -147,7 +147,7 @@
    "lanzamientos": 168,
    "nunca_operados_pct": 16.7,
    "activos_24h_pct": 0.0,
-   "vida_mediana_min": 3
+   "vida_mediana_min": 2
   },
   {
    "contrato": "0xb3ff8ab07f055530aebbae8d73e03d12e6e49d94",
@@ -168,92 +168,47 @@
  ],
  "tokens": [
   {
-   "token": "0x9f95f9f2530127880eadf62e2cf76ba4b01a558a",
-   "simbolo": "KITTY",
-   "nombre": "Hello Kitty",
-   "launchpad": "0x076c…fe50",
-   "edad_h": 2.6,
-   "transferencias": 1308,
-   "transferencias_6h": 1216,
-   "tenedores": 22,
-   "top10_pct": 50.4,
+   "token": "0xb02abedc696195741a6be26994957c6e349e714d",
+   "simbolo": "2027",
+   "nombre": "Live Until 2027",
+   "launchpad": "Eleos",
+   "edad_h": 0.1,
+   "transferencias": 76,
+   "transferencias_6h": 74,
+   "tenedores": 29,
+   "top10_pct": 70.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.3,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x043b155e292bb92193f96a0e1b6b7e39c3d66238",
-   "simbolo": "QBTC",
-   "nombre": "QUANTUM SAFE BITCOIN",
-   "launchpad": "0xc05a…d847",
-   "edad_h": 2.1,
-   "transferencias": 1240,
-   "transferencias_6h": 1128,
-   "tenedores": 25,
-   "top10_pct": 99.7,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.5,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x8f81f240de99616b232de10e7bb37581ad42f570",
-   "simbolo": "SCBATTERY",
-   "nombre": "Social Baterry",
-   "launchpad": "0x2d2b…971f",
-   "edad_h": 1.3,
-   "transferencias": 1156,
-   "transferencias_6h": 1045,
-   "tenedores": 23,
-   "top10_pct": 94.5,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
+   "sin_movimiento_h": 0.0,
    "senales": [
     "concentrated"
    ]
   },
   {
-   "token": "0x5cde0a07ef54ffd3015afeca0cf900b3f88e747b",
-   "simbolo": "BRAIN",
-   "nombre": "Brain.exe",
-   "launchpad": "0xa579…e261",
-   "edad_h": 1.0,
-   "transferencias": 1177,
-   "transferencias_6h": 1033,
-   "tenedores": 26,
-   "top10_pct": 60.1,
+   "token": "0xbb9e79188806a76d2a68890e8a33a28ebb50ecf3",
+   "simbolo": "LOCKIN",
+   "nombre": "LOCKIN",
+   "launchpad": "0x228d…a7b9",
+   "edad_h": 17.7,
+   "transferencias": 92,
+   "transferencias_6h": 10,
+   "tenedores": 2,
+   "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.6,
-   "senales": []
+   "sin_movimiento_h": 0.0,
+   "senales": [
+    "liquidity_removed"
+   ]
   },
   {
-   "token": "0x29a278146e0ce453e6a9fb241527b2ed5dd93eba",
-   "simbolo": "faucet",
-   "nombre": "self-replicating faucet",
-   "launchpad": "0xaaf1…eafd",
-   "edad_h": 0.5,
-   "transferencias": 1070,
-   "transferencias_6h": 974,
-   "tenedores": 26,
-   "top10_pct": 49.3,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
-   "senales": []
-  },
-  {
-   "token": "0xe5d5d0cdd2ee84c7cb0f1bfec1d64468e87b22a9",
-   "simbolo": "RESERVOIR",
-   "nombre": "Reservoir Farms",
-   "launchpad": "0xa6bd…d552",
-   "edad_h": 0.3,
-   "transferencias": 1062,
-   "transferencias_6h": 964,
-   "tenedores": 24,
-   "top10_pct": 93.7,
+   "token": "0xb585b3976599175867b2e14aa5a457cdd1ce592f",
+   "simbolo": "PLY",
+   "nombre": "Perpsly",
+   "launchpad": "Montra",
+   "edad_h": 13.6,
+   "transferencias": 337,
+   "transferencias_6h": 8,
+   "tenedores": 16,
+   "top10_pct": 99.9,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.1,
    "senales": [
@@ -261,147 +216,187 @@
    ]
   },
   {
-   "token": "0x0c1ba5caf2cc9e03492fe69d3bc143cf3e5fb841",
-   "simbolo": "2027",
-   "nombre": "Live Until 2027",
-   "launchpad": "Eleos",
-   "edad_h": 2.7,
-   "transferencias": 1013,
-   "transferencias_6h": 954,
-   "tenedores": 17,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.3,
+   "token": "0xc565d023bbf7b26f2d5b81f9fb70642e42ebb839",
+   "simbolo": "FCR",
+   "nombre": "FCR",
+   "launchpad": "Montra",
+   "edad_h": 1.0,
+   "transferencias": 8,
+   "transferencias_6h": 3,
+   "tenedores": 1,
+   "top10_pct": 100.0,
+   "lanzamientos_creador_7d": 26,
+   "sin_movimiento_h": 0.5,
    "senales": [
-    "inactive"
+    "serial_creator"
    ]
   },
   {
-   "token": "0xf147c0045c70db3800207737abbd4747c4a02dd8",
-   "simbolo": "ishowspeed",
-   "nombre": "ishowspeed official coin",
-   "launchpad": "0x71cc…e425",
-   "edad_h": 2.3,
-   "transferencias": 1066,
-   "transferencias_6h": 947,
-   "tenedores": 22,
-   "top10_pct": 55.3,
+   "token": "0x29a278146e0ce453e6a9fb241527b2ed5dd93eba",
+   "simbolo": "faucet",
+   "nombre": "self-replicating faucet",
+   "launchpad": "0xaaf1…eafd",
+   "edad_h": 1.5,
+   "transferencias": 1072,
+   "transferencias_6h": 1,
+   "tenedores": 25,
+   "top10_pct": 49.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.8,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x05b36bd9bd6519f6ee183f905b85bedbd5beae52",
-   "simbolo": "OPENAI",
-   "nombre": "OpenAI PreStocks",
-   "launchpad": "0x6178…2418",
-   "edad_h": 3.0,
-   "transferencias": 1043,
-   "transferencias_6h": 945,
-   "tenedores": 23,
-   "top10_pct": 74.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.5,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xea31ca2d03b342ecf5b6c13ffebaf305c737340f",
-   "simbolo": "spk",
-   "nombre": "superkinokスーパーキノコ",
-   "launchpad": "0x336b…f19c",
-   "edad_h": 1.6,
-   "transferencias": 959,
-   "transferencias_6h": 884,
-   "tenedores": 21,
-   "top10_pct": 52.6,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.3,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xa9380543c7fa0fdea5e5e140b4cd39203f445531",
-   "simbolo": "GOS",
-   "nombre": "Grok On Shift",
-   "launchpad": "0x27c4…0474",
-   "edad_h": 2.4,
-   "transferencias": 988,
-   "transferencias_6h": 879,
-   "tenedores": 23,
-   "top10_pct": 75.4,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.5,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xe65e238b1e0630b0e890c1e31e518df00d516dbd",
-   "simbolo": "ZOLO",
-   "nombre": "Justice for Zolo",
-   "launchpad": "0x52d0…e114",
-   "edad_h": 1.6,
-   "transferencias": 955,
-   "transferencias_6h": 862,
-   "tenedores": 23,
-   "top10_pct": 77.7,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.3,
-   "senales": [
-    "concentrated",
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xca3a8c027afc017d8182000c51ff12d3d247e927",
-   "simbolo": "visa",
-   "nombre": "Visa Coin",
-   "launchpad": "0xf47f…d7e9",
-   "edad_h": 0.7,
-   "transferencias": 938,
-   "transferencias_6h": 848,
-   "tenedores": 21,
-   "top10_pct": 51.9,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
+   "sin_movimiento_h": 0.1,
    "senales": []
+  },
+  {
+   "token": "0xe5d5d0cdd2ee84c7cb0f1bfec1d64468e87b22a9",
+   "simbolo": "RESERVOIR",
+   "nombre": "Reservoir Farms",
+   "launchpad": "0xa6bd…d552",
+   "edad_h": 1.3,
+   "transferencias": 1064,
+   "transferencias_6h": 1,
+   "tenedores": 23,
+   "top10_pct": 94.2,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
+   "senales": [
+    "concentrated"
+   ]
   },
   {
    "token": "0x761c53959b0d638b701a331268513e2bd0a178e7",
    "simbolo": "Mines",
    "nombre": "Minesweeper",
    "launchpad": "0x5f2c…5f02",
-   "edad_h": 0.4,
-   "transferencias": 934,
-   "transferencias_6h": 837,
-   "tenedores": 21,
-   "top10_pct": 52.4,
+   "edad_h": 1.4,
+   "transferencias": 936,
+   "transferencias_6h": 1,
+   "tenedores": 20,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.1,
+   "senales": []
+  },
+  {
+   "token": "0x68a8e346c5c10f3321f10733d3c35ff70191f9e5",
+   "simbolo": "Dora",
+   "nombre": "Dora The Explorer",
+   "launchpad": "0xdaa8…ab8d",
+   "edad_h": 1.8,
+   "transferencias": 316,
+   "transferencias_6h": 1,
+   "tenedores": 20,
+   "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.2,
    "senales": []
   },
   {
-   "token": "0x4aec06102ced54339f3eaf1f782cffbbd3221b9b",
-   "simbolo": "WHATAPEARL",
-   "nombre": "What A Pearl",
-   "launchpad": "0x1d76…b347",
-   "edad_h": 3.1,
-   "transferencias": 1144,
-   "transferencias_6h": 801,
-   "tenedores": 23,
-   "top10_pct": 80.5,
+   "token": "0x1d7584cac95f96e6f5324eb20a27c9e762eb7328",
+   "simbolo": "ENYO",
+   "nombre": "Enyo Arena",
+   "launchpad": "Montra",
+   "edad_h": 21.5,
+   "transferencias": 25,
+   "transferencias_6h": 1,
+   "tenedores": 2,
+   "top10_pct": 100.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.7,
+   "sin_movimiento_h": 0.1,
+   "senales": []
+  },
+  {
+   "token": "0xdf762d94d389432a83a19333536615dc9e3d153e",
+   "simbolo": "SPZEB",
+   "nombre": "Spark Zebra",
+   "launchpad": "Montra",
+   "edad_h": 1.0,
+   "transferencias": 3,
+   "transferencias_6h": 1,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 15,
+   "sin_movimiento_h": 0.5,
    "senales": [
-    "concentrated",
-    "inactive"
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x72ce67d457f2be9d95e58bf5af08497bdea44af1",
+   "simbolo": "CRN8",
+   "nombre": "Carina88",
+   "launchpad": "Montra",
+   "edad_h": 0.9,
+   "transferencias": 3,
+   "transferencias_6h": 1,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 16,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0xf2b2fc64be6ea46528c82b7c3375341aeb489df1",
+   "simbolo": "FIRST",
+   "nombre": "FIRST FIRST FIRST",
+   "launchpad": "Montra",
+   "edad_h": 0.9,
+   "transferencias": 3,
+   "transferencias_6h": 1,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 26,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0xf9f66290cd00979590d7de88b00222c6281e9dd4",
+   "simbolo": "GCOM",
+   "nombre": "Grumpy Comet",
+   "launchpad": "Montra",
+   "edad_h": 0.7,
+   "transferencias": 3,
+   "transferencias_6h": 1,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 17,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x0f5137998864ef85fe44879e34ed22700bf3f42b",
+   "simbolo": "YAGI",
+   "nombre": "Yagi",
+   "launchpad": "Montra",
+   "edad_h": 0.7,
+   "transferencias": 3,
+   "transferencias_6h": 1,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 26,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x8294b6f3b6bd65f133db7ce402281a40e1866e6e",
+   "simbolo": "NYNM",
+   "nombre": "new year new meme",
+   "launchpad": "Montra",
+   "edad_h": 0.7,
+   "transferencias": 3,
+   "transferencias_6h": 1,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 26,
+   "sin_movimiento_h": 0.3,
+   "senales": [
+    "serial_creator"
    ]
   }
  ]
