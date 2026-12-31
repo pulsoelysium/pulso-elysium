@@ -512,11 +512,11 @@
    "whype_supply": 71984.39312216954
   },
   "2026-12-31": {
-   "block": 33796576,
+   "block": 33798311,
    "closed": false,
-   "fees_cum_hype": 0.4972317325537669,
+   "fees_cum_hype": 0.5432873239217809,
    "usdc_supply": 6947267.173742,
-   "whype_supply": 65332.175855981994
+   "whype_supply": 65266.99754573839
   }
  },
  "snapshots": [
@@ -66158,10 +66158,66 @@
      "vol_24h": 70553
     }
    ]
+  },
+  {
+   "ts": 1798700491,
+   "block": 33798311,
+   "fee_account": "0x9b36ec4b5cff5f036f29bba2a493dd9204cc3570",
+   "gas_gwei": 0.5,
+   "block_time_s": 0.2858,
+   "bridge_hype": 416350.4026404172,
+   "rollup": {
+    "validators": 1,
+    "whitelist_enabled": true,
+    "confirm_period_blocks": 86400,
+    "paused": false,
+    "batches": 4946,
+    "upgrade_multisig": true,
+    "upgrade_threshold": 4,
+    "upgrade_owners": 11
+   },
+   "hype_usd": 69.940125745,
+   "kntq_usd": 0.1734806632907978,
+   "tvl_usd": 17786142.50950546,
+   "dex_24h_usd": 8961475.09,
+   "dex_by_protocol": [
+    {
+     "name": "Aero Slipstream",
+     "vol_24h": 4419981
+    },
+    {
+     "name": "Uniswap V4",
+     "vol_24h": 2762329
+    },
+    {
+     "name": "Ramses CL V2",
+     "vol_24h": 1213017
+    },
+    {
+     "name": "HERMES",
+     "vol_24h": 912729
+    },
+    {
+     "name": "Metric V1",
+     "vol_24h": 912167
+    },
+    {
+     "name": "nest AVR",
+     "vol_24h": 614982
+    },
+    {
+     "name": "Uniswap V3",
+     "vol_24h": 72735
+    },
+    {
+     "name": "Ramses DLMM",
+     "vol_24h": 70553
+    }
+   ]
   }
  ],
  "withdrawals": {
-  "last_block": 33796576,
+  "last_block": 33798311,
   "by_day": {
    "2026-10-21": {
     "count": 3,
@@ -66448,7 +66504,7 @@
     "hype": 770.738410880692
    },
    "2026-12-31": {
-    "count": 57,
+    "count": 58,
     "hype": 7964.167422056933
    }
   }
@@ -66669,7 +66725,7 @@
   }
  },
  "meta": {
-  "updated_ts": 1798699944,
+  "updated_ts": 1798700491,
   "genesis_day": "2026-10-19",
   "public_mainnet_day": "2026-11-09",
   "kntq_unlock": {
