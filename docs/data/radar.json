@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2026-12-31 15:29",
+ "actualizado_utc": "2026-12-31 16:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 800,
+  "lanzamientos_24h": 799,
   "activos_ahora": 0,
-  "nunca_operados_24h_pct": 42.4,
+  "nunca_operados_24h_pct": 43.5,
   "creadores_en_serie_7d": 391,
   "pct_lanzamientos_de_creadores_en_serie_7d": 67.5,
-  "lanzamientos_7d": 11398,
+  "lanzamientos_7d": 11419,
   "ultimo_dia": {
    "dia": "2026-12-29",
    "lanzamientos": 982,
@@ -172,13 +172,29 @@
    "simbolo": "QBTC",
    "nombre": "QUANTUM SAFE BITCOIN",
    "launchpad": "0xe69b…afbb",
-   "edad_h": 0.8,
+   "edad_h": 1.3,
    "transferencias": 1824,
    "transferencias_6h": 1722,
    "tenedores": 23,
    "top10_pct": 50.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
+   "sin_movimiento_h": 1.0,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0x72a4d049bd0da49900b19f15f5cccea4eca3e709",
+   "simbolo": "CAPCUT",
+   "nombre": "CapCut",
+   "launchpad": "0xe456…13a1",
+   "edad_h": 0.4,
+   "transferencias": 1318,
+   "transferencias_6h": 1254,
+   "tenedores": 21,
+   "top10_pct": 51.3,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.1,
    "senales": []
   },
   {
@@ -186,13 +202,13 @@
    "simbolo": "Nintendo",
    "nombre": "Nintendo",
    "launchpad": "0x4f38…38c9",
-   "edad_h": 1.9,
+   "edad_h": 2.5,
    "transferencias": 1211,
    "transferencias_6h": 1115,
    "tenedores": 23,
    "top10_pct": 56.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.7,
+   "sin_movimiento_h": 2.2,
    "senales": [
     "inactive"
    ]
@@ -202,13 +218,13 @@
    "simbolo": "Kevin",
    "nombre": "Kevin Wimer",
    "launchpad": "0x19f9…3b19",
-   "edad_h": 2.4,
+   "edad_h": 2.9,
    "transferencias": 1082,
    "transferencias_6h": 982,
    "tenedores": 24,
    "top10_pct": 49.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.4,
+   "sin_movimiento_h": 2.0,
    "senales": [
     "inactive"
    ]
@@ -218,15 +234,31 @@
    "simbolo": "Max",
    "nombre": "Pope Leo XIV Dog",
    "launchpad": "0x08d8…c94d",
-   "edad_h": 1.6,
+   "edad_h": 2.1,
    "transferencias": 1062,
    "transferencias_6h": 975,
    "tenedores": 21,
    "top10_pct": 52.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.4,
+   "sin_movimiento_h": 2.0,
    "senales": [
     "inactive"
+   ]
+  },
+  {
+   "token": "0xce2219311f59198b39bd31a04ce5623368381024",
+   "simbolo": "PQP",
+   "nombre": "Post Quantum Penis",
+   "launchpad": "0xd72b…6818",
+   "edad_h": 0.6,
+   "transferencias": 1029,
+   "transferencias_6h": 928,
+   "tenedores": 26,
+   "top10_pct": 79.2,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "concentrated"
    ]
   },
   {
@@ -234,13 +266,13 @@
    "simbolo": "PROP",
    "nombre": "PROP",
    "launchpad": "0xe998…fe6c",
-   "edad_h": 0.3,
+   "edad_h": 0.8,
    "transferencias": 1040,
    "transferencias_6h": 893,
    "tenedores": 26,
    "top10_pct": 63.0,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
+   "sin_movimiento_h": 0.6,
    "senales": []
   },
   {
@@ -248,15 +280,31 @@
    "simbolo": "NEWTON",
    "nombre": "Newton Labs",
    "launchpad": "0x7265…70bd",
-   "edad_h": 1.9,
+   "edad_h": 2.4,
    "transferencias": 925,
    "transferencias_6h": 842,
    "tenedores": 22,
    "top10_pct": 49.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.7,
+   "sin_movimiento_h": 2.2,
    "senales": [
     "inactive"
+   ]
+  },
+  {
+   "token": "0x6c5788a3b34df2b39e1123b2bf8c418ae334cd62",
+   "simbolo": "AudaCity",
+   "nombre": "Auda City",
+   "launchpad": "0x4ee0…e18b",
+   "edad_h": 0.3,
+   "transferencias": 821,
+   "transferencias_6h": 712,
+   "tenedores": 24,
+   "top10_pct": 99.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "concentrated"
    ]
   },
   {
@@ -264,13 +312,13 @@
    "simbolo": "KITTY",
    "nombre": "Hello Kitty",
    "launchpad": "0xc2c6…9de2",
-   "edad_h": 2.1,
+   "edad_h": 2.6,
    "transferencias": 804,
    "transferencias_6h": 706,
    "tenedores": 21,
    "top10_pct": 99.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.0,
+   "sin_movimiento_h": 1.5,
    "senales": [
     "concentrated",
     "inactive"
@@ -281,13 +329,13 @@
    "simbolo": "pikmin",
    "nombre": "pikmin",
    "launchpad": "0x4e64…f1ae",
-   "edad_h": 1.4,
+   "edad_h": 1.9,
    "transferencias": 739,
    "transferencias_6h": 674,
    "tenedores": 22,
    "top10_pct": 50.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.3,
+   "sin_movimiento_h": 1.8,
    "senales": [
     "inactive"
    ]
@@ -297,13 +345,13 @@
    "simbolo": "STRATO",
    "nombre": "STRATO",
    "launchpad": "0xa4f0…e6af",
-   "edad_h": 0.8,
+   "edad_h": 1.3,
    "transferencias": 752,
    "transferencias_6h": 664,
    "tenedores": 24,
    "top10_pct": 76.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
+   "sin_movimiento_h": 0.9,
    "senales": [
     "concentrated"
    ]
@@ -313,13 +361,13 @@
    "simbolo": "Instagram",
    "nombre": "Instagram Coin",
    "launchpad": "0x59bb…2b6a",
-   "edad_h": 2.4,
+   "edad_h": 3.0,
    "transferencias": 676,
    "transferencias_6h": 593,
    "tenedores": 23,
    "top10_pct": 49.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.2,
+   "sin_movimiento_h": 2.7,
    "senales": [
     "inactive"
    ]
@@ -329,81 +377,31 @@
    "simbolo": "20267",
    "nombre": "20267",
    "launchpad": "0xc11a…e738",
-   "edad_h": 0.9,
+   "edad_h": 1.4,
    "transferencias": 706,
    "transferencias_6h": 586,
    "tenedores": 25,
    "top10_pct": 94.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.7,
-   "senales": [
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0x1eecd80d94e9177a43a48e58094f2fe3cb2a2c77",
-   "simbolo": "Google",
-   "nombre": "GoogleAI",
-   "launchpad": "0xd91c…20ef",
-   "edad_h": 2.3,
-   "transferencias": 638,
-   "transferencias_6h": 570,
-   "tenedores": 21,
-   "top10_pct": 50.6,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.1,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xe2891ce517ec895618bc7744f143b735265d3565",
-   "simbolo": "spk",
-   "nombre": "superkinokスーパーキノコ",
-   "launchpad": "0xec9c…38bd",
-   "edad_h": 1.3,
-   "transferencias": 631,
-   "transferencias_6h": 563,
-   "tenedores": 21,
-   "top10_pct": 69.2,
-   "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 1.3,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xf9401217ef5d25f097b75d762f49677252b7957b",
-   "simbolo": "Q1NU",
-   "nombre": "Q1 INU",
-   "launchpad": "0x1880…e887",
-   "edad_h": 0.4,
-   "transferencias": 645,
-   "transferencias_6h": 554,
-   "tenedores": 22,
-   "top10_pct": 94.2,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
-   "senales": [
-    "concentrated"
-   ]
-  },
-  {
-   "token": "0x81c1204f125274f808c136300370fa8300eeb1ca",
-   "simbolo": "Anthropic",
-   "nombre": "Anthropic | Official Team",
-   "launchpad": "0x0d8b…6e76",
-   "edad_h": 1.2,
-   "transferencias": 638,
-   "transferencias_6h": 553,
-   "tenedores": 24,
-   "top10_pct": 71.9,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.1,
    "senales": [
     "concentrated",
     "inactive"
    ]
+  },
+  {
+   "token": "0x010ff9ced080cc1db6a5e4d8bd659d27b15f5f16",
+   "simbolo": "LeanFun",
+   "nombre": "LeanFun",
+   "launchpad": "0xce2e…50b8",
+   "edad_h": 0.2,
+   "transferencias": 669,
+   "transferencias_6h": 584,
+   "tenedores": 23,
+   "top10_pct": 57.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": []
   }
  ]
 }
