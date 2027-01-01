@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2027-01-01 02:53",
+ "actualizado_utc": "2027-01-01 03:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 754,
+  "lanzamientos_24h": 752,
   "activos_ahora": 0,
-  "nunca_operados_24h_pct": 50.3,
+  "nunca_operados_24h_pct": 50.2,
   "creadores_en_serie_7d": 264,
   "pct_lanzamientos_de_creadores_en_serie_7d": 64.9,
-  "lanzamientos_7d": 7959,
+  "lanzamientos_7d": 7960,
   "ultimo_dia": {
    "dia": "2026-12-30",
    "lanzamientos": 831,
@@ -160,15 +160,71 @@
  ],
  "tokens": [
   {
+   "token": "0x10cd0ea41a2ed612e1b04b968585afef7af4e37a",
+   "simbolo": "degenius",
+   "nombre": "degenius",
+   "launchpad": "0x9b43…ba12",
+   "edad_h": 0.1,
+   "transferencias": 649,
+   "transferencias_6h": 540,
+   "tenedores": 147,
+   "top10_pct": 25.2,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": []
+  },
+  {
+   "token": "0xad97c5674bc69cd001ca995de56bd7a25c2cc7e3",
+   "simbolo": "Moon",
+   "nombre": "Youtube",
+   "launchpad": "0x690e…11b8",
+   "edad_h": 0.1,
+   "transferencias": 516,
+   "transferencias_6h": 452,
+   "tenedores": 142,
+   "top10_pct": 27.5,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": []
+  },
+  {
    "token": "0xfd2b097632d4c6450f152a35b4c0ea6563b16d76",
    "simbolo": "MARIO",
    "nombre": "MARIO",
    "launchpad": "0x9aa6…a0de",
-   "edad_h": 0.2,
-   "transferencias": 976,
-   "transferencias_6h": 4,
-   "tenedores": 141,
-   "top10_pct": 27.2,
+   "edad_h": 0.3,
+   "transferencias": 1223,
+   "transferencias_6h": 247,
+   "tenedores": 22,
+   "top10_pct": 59.2,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": []
+  },
+  {
+   "token": "0xe0a358a5135d9b090400b02e3b94f8a826970705",
+   "simbolo": "2027",
+   "nombre": "official 2027 TOKEN",
+   "launchpad": "0x413a…9ea0",
+   "edad_h": 0.7,
+   "transferencias": 814,
+   "transferencias_6h": 2,
+   "tenedores": 25,
+   "top10_pct": 60.1,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.1,
+   "senales": []
+  },
+  {
+   "token": "0x5ce0aff7737648d0682f39801ba35b7d34c7ee6d",
+   "simbolo": "SF",
+   "nombre": "SF RACING",
+   "launchpad": "0xa24b…ba50",
+   "edad_h": 0.5,
+   "transferencias": 1146,
+   "transferencias_6h": 1,
+   "tenedores": 26,
+   "top10_pct": 53.1,
    "lanzamientos_creador_7d": 1,
    "sin_movimiento_h": 0.0,
    "senales": []
@@ -178,13 +234,13 @@
    "simbolo": "QBTC",
    "nombre": "QUANTUM SAFE BITCOIN",
    "launchpad": "0xe69b…afbb",
-   "edad_h": 12.2,
+   "edad_h": 12.3,
    "transferencias": 1826,
    "transferencias_6h": 0,
    "tenedores": 22,
    "top10_pct": 51.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 10.8,
+   "sin_movimiento_h": 10.5,
    "senales": [
     "inactive"
    ]
@@ -194,7 +250,7 @@
    "simbolo": "SPOTIFY",
    "nombre": "SPOTIFY CTO",
    "launchpad": "0x9f81…d05f",
-   "edad_h": 1.6,
+   "edad_h": 1.8,
    "transferencias": 1560,
    "transferencias_6h": 0,
    "tenedores": 21,
@@ -210,13 +266,13 @@
    "simbolo": "Manhattan",
    "nombre": "Grok Manhattan Project",
    "launchpad": "0x326c…773e",
-   "edad_h": 4.7,
+   "edad_h": 4.9,
    "transferencias": 1607,
    "transferencias_6h": 0,
    "tenedores": 25,
    "top10_pct": 54.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
+   "sin_movimiento_h": 0.5,
    "senales": []
   },
   {
@@ -224,7 +280,7 @@
    "simbolo": "Disney",
    "nombre": "Disney",
    "launchpad": "0x59f0…72f0",
-   "edad_h": 2.8,
+   "edad_h": 3.0,
    "transferencias": 1519,
    "transferencias_6h": 0,
    "tenedores": 21,
@@ -240,13 +296,13 @@
    "simbolo": "RushPairs",
    "nombre": "RushPairs",
    "launchpad": "0x810d…b912",
-   "edad_h": 9.7,
+   "edad_h": 9.8,
    "transferencias": 1412,
    "transferencias_6h": 0,
    "tenedores": 24,
    "top10_pct": 51.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 10.1,
+   "sin_movimiento_h": 9.8,
    "senales": [
     "inactive"
    ]
@@ -256,13 +312,13 @@
    "simbolo": "GTAVI",
    "nombre": "Official Grand Theft Auto VI",
    "launchpad": "0xc3e1…43ad",
-   "edad_h": 8.4,
+   "edad_h": 8.5,
    "transferencias": 1383,
    "transferencias_6h": 0,
    "tenedores": 23,
    "top10_pct": 51.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 8.7,
+   "sin_movimiento_h": 8.5,
    "senales": [
     "inactive"
    ]
@@ -272,13 +328,13 @@
    "simbolo": "CAPCUT",
    "nombre": "CapCut",
    "launchpad": "0xe456…13a1",
-   "edad_h": 11.2,
+   "edad_h": 11.4,
    "transferencias": 1318,
    "transferencias_6h": 0,
    "tenedores": 21,
    "top10_pct": 51.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 12.8,
+   "sin_movimiento_h": 12.4,
    "senales": [
     "inactive"
    ]
@@ -288,13 +344,13 @@
    "simbolo": "KITTY",
    "nombre": "Hello Kitty",
    "launchpad": "0x076c…fe50",
-   "edad_h": 19.5,
+   "edad_h": 19.6,
    "transferencias": 1308,
    "transferencias_6h": 0,
    "tenedores": 22,
    "top10_pct": 50.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 22.8,
+   "sin_movimiento_h": 21.9,
    "senales": [
     "inactive"
    ]
@@ -304,13 +360,13 @@
    "simbolo": "QBTC",
    "nombre": "QUANTUM SAFE BITCOIN",
    "launchpad": "0xc05a…d847",
-   "edad_h": 19.0,
+   "edad_h": 19.1,
    "transferencias": 1242,
    "transferencias_6h": 0,
    "tenedores": 24,
    "top10_pct": 99.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 14.4,
+   "sin_movimiento_h": 13.9,
    "senales": [
     "concentrated",
     "inactive"
@@ -321,79 +377,14 @@
    "simbolo": "Nintendo",
    "nombre": "Nintendo",
    "launchpad": "0x4f38…38c9",
-   "edad_h": 13.3,
+   "edad_h": 13.5,
    "transferencias": 1211,
    "transferencias_6h": 0,
    "tenedores": 23,
    "top10_pct": 56.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 15.7,
+   "sin_movimiento_h": 15.2,
    "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xccc71c2e2f85d5ccf0543d4942430d6f312d8ed1",
-   "simbolo": "2027",
-   "nombre": "Live Until 2027",
-   "launchpad": "Eleos",
-   "edad_h": 8.1,
-   "transferencias": 1189,
-   "transferencias_6h": 0,
-   "tenedores": 18,
-   "top10_pct": 58.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 8.4,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xb02f26436222c125cf93065c2c3ea4da6de9f6ce",
-   "simbolo": "🚀",
-   "nombre": "🚀",
-   "launchpad": "0xffda…ea6c",
-   "edad_h": 4.4,
-   "transferencias": 1255,
-   "transferencias_6h": 0,
-   "tenedores": 25,
-   "top10_pct": 53.8,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.5,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x26a525da1bc1355f06bd69ee33be97f53d892f22",
-   "simbolo": "PORN",
-   "nombre": "Pornhub",
-   "launchpad": "0xb9b6…9b24",
-   "edad_h": 1.3,
-   "transferencias": 1184,
-   "transferencias_6h": 0,
-   "tenedores": 25,
-   "top10_pct": 48.4,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.2,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xeaaf30effa766bff7d360b3015bad431d051f69f",
-   "simbolo": "VINE",
-   "nombre": "Vine Coin",
-   "launchpad": "0x1dd9…2555",
-   "edad_h": 2.5,
-   "transferencias": 1210,
-   "transferencias_6h": 0,
-   "tenedores": 22,
-   "top10_pct": 72.4,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.6,
-   "senales": [
-    "concentrated",
     "inactive"
    ]
   }
