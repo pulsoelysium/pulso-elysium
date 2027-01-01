@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2027-01-01 11:27",
+ "actualizado_utc": "2027-01-01 12:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 784,
+  "lanzamientos_24h": 780,
   "activos_ahora": 0,
-  "nunca_operados_24h_pct": 46.9,
-  "creadores_en_serie_7d": 149,
-  "pct_lanzamientos_de_creadores_en_serie_7d": 56.9,
-  "lanzamientos_7d": 5831,
+  "nunca_operados_24h_pct": 47.5,
+  "creadores_en_serie_7d": 147,
+  "pct_lanzamientos_de_creadores_en_serie_7d": 55.0,
+  "lanzamientos_7d": 5444,
   "ultimo_dia": {
    "dia": "2026-12-30",
    "lanzamientos": 831,
@@ -123,7 +123,7 @@
    "lanzamientos": 13923,
    "nunca_operados_pct": 0.1,
    "activos_24h_pct": 0.0,
-   "vida_mediana_min": 1
+   "vida_mediana_min": 2
   },
   {
    "contrato": "0x38d3ef3a06d18fa3286fb5deafe611be725fcd15",
@@ -155,46 +155,182 @@
    "lanzamientos": 1443,
    "nunca_operados_pct": 5.4,
    "activos_24h_pct": 0.1,
-   "vida_mediana_min": 14
+   "vida_mediana_min": 15
   }
  ],
  "tokens": [
   {
-   "token": "0xc5ac0fd98cf99155dcb44529898d16da776e1276",
-   "simbolo": "BTCAT",
-   "nombre": "Bitcoin Catboy",
+   "token": "0xbb0dafdbecc1e868be8c454caf7cc1affa73ca3b",
+   "simbolo": "CWF",
+   "nombre": "CAT WIF FRIES",
+   "launchpad": "0x2694…9c5c",
+   "edad_h": 0.4,
+   "transferencias": 985,
+   "transferencias_6h": 904,
+   "tenedores": 22,
+   "top10_pct": 56.8,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.1,
+   "senales": []
+  },
+  {
+   "token": "0x73ba8e6c93138cad63c264f14a7e1a6b81ebef2e",
+   "simbolo": "1ST",
+   "nombre": "1ST LIVE OF 2027",
+   "launchpad": "0xb16c…a525",
+   "edad_h": 0.4,
+   "transferencias": 831,
+   "transferencias_6h": 738,
+   "tenedores": 23,
+   "top10_pct": 73.4,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.1,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x52da1cd2672520660c96ff1d7a00f5343015a42d",
+   "simbolo": "Nintendo",
+   "nombre": "Nintendo",
+   "launchpad": "0xfad3…4ae9",
+   "edad_h": 0.1,
+   "transferencias": 540,
+   "transferencias_6h": 466,
+   "tenedores": 143,
+   "top10_pct": 27.5,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": []
+  },
+  {
+   "token": "0xa82bec6a95feba7a3a50bb192ddec7291501321f",
+   "simbolo": "AETHER",
+   "nombre": "Aether",
+   "launchpad": "0xca68…842b",
+   "edad_h": 0.1,
+   "transferencias": 459,
+   "transferencias_6h": 388,
+   "tenedores": 147,
+   "top10_pct": 25.3,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.0,
+   "senales": []
+  },
+  {
+   "token": "0x862bd6ef2ae5d7dfa61c8b2a9e4d9fdabc64f743",
+   "simbolo": "Mc",
+   "nombre": "McDonald's",
+   "launchpad": "0xcf30…9247",
+   "edad_h": 23.1,
+   "transferencias": 264,
+   "transferencias_6h": 1,
+   "tenedores": 20,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
+   "senales": []
+  },
+  {
+   "token": "0x84cebd8fa2ae29d4da44505511a7866f2f8c8f14",
+   "simbolo": "ICNT",
+   "nombre": "Impossible Cloud Network Token",
+   "launchpad": "Montra",
+   "edad_h": 0.5,
+   "transferencias": 3,
+   "transferencias_6h": 1,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 30,
+   "sin_movimiento_h": 0.5,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x3f9ab3ee0e84287ff48047e2f7973f96ea25a577",
+   "simbolo": "PARASITE",
+   "nombre": "self-replicating parasite",
+   "launchpad": "Montra",
+   "edad_h": 0.5,
+   "transferencias": 3,
+   "transferencias_6h": 1,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 29,
+   "sin_movimiento_h": 0.5,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x34e7b26955e88e13f6520bd4f1c35853056636cb",
+   "simbolo": "MADCHICKEN",
+   "nombre": "Mad Chicken",
    "launchpad": "Montra",
    "edad_h": 0.4,
    "transferencias": 3,
    "transferencias_6h": 1,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 29,
+   "lanzamientos_creador_7d": 15,
    "sin_movimiento_h": 0.4,
    "senales": [
     "serial_creator"
    ]
   },
   {
-   "token": "0xa99b6d2a7fff42bd8caa6dae67e81dc0ea9d17d6",
-   "simbolo": "COBALHEDG",
-   "nombre": "Cobalt Hedgehog",
+   "token": "0x6f1cb00e63fb6cde87e09b4d2d5e6c3f1cdb2ae9",
+   "simbolo": "ANDY70B",
+   "nombre": "ANDY70B",
+   "launchpad": "Montra",
+   "edad_h": 0.4,
+   "transferencias": 3,
+   "transferencias_6h": 1,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 30,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0xfb3374f4d58b6e1b3a901212a4fa956cd384c090",
+   "simbolo": "Opium",
+   "nombre": "Opiumbird",
+   "launchpad": "Montra",
+   "edad_h": 0.4,
+   "transferencias": 3,
+   "transferencias_6h": 1,
+   "tenedores": 0,
+   "top10_pct": 0,
+   "lanzamientos_creador_7d": 30,
+   "sin_movimiento_h": 0.4,
+   "senales": [
+    "serial_creator"
+   ]
+  },
+  {
+   "token": "0x59292f02263b90c1301d2fa694702ab8d97c3cb4",
+   "simbolo": "CDNC1",
+   "nombre": "Cadence11",
    "launchpad": "Montra",
    "edad_h": 0.3,
    "transferencias": 3,
    "transferencias_6h": 1,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 29,
+   "lanzamientos_creador_7d": 11,
    "sin_movimiento_h": 0.3,
    "senales": [
     "serial_creator"
    ]
   },
   {
-   "token": "0x06f72ed34890f3e6d60f59c22f1529b28885d7bd",
-   "simbolo": "HOLLOTOAD",
-   "nombre": "Hollow Toad",
+   "token": "0x0b8d92e5969ccc8e5bf093c03bd930a736cedc06",
+   "simbolo": "PISS",
+   "nombre": "PISSCOIN",
    "launchpad": "Montra",
    "edad_h": 0.2,
    "transferencias": 3,
@@ -208,25 +344,25 @@
    ]
   },
   {
-   "token": "0xd4e9ad1c2c997cc0a88bf5ae85cd824ac57fbea8",
-   "simbolo": "FART",
-   "nombre": "the art in fart",
+   "token": "0x5670353a6c0f1a8b244e9e292f1b34ebbaac41be",
+   "simbolo": "FARTYBIRD",
+   "nombre": "farty bird",
    "launchpad": "Montra",
    "edad_h": 0.1,
    "transferencias": 3,
    "transferencias_6h": 1,
    "tenedores": 0,
    "top10_pct": 0,
-   "lanzamientos_creador_7d": 29,
+   "lanzamientos_creador_7d": 28,
    "sin_movimiento_h": 0.1,
    "senales": [
     "serial_creator"
    ]
   },
   {
-   "token": "0xae009309b326f8d4c9cb4e117b23bc47096d6505",
-   "simbolo": "SELF",
-   "nombre": "SELF-INFECTING REPLICATOR",
+   "token": "0x672833dacb284cbe7b5d8d186bfa3bb1811ef586",
+   "simbolo": "CODEON",
+   "nombre": "Codeon",
    "launchpad": "Montra",
    "edad_h": 0.0,
    "transferencias": 3,
@@ -244,157 +380,13 @@
    "simbolo": "QBTC",
    "nombre": "QUANTUM SAFE BITCOIN",
    "launchpad": "0xe69b…afbb",
-   "edad_h": 20.7,
+   "edad_h": 21.3,
    "transferencias": 1826,
    "transferencias_6h": 0,
    "tenedores": 22,
    "top10_pct": 51.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 21.7,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x7bff34e2f89e02715c6824a9767e0f243c6c93f8",
-   "simbolo": "SPOTIFY",
-   "nombre": "SPOTIFY CTO",
-   "launchpad": "0x9f81…d05f",
-   "edad_h": 10.2,
-   "transferencias": 1560,
-   "transferencias_6h": 0,
-   "tenedores": 21,
-   "top10_pct": 52.6,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 11.0,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x558993ab76719b10dd8e4edf383ce979f2e6dfbe",
-   "simbolo": "Manhattan",
-   "nombre": "Grok Manhattan Project",
-   "launchpad": "0x326c…773e",
-   "edad_h": 13.3,
-   "transferencias": 1607,
-   "transferencias_6h": 0,
-   "tenedores": 25,
-   "top10_pct": 54.1,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 9.6,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xc9fc4742063fdc300af24ae8b58791845ce2afc3",
-   "simbolo": "Disney",
-   "nombre": "Disney",
-   "launchpad": "0x59f0…72f0",
-   "edad_h": 11.4,
-   "transferencias": 1519,
-   "transferencias_6h": 0,
-   "tenedores": 21,
-   "top10_pct": 61.4,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 12.6,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x59f135510ff93c1f7c6587aee835baeb99050317",
-   "simbolo": "Mc",
-   "nombre": "McDonald's",
-   "launchpad": "0x312f…f1c9",
-   "edad_h": 5.3,
-   "transferencias": 1444,
-   "transferencias_6h": 0,
-   "tenedores": 23,
-   "top10_pct": 49.2,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 5.5,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x62e0465e1e4f7fb04b96b0dcc92352c2ffb02147",
-   "simbolo": "RushPairs",
-   "nombre": "RushPairs",
-   "launchpad": "0x810d…b912",
-   "edad_h": 18.3,
-   "transferencias": 1412,
-   "transferencias_6h": 0,
-   "tenedores": 24,
-   "top10_pct": 51.7,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 20.8,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x62ab26bc3ce56d833a6a2c0f3ab7ede084321497",
-   "simbolo": "GTAVI",
-   "nombre": "Official Grand Theft Auto VI",
-   "launchpad": "0xc3e1…43ad",
-   "edad_h": 16.9,
-   "transferencias": 1383,
-   "transferencias_6h": 0,
-   "tenedores": 23,
-   "top10_pct": 51.1,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 19.3,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x72a4d049bd0da49900b19f15f5cccea4eca3e709",
-   "simbolo": "CAPCUT",
-   "nombre": "CapCut",
-   "launchpad": "0xe456…13a1",
-   "edad_h": 19.8,
-   "transferencias": 1318,
-   "transferencias_6h": 0,
-   "tenedores": 21,
-   "top10_pct": 51.3,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 23.9,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xdd82a0630ad20bdde71068360c4b7423aa3dcb9b",
-   "simbolo": "CAPCUT",
-   "nombre": "CapCut",
-   "launchpad": "0xf53e…c6f8",
-   "edad_h": 7.8,
-   "transferencias": 1228,
-   "transferencias_6h": 0,
-   "tenedores": 20,
-   "top10_pct": 52.6,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 7.9,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0xfd2b097632d4c6450f152a35b4c0ea6563b16d76",
-   "simbolo": "MARIO",
-   "nombre": "MARIO",
-   "launchpad": "0x9aa6…a0de",
-   "edad_h": 8.7,
-   "transferencias": 1223,
-   "transferencias_6h": 0,
-   "tenedores": 22,
-   "top10_pct": 59.2,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 9.1,
+   "sin_movimiento_h": 22.6,
    "senales": [
     "inactive"
    ]
