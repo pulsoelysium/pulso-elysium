@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2027-01-01 19:01",
+ "actualizado_utc": "2027-01-01 20:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 775,
+  "lanzamientos_24h": 790,
   "activos_ahora": 2,
   "nunca_operados_24h_pct": 46.8,
   "creadores_en_serie_7d": 151,
   "pct_lanzamientos_de_creadores_en_serie_7d": 55.2,
-  "lanzamientos_7d": 5714,
+  "lanzamientos_7d": 5749,
   "ultimo_dia": {
    "dia": "2026-12-30",
    "lanzamientos": 831,
@@ -164,13 +164,13 @@
    "simbolo": "10M",
    "nombre": "First Coin To 10M In 2027",
    "launchpad": "0x163d…fc91",
-   "edad_h": 3.7,
+   "edad_h": 4.7,
    "transferencias": 1520,
    "transferencias_6h": 1445,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.5,
+   "sin_movimiento_h": 4.4,
    "senales": [
     "inactive"
    ]
@@ -180,13 +180,43 @@
    "simbolo": "Batman",
    "nombre": "BAT COIN",
    "launchpad": "0x9a0f…ef6b",
-   "edad_h": 0.7,
+   "edad_h": 1.7,
    "transferencias": 1276,
    "transferencias_6h": 1173,
    "tenedores": 27,
    "top10_pct": 45.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.4,
+   "sin_movimiento_h": 1.3,
+   "senales": [
+    "inactive"
+   ]
+  },
+  {
+   "token": "0xad74d60bbef30be2aa31faff9de2de5d3c2dd196",
+   "simbolo": "TikTok",
+   "nombre": "Tiktok Coin",
+   "launchpad": "0x1e62…63e1",
+   "edad_h": 0.6,
+   "transferencias": 1165,
+   "transferencias_6h": 1099,
+   "tenedores": 21,
+   "top10_pct": 52.2,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
+   "senales": []
+  },
+  {
+   "token": "0x06089b0e3b62aeb68cb5905aa7b7b711f47f7c7d",
+   "simbolo": "OPENAI",
+   "nombre": "OpenAI PreStocks",
+   "launchpad": "0xdbef…371f",
+   "edad_h": 0.4,
+   "transferencias": 1150,
+   "transferencias_6h": 1062,
+   "tenedores": 23,
+   "top10_pct": 49.0,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.2,
    "senales": []
   },
   {
@@ -194,13 +224,13 @@
    "simbolo": "ASI",
    "nombre": "Artificial Super Inu",
    "launchpad": "0x7a3e…db89",
-   "edad_h": 3.9,
+   "edad_h": 4.9,
    "transferencias": 1116,
    "transferencias_6h": 1018,
    "tenedores": 23,
    "top10_pct": 57.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.8,
+   "sin_movimiento_h": 4.7,
    "senales": [
     "inactive"
    ]
@@ -210,29 +240,43 @@
    "simbolo": "AETHER",
    "nombre": "Aether",
    "launchpad": "0xca68…842b",
-   "edad_h": 7.1,
+   "edad_h": 8.1,
    "transferencias": 1106,
    "transferencias_6h": 1006,
    "tenedores": 21,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.3,
+   "sin_movimiento_h": 5.3,
    "senales": [
     "inactive"
    ]
+  },
+  {
+   "token": "0xbd058f1df1dc77ceee843ac03d23a0070fb9697e",
+   "simbolo": "Kitkat",
+   "nombre": "KitKat",
+   "launchpad": "0x8312…44b3",
+   "edad_h": 1.1,
+   "transferencias": 1102,
+   "transferencias_6h": 981,
+   "tenedores": 20,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.8,
+   "senales": []
   },
   {
    "token": "0x52e14db9c1cdea316b561d8e38c542953d993519",
    "simbolo": "didi",
    "nombre": "didi",
    "launchpad": "0x3c70…ce4c",
-   "edad_h": 3.2,
+   "edad_h": 4.2,
    "transferencias": 1074,
    "transferencias_6h": 976,
    "tenedores": 21,
    "top10_pct": 50.9,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.1,
+   "sin_movimiento_h": 4.1,
    "senales": [
     "inactive"
    ]
@@ -242,27 +286,29 @@
    "simbolo": "SPOTIFY",
    "nombre": "SPOTIFY CTO",
    "launchpad": "0xbdc6…04bb",
-   "edad_h": 0.5,
+   "edad_h": 1.5,
    "transferencias": 1044,
    "transferencias_6h": 969,
    "tenedores": 21,
    "top10_pct": 50.4,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.3,
-   "senales": []
+   "sin_movimiento_h": 1.2,
+   "senales": [
+    "inactive"
+   ]
   },
   {
    "token": "0x3ce0836fca25672e951a59232d7250d001fe4da1",
    "simbolo": "grimace",
    "nombre": "grimacecoin",
    "launchpad": "0xd321…e4d4",
-   "edad_h": 4.3,
+   "edad_h": 5.3,
    "transferencias": 1025,
    "transferencias_6h": 962,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.2,
+   "sin_movimiento_h": 5.2,
    "senales": [
     "inactive"
    ]
@@ -272,30 +318,44 @@
    "simbolo": "OSCAR",
    "nombre": "Oscar the Grouch",
    "launchpad": "0x509a…1724",
-   "edad_h": 4.6,
+   "edad_h": 5.6,
    "transferencias": 1060,
    "transferencias_6h": 949,
    "tenedores": 22,
    "top10_pct": 96.2,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.6,
+   "sin_movimiento_h": 3.6,
    "senales": [
     "concentrated",
     "inactive"
    ]
   },
   {
+   "token": "0xe7bf89bd0cb4cfe7cabd8a030c78a084b80caf7c",
+   "simbolo": "GOAT",
+   "nombre": "The Goat",
+   "launchpad": "0x635a…4be7",
+   "edad_h": 0.4,
+   "transferencias": 997,
+   "transferencias_6h": 915,
+   "tenedores": 21,
+   "top10_pct": 52.6,
+   "lanzamientos_creador_7d": 1,
+   "sin_movimiento_h": 0.3,
+   "senales": []
+  },
+  {
    "token": "0x9847760ad20ad351b2e2c62879e757d45a3f0d57",
    "simbolo": "Sfrs",
    "nombre": "The Smurfs",
    "launchpad": "0x3a43…f660",
-   "edad_h": 5.1,
+   "edad_h": 6.1,
    "transferencias": 1000,
    "transferencias_6h": 910,
    "tenedores": 23,
    "top10_pct": 52.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 4.6,
+   "sin_movimiento_h": 5.6,
    "senales": [
     "inactive"
    ]
@@ -305,13 +365,13 @@
    "simbolo": "CWF",
    "nombre": "CAT WIF FRIES",
    "launchpad": "0x2694…9c5c",
-   "edad_h": 7.4,
+   "edad_h": 8.4,
    "transferencias": 985,
    "transferencias_6h": 904,
    "tenedores": 22,
    "top10_pct": 56.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 7.2,
+   "sin_movimiento_h": 8.2,
    "senales": [
     "inactive"
    ]
@@ -321,77 +381,14 @@
    "simbolo": "Trump2",
    "nombre": "Trump2",
    "launchpad": "0x6a9a…d1e5",
-   "edad_h": 2.4,
+   "edad_h": 3.4,
    "transferencias": 1010,
    "transferencias_6h": 899,
    "tenedores": 26,
    "top10_pct": 46.1,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.1,
+   "sin_movimiento_h": 3.1,
    "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x27bb177ebe1f9bde2f325f235dd4d81cffb48678",
-   "simbolo": "DIABLO",
-   "nombre": "DIABLO by Grok5",
-   "launchpad": "0x5041…aedb",
-   "edad_h": 3.0,
-   "transferencias": 989,
-   "transferencias_6h": 898,
-   "tenedores": 21,
-   "top10_pct": 52.4,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.7,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x508831cc89786a7f3b8b4de02a8e042bc989af26",
-   "simbolo": "grimace",
-   "nombre": "grimacecoin",
-   "launchpad": "0x54b3…2dd1",
-   "edad_h": 1.0,
-   "transferencias": 943,
-   "transferencias_6h": 860,
-   "tenedores": 22,
-   "top10_pct": 53.2,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.8,
-   "senales": []
-  },
-  {
-   "token": "0x02b61e2669127c0346d2b4fe4452de31609f20c2",
-   "simbolo": "ANT",
-   "nombre": "Ants by Anthropic",
-   "launchpad": "0xb41f…a857",
-   "edad_h": 3.4,
-   "transferencias": 852,
-   "transferencias_6h": 784,
-   "tenedores": 21,
-   "top10_pct": 52.5,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 3.3,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x4448b593d507a9169172f84f3653dfe7c0338487",
-   "simbolo": "Steam",
-   "nombre": "Steam Coin",
-   "launchpad": "0x3ff6…0cd5",
-   "edad_h": 3.7,
-   "transferencias": 874,
-   "transferencias_6h": 777,
-   "tenedores": 25,
-   "top10_pct": 98.3,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.9,
-   "senales": [
-    "concentrated",
     "inactive"
    ]
   }
