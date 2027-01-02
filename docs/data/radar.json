@@ -1,13 +1,13 @@
 {
- "actualizado_utc": "2027-01-02 07:54",
+ "actualizado_utc": "2027-01-02 08:01",
  "seguimiento_desde": "2026-11-15",
  "resumen": {
-  "lanzamientos_24h": 810,
+  "lanzamientos_24h": 811,
   "activos_ahora": 2,
-  "nunca_operados_24h_pct": 45.8,
+  "nunca_operados_24h_pct": 45.7,
   "creadores_en_serie_7d": 154,
   "pct_lanzamientos_de_creadores_en_serie_7d": 54.7,
-  "lanzamientos_7d": 6153,
+  "lanzamientos_7d": 6159,
   "ultimo_dia": {
    "dia": "2026-12-31",
    "lanzamientos": 761,
@@ -164,13 +164,29 @@
    "simbolo": "TAPP",
    "nombre": "tapp",
    "launchpad": "Eleos",
-   "edad_h": 0.8,
+   "edad_h": 0.9,
    "transferencias": 4308,
    "transferencias_6h": 4279,
    "tenedores": 203,
    "top10_pct": 97.3,
    "lanzamientos_creador_7d": 3,
-   "sin_movimiento_h": 0.1,
+   "sin_movimiento_h": 0.2,
+   "senales": [
+    "concentrated"
+   ]
+  },
+  {
+   "token": "0x7369dc0e791902ca8dcd2f2219993970d7ad3aeb",
+   "simbolo": "OUTCOME",
+   "nombre": "OUTCOME",
+   "launchpad": "Eleos",
+   "edad_h": 0.2,
+   "transferencias": 1926,
+   "transferencias_6h": 1920,
+   "tenedores": 89,
+   "top10_pct": 94.1,
+   "lanzamientos_creador_7d": 3,
+   "sin_movimiento_h": 0.0,
    "senales": [
     "concentrated"
    ]
@@ -180,13 +196,13 @@
    "simbolo": "2027",
    "nombre": "Live Until 2027",
    "launchpad": "Eleos",
-   "edad_h": 2.6,
+   "edad_h": 2.7,
    "transferencias": 1231,
    "transferencias_6h": 1166,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.3,
+   "sin_movimiento_h": 2.4,
    "senales": [
     "inactive"
    ]
@@ -196,13 +212,13 @@
    "simbolo": "PUMPBDAY",
    "nombre": "OFFICIAL PUMP BIRTHDAY",
    "launchpad": "Eleos",
-   "edad_h": 2.0,
+   "edad_h": 2.1,
    "transferencias": 1223,
    "transferencias_6h": 1150,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.7,
+   "sin_movimiento_h": 1.8,
    "senales": [
     "inactive"
    ]
@@ -212,13 +228,13 @@
    "simbolo": "AINN",
    "nombre": "AI News Network",
    "launchpad": "Eleos",
-   "edad_h": 0.9,
+   "edad_h": 1.0,
    "transferencias": 1196,
    "transferencias_6h": 1111,
    "tenedores": 18,
    "top10_pct": 58.8,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.6,
+   "sin_movimiento_h": 0.7,
    "senales": []
   },
   {
@@ -226,13 +242,13 @@
    "simbolo": "Moon",
    "nombre": "Youtube",
    "launchpad": "0x244f…6301",
-   "edad_h": 2.3,
+   "edad_h": 2.4,
    "transferencias": 1148,
    "transferencias_6h": 1071,
    "tenedores": 22,
    "top10_pct": 53.7,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.1,
+   "sin_movimiento_h": 2.2,
    "senales": [
     "inactive"
    ]
@@ -242,13 +258,13 @@
    "simbolo": "OEF",
    "nombre": "Operation Epic Fury",
    "launchpad": "0x7c68…947e",
-   "edad_h": 1.2,
+   "edad_h": 1.3,
    "transferencias": 1127,
    "transferencias_6h": 1055,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.1,
+   "sin_movimiento_h": 1.2,
    "senales": [
     "inactive"
    ]
@@ -258,13 +274,13 @@
    "simbolo": "2027",
    "nombre": "Live Until 2027",
    "launchpad": "Eleos",
-   "edad_h": 2.3,
+   "edad_h": 2.4,
    "transferencias": 1133,
    "transferencias_6h": 1050,
    "tenedores": 20,
    "top10_pct": 55.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 2.1,
+   "sin_movimiento_h": 2.2,
    "senales": [
     "inactive"
    ]
@@ -274,13 +290,13 @@
    "simbolo": "Mixue",
    "nombre": "Mixue",
    "launchpad": "0x8374…57d4",
-   "edad_h": 11.4,
+   "edad_h": 11.5,
    "transferencias": 1112,
    "transferencias_6h": 1039,
    "tenedores": 21,
    "top10_pct": 50.5,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 9.9,
+   "sin_movimiento_h": 9.6,
    "senales": [
     "inactive"
    ]
@@ -290,29 +306,27 @@
    "simbolo": "AINN",
    "nombre": "AI News Network",
    "launchpad": "0xcdd5…ac73",
-   "edad_h": 0.2,
-   "transferencias": 1088,
-   "transferencias_6h": 1026,
-   "tenedores": 22,
-   "top10_pct": 100.0,
+   "edad_h": 0.3,
+   "transferencias": 1090,
+   "transferencias_6h": 1028,
+   "tenedores": 20,
+   "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 0.0,
-   "senales": [
-    "concentrated"
-   ]
+   "sin_movimiento_h": 0.1,
+   "senales": []
   },
   {
    "token": "0xc60ffe0f10c54fccc5069d96a0be2912849ae10c",
    "simbolo": "Airdrop",
    "nombre": "The Pumpfun Airdrop",
    "launchpad": "0x42ba…662f",
-   "edad_h": 11.7,
+   "edad_h": 11.8,
    "transferencias": 1091,
    "transferencias_6h": 1022,
    "tenedores": 21,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 10.0,
+   "sin_movimiento_h": 9.7,
    "senales": [
     "inactive"
    ]
@@ -322,13 +336,13 @@
    "simbolo": "AETHER",
    "nombre": "Aether",
    "launchpad": "0xca68…842b",
-   "edad_h": 20.0,
+   "edad_h": 20.1,
    "transferencias": 1106,
    "transferencias_6h": 1006,
    "tenedores": 21,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 14.7,
+   "sin_movimiento_h": 14.2,
    "senales": [
     "inactive"
    ]
@@ -338,13 +352,13 @@
    "simbolo": "WNN",
    "nombre": "War News Network",
    "launchpad": "0x9416…bdd6",
-   "edad_h": 1.0,
+   "edad_h": 1.2,
    "transferencias": 1094,
    "transferencias_6h": 1001,
    "tenedores": 21,
    "top10_pct": 51.3,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.0,
+   "sin_movimiento_h": 1.1,
    "senales": [
     "inactive"
    ]
@@ -354,7 +368,7 @@
    "simbolo": "FREER",
    "nombre": "Freer",
    "launchpad": "0xf1cc…7b9b",
-   "edad_h": 2.8,
+   "edad_h": 2.9,
    "transferencias": 1068,
    "transferencias_6h": 995,
    "tenedores": 21,
@@ -370,29 +384,13 @@
    "simbolo": "grimace",
    "nombre": "grimacecoin",
    "launchpad": "0xd321…e4d4",
-   "edad_h": 17.2,
+   "edad_h": 17.3,
    "transferencias": 1025,
    "transferencias_6h": 962,
    "tenedores": 20,
    "top10_pct": 52.6,
    "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 14.5,
-   "senales": [
-    "inactive"
-   ]
-  },
-  {
-   "token": "0x9424fd3db28b978641b29703b0ef4ac5c7c171ef",
-   "simbolo": "Microsoft",
-   "nombre": "Microsoft",
-   "launchpad": "0xcc01…3413",
-   "edad_h": 1.9,
-   "transferencias": 1059,
-   "transferencias_6h": 960,
-   "tenedores": 24,
-   "top10_pct": 57.3,
-   "lanzamientos_creador_7d": 1,
-   "sin_movimiento_h": 1.8,
+   "sin_movimiento_h": 14.0,
    "senales": [
     "inactive"
    ]
